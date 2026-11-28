@@ -468,6 +468,7 @@
       "compare": 0,
       "available": true,
       "sizes": [
+        "M",
         "L",
         "XL",
         "XXL"
@@ -506,7 +507,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "M",
         "L",
         "XL",
         "XXL"
@@ -840,8 +840,8 @@
       "brand": "NEW ERA",
       "type": "SUDADERAS",
       "url": "https://areazero.biz/products/sudadera-new-era-gris-chicago-cubs-mlb-regular-hoodie",
-      "price": 69.99,
-      "compare": 0,
+      "price": 35.0,
+      "compare": 69.99,
       "available": true,
       "sizes": [
         "XS",
@@ -861,8 +861,8 @@
       "brand": "NEW ERA",
       "type": "SUDADERAS",
       "url": "https://areazero.biz/products/sudadera-new-era-cleveland-guardians-mlb-regular-hoodie",
-      "price": 69.99,
-      "compare": 0,
+      "price": 35.0,
+      "compare": 69.99,
       "available": true,
       "sizes": [
         "XS",
@@ -882,8 +882,8 @@
       "brand": "NEW ERA",
       "type": "SUDADERAS",
       "url": "https://areazero.biz/products/sudadera-new-era-gris-charlotte-hornets-nba-regular-hoody",
-      "price": 69.99,
-      "compare": 0,
+      "price": 35.0,
+      "compare": 69.99,
       "available": true,
       "sizes": [
         "XS",
@@ -903,8 +903,8 @@
       "brand": "NEW ERA",
       "type": "SUDADERAS",
       "url": "https://areazero.biz/products/sudadera-new-era-marino-anaheim-angels-mlb-regular",
-      "price": 69.99,
-      "compare": 0,
+      "price": 35.0,
+      "compare": 69.99,
       "available": true,
       "sizes": [
         "XS",
@@ -924,8 +924,8 @@
       "brand": "NEW ERA",
       "type": "SUDADERAS",
       "url": "https://areazero.biz/products/sudadera-new-era-negra-athlanta-falcons-nos-nfl-regular-hoodie",
-      "price": 69.99,
-      "compare": 0,
+      "price": 35.0,
+      "compare": 69.99,
       "available": true,
       "sizes": [
         "XS",
@@ -945,8 +945,8 @@
       "brand": "NEW ERA",
       "type": "SUDADERAS",
       "url": "https://areazero.biz/products/sudadera-new-era-negra-cincinnati-bengals-nos-nfl-regular-hoodie",
-      "price": 69.99,
-      "compare": 0,
+      "price": 35.0,
+      "compare": 69.99,
       "available": true,
       "sizes": [
         "S",
@@ -965,8 +965,8 @@
       "brand": "NEW ERA",
       "type": "SUDADERAS",
       "url": "https://areazero.biz/products/sudadera-new-era-gris-dallas-cowboys-nos-nfl-hoodie",
-      "price": 69.99,
-      "compare": 0,
+      "price": 35.0,
+      "compare": 69.99,
       "available": true,
       "sizes": [
         "S",
@@ -984,8 +984,8 @@
       "brand": "NEW ERA",
       "type": "SUDADERAS",
       "url": "https://areazero.biz/products/sudadera-new-era-marino-detroit-tigers-nos-mlb-regular-hoodie",
-      "price": 69.99,
-      "compare": 0,
+      "price": 35.0,
+      "compare": 69.99,
       "available": true,
       "sizes": [
         "XS",
@@ -1005,8 +1005,8 @@
       "brand": "NEW ERA",
       "type": "SUDADERAS",
       "url": "https://areazero.biz/products/sudadera-new-era-gris-baseballman-nos-mlb-regular-crewneck",
-      "price": 59.99,
-      "compare": 0,
+      "price": 30.0,
+      "compare": 59.99,
       "available": true,
       "sizes": [
         "XS",
@@ -5215,20 +5215,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-los-angeles-dodgers-59fifty-mlb-mythical-royal.jpg?width=500",
       "created_at": "2026-10-16T18:35:20+02:00",
       "found_at": "2026-10-16T19:52:59.128020"
-    },
-    "gorra-new-era-new-york-yankees-59fifty-mlb-mythical-negra": {
-      "handle": "gorra-new-era-new-york-yankees-59fifty-mlb-mythical-negra",
-      "title": "GORRA NEW ERA NEW YORK YANKEES 59FIFTY MLB MYTHICAL NEGRA",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-new-york-yankees-59fifty-mlb-mythical-negra",
-      "price": 54.99,
-      "compare": 0,
-      "available": false,
-      "sizes": [],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-new-york-yankees-59fifty-mlb-mythical-negra.jpg?width=500",
-      "created_at": "2026-10-16T18:35:04+02:00",
-      "found_at": "2026-10-16T19:52:59.128027"
     },
     "gorra-new-era-oakland-athletics-950-a-frame-evergreen-verde": {
       "handle": "gorra-new-era-oakland-athletics-950-a-frame-evergreen-verde",
@@ -9448,7 +9434,6 @@
       "available": true,
       "sizes": [
         "XS",
-        "S",
         "M",
         "L",
         "XL",
@@ -9609,20 +9594,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/zapatillas-lacoste-blancas-neo-shots-sneakers.jpg?width=500",
       "created_at": "2026-09-28T15:51:48+02:00",
       "found_at": "2026-10-13T09:25:46.371948"
-    },
-    "mochila-sprayground-negra-black-toon-shark-mini-backpack": {
-      "handle": "mochila-sprayground-negra-black-toon-shark-mini-backpack",
-      "title": "MOCHILA SPRAYGROUND NEGRA BLACK TOON SHARK MINI BACKPACK",
-      "brand": "SPRAYGROUND",
-      "type": "MOCHILAS",
-      "url": "https://areazero.biz/products/mochila-sprayground-negra-black-toon-shark-mini-backpack",
-      "price": 75.99,
-      "compare": 0,
-      "available": false,
-      "sizes": [],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/mochila-sprayground-negra-black-toon-shark-mini-backpack.jpg?width=500",
-      "created_at": "2026-09-28T15:51:38+02:00",
-      "found_at": "2026-11-27T17:25:26.466334"
     },
     "bolsa-sprayground-negra-4am-red-shark-carry-on-duffle-bag": {
       "handle": "bolsa-sprayground-negra-4am-red-shark-carry-on-duffle-bag",
@@ -10410,8 +10381,7 @@
       "available": true,
       "sizes": [
         "S",
-        "M",
-        "L"
+        "M"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/sudadera-prohibited-gris-leaf-hoodie.jpg?width=500",
       "created_at": "2026-09-22T12:54:18+02:00",
@@ -10521,8 +10491,7 @@
       "available": true,
       "sizes": [
         "S",
-        "M",
-        "L"
+        "M"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/tripack-boxers-psd-morados-purple-rain-standard-lenght-trunk.jpg?width=500",
       "created_at": "2026-09-22T12:52:23+02:00",
@@ -11802,7 +11771,6 @@
       "sizes": [
         "6 7/8",
         "7 3/8",
-        "7 1/2",
         "7 5/8",
         "7 3/4",
         "7 7/8"
@@ -12394,10 +12362,8 @@
       "url": "https://areazero.biz/products/cinturon-negro-blanco-cruces-cross-belt",
       "price": 19.99,
       "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
+      "available": false,
+      "sizes": [],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/blanco-cross-belt.jpg?width=500",
       "created_at": "2026-09-07T20:07:51+02:00",
       "found_at": "2026-10-13T09:25:47.895581"
@@ -12459,10 +12425,8 @@
       "url": "https://areazero.biz/products/gorra-capslab-negra-wile-e-coyote-distressed-cap",
       "price": 34.99,
       "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
+      "available": false,
+      "sizes": [],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-capslab-negra-wile-e.-coyote-distressed-cap.jpg?width=500",
       "created_at": "2026-09-07T20:07:05+02:00",
       "found_at": "2026-11-27T00:59:40.024227"
@@ -12791,10 +12755,8 @@
       "url": "https://areazero.biz/products/mochila-sprayground-celeste-checkered-peanuts-snoopy-jams-backpack",
       "price": 129.99,
       "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
+      "available": false,
+      "sizes": [],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/mochila-sprayground-celeste-checkered-peanuts-snoopy-jams-backpack.jpg?width=500",
       "created_at": "2026-09-01T13:38:29+02:00",
       "found_at": "2026-10-13T09:25:47.895665"
@@ -12814,20 +12776,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/mochila-sprayground-blanca-sharks-in-paris-3d-effect-backpack.jpg?width=500",
       "created_at": "2026-09-01T13:37:23+02:00",
       "found_at": "2026-10-13T09:25:47.895671"
-    },
-    "mochila-sprayground-marron-brown-and-cream-drip-check-shark-backpack": {
-      "handle": "mochila-sprayground-marron-brown-and-cream-drip-check-shark-backpack",
-      "title": "MOCHILA SPRAYGROUND MARRON BROWN AND CREAM DRIP CHECK SHARK BACKPACK",
-      "brand": "SPRAYGROUND",
-      "type": "MOCHILAS",
-      "url": "https://areazero.biz/products/mochila-sprayground-marron-brown-and-cream-drip-check-shark-backpack",
-      "price": 119.99,
-      "compare": 0,
-      "available": false,
-      "sizes": [],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/mochila-sprayground-marron-brown-and-cream-drip-check-shark-backpack.jpg?width=500",
-      "created_at": "2026-09-01T13:36:13+02:00",
-      "found_at": "2026-10-13T09:25:47.895673"
     },
     "estuche-sprayground-billetes-money-banks-pouch": {
       "handle": "estuche-sprayground-billetes-money-banks-pouch",
@@ -12940,20 +12888,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-von-dutch-marino-terry-patch-orange-blue-trucker-cap.jpg?width=500",
       "created_at": "2026-09-01T13:32:04+02:00",
       "found_at": "2026-10-13T09:25:47.895696"
-    },
-    "gorra-von-dutch-marron-corduroy-trucker-cap": {
-      "handle": "gorra-von-dutch-marron-corduroy-trucker-cap",
-      "title": "GORRA VON DUTCH MARRON PANA CORDUROY TRUCKER CAP",
-      "brand": "VON DUTCH",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-von-dutch-marron-corduroy-trucker-cap",
-      "price": 34.99,
-      "compare": 0,
-      "available": false,
-      "sizes": [],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-von-dutch-marron-corduroy-trucker-cap.jpg?width=500",
-      "created_at": "2026-09-01T13:31:53+02:00",
-      "found_at": "2026-11-27T00:59:40.024333"
     },
     "gorra-von-dutch-beige-corduroy-trucker-cap": {
       "handle": "gorra-von-dutch-beige-corduroy-trucker-cap",
@@ -13668,10 +13602,8 @@
       "url": "https://areazero.biz/products/gorra-von-dutch-verde-patches-17-distressed-trucker-cap",
       "price": 34.99,
       "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
+      "available": false,
+      "sizes": [],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-von-dutch-verde-patches-17-distressed-trucker-cap.jpg?width=500",
       "created_at": "2026-08-29T12:20:59+02:00",
       "found_at": "2026-10-13T09:25:47.895834"
@@ -14787,8 +14719,7 @@
       "available": true,
       "sizes": [
         "S",
-        "L",
-        "XL"
+        "L"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/beisbolera-nike-blanca-detroit-tigers-home-jersey.jpg?width=500",
       "created_at": "2026-07-14T20:42:08+02:00",
@@ -15134,7 +15065,7 @@
       "sizes": [
         "TU"
       ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/portagorras-az-6-cap-carrier.jpg?width=500",
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/P1014823_1.jpg?width=500",
       "created_at": "2026-07-13T19:29:43+02:00",
       "found_at": "2026-10-13T09:25:49.522662"
     },
@@ -15688,10 +15619,8 @@
       "url": "https://areazero.biz/products/gorra-new-era-negra-bulls-nba-side-script-9forty-mc-chibul",
       "price": 27.99,
       "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
+      "available": false,
+      "sizes": [],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-negra-bulls-nba-side-script-9forty-mc-chibul.jpg?width=500",
       "created_at": "2026-07-10T12:26:40+02:00",
       "found_at": "2026-11-24T18:51:03.220190"
@@ -15983,20 +15912,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/bolso-new-era-camu.jpg?width=500",
       "created_at": "2026-07-10T01:03:36+02:00",
       "found_at": "2026-10-13T09:25:49.522812"
-    },
-    "beisbolera-fanatic-negra-miami-marlins-jersey": {
-      "handle": "beisbolera-fanatic-negra-miami-marlins-jersey",
-      "title": "BEISBOLERA FANATICS NEGRA MIAMI MARLINS MLB JERSEY",
-      "brand": "FANATICS",
-      "type": "BEISBOLERAS - MLB",
-      "url": "https://areazero.biz/products/beisbolera-fanatic-negra-miami-marlins-jersey",
-      "price": 64.99,
-      "compare": 0,
-      "available": false,
-      "sizes": [],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/beisbolera-fanatic-negra-miami-marlins-jersey.jpg?width=500",
-      "created_at": "2026-07-10T01:03:28+02:00",
-      "found_at": "2026-10-13T09:25:49.522815"
     },
     "beisbolera-fanatics-royal-new-york-mets-toned-logo-jersey": {
       "handle": "beisbolera-fanatics-royal-new-york-mets-toned-logo-jersey",
@@ -16409,7 +16324,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "S",
         "M",
         "L",
         "XL",
@@ -16587,10 +16501,8 @@
       "url": "https://areazero.biz/products/gorra-new-era-gris-yankees-stretch-mesh-39thirty-neyyan-1",
       "price": 25.99,
       "compare": 0,
-      "available": true,
-      "sizes": [
-        "M/L"
-      ],
+      "available": false,
+      "sizes": [],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-gris-yankees-stretch-mesh-39thirty-neyyan_653c8a60-6f76-4778-bf35-67ba1a898a31.jpg?width=500",
       "created_at": "2026-07-03T01:54:56+02:00",
       "found_at": "2026-11-27T00:59:41.412896"
@@ -17178,5 +17090,5 @@
       "found_at": "2026-11-27T00:59:41.413045"
     }
   },
-  "last_check": "2026-11-28T00:27:19.489259"
+  "last_check": "2026-11-28T16:07:52.311533"
 }
