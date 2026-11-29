@@ -250,7 +250,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "S",
         "M",
         "L",
         "XL",
@@ -308,7 +307,6 @@
       "available": true,
       "sizes": [
         "S",
-        "M",
         "L",
         "XL",
         "XXL"
@@ -446,7 +444,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "S",
         "M",
         "L",
         "XL",
@@ -5520,7 +5517,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "S",
         "M",
         "L",
         "XL",
@@ -5756,7 +5752,6 @@
         "XXS",
         "XS",
         "S",
-        "M",
         "L",
         "XL",
         "XXL"
@@ -5797,10 +5792,8 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "S",
         "L",
-        "XL",
-        "XXL"
+        "XL"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/cazadora-grimey-negra-the-props-reversible-leopard-hooded-jacket.jpg?width=500",
       "created_at": "2026-10-15T19:49:21+02:00",
@@ -6070,8 +6063,7 @@
         "XS",
         "S",
         "M",
-        "L",
-        "XXL"
+        "L"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/sudadera-tical-x-grimey-regular-hoodie-black-yellow.jpg?width=500",
       "created_at": "2026-10-15T19:45:18+02:00",
@@ -6537,7 +6529,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "S",
         "M",
         "L"
       ],
@@ -8849,7 +8840,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "S",
         "M",
         "L",
         "XL",
@@ -11521,10 +11511,8 @@
       "url": "https://areazero.biz/products/mochila-sprayground-marron-shark-in-paris-pyramid-backpack",
       "price": 159.99,
       "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
+      "available": false,
+      "sizes": [],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/mochila-sprayground-marron-shark-in-paris-pyramid-backpack.jpg?width=500",
       "created_at": "2026-09-17T17:12:15+02:00",
       "found_at": "2026-10-13T09:25:47.895449"
@@ -13246,10 +13234,8 @@
       "url": "https://areazero.biz/products/bolso-lacoste-monogram-the-blend-messenger-bag",
       "price": 144.99,
       "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
+      "available": false,
+      "sizes": [],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/bolso-lacoste-monogram-the-blend-messenger-bag.jpg?width=500",
       "created_at": "2026-08-29T12:25:44+02:00",
       "found_at": "2026-10-13T09:25:47.895785"
@@ -14797,10 +14783,8 @@
       "url": "https://areazero.biz/products/gorra-mitchell-ness-off-white-celtics-tilted-pro-snapback",
       "price": 31.99,
       "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
+      "available": false,
+      "sizes": [],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-mitchell-_-ness-off-white-celtics-tilted-pro-snapback.jpg?width=500",
       "created_at": "2026-07-14T20:36:18+02:00",
       "found_at": "2026-10-13T09:25:49.522634"
@@ -16801,7 +16785,6 @@
       "compare": 35.99,
       "available": true,
       "sizes": [
-        "XS",
         "S"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/camiseta-new-era-blanca-miami-dolphins-nos-nfl-regular-tee-miadol.jpg?width=500",
@@ -16940,5 +16923,5 @@
       "found_at": "2026-11-27T00:59:41.413045"
     }
   },
-  "last_check": "2026-11-29T16:12:14.672322"
+  "last_check": "2026-11-29T23:03:50.723594"
 }
