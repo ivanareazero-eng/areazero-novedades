@@ -1177,7 +1177,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "XS",
         "S",
         "M",
         "L",
@@ -1198,7 +1197,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "XS",
         "S",
         "M",
         "L",
@@ -2166,9 +2164,7 @@
         "XS",
         "S",
         "M",
-        "L",
-        "XL",
-        "XXL"
+        "L"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/cazadora-grimey-blanca-sho-nuff-pull-over-jacket.jpg?width=500",
       "created_at": "2026-11-04T14:43:05+01:00",
@@ -4647,7 +4643,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "S",
         "L"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/6.png?width=500",
@@ -4879,20 +4874,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-new-york-yankees-9forty-pu-weave-beige.jpg?width=500",
       "created_at": "2026-10-16T18:40:17+02:00",
       "found_at": "2026-10-16T19:52:59.127887"
-    },
-    "gorra-new-era-new-york-yankees-9forty-pu-weave-negra": {
-      "handle": "gorra-new-era-new-york-yankees-9forty-pu-weave-negra",
-      "title": "GORRA NEW ERA NEW YORK YANKEES 9FORTY PU WEAVE NEGRA",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-new-york-yankees-9forty-pu-weave-negra",
-      "price": 34.99,
-      "compare": 0,
-      "available": false,
-      "sizes": [],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-new-york-yankees-9forty-pu-weave-negra.jpg?width=500",
-      "created_at": "2026-10-16T18:40:06+02:00",
-      "found_at": "2026-11-27T00:59:38.687702"
     },
     "gorra-new-era-new-york-yankees-9forty-wmns-ocelot-print-marron": {
       "handle": "gorra-new-era-new-york-yankees-9forty-wmns-ocelot-print-marron",
@@ -8737,7 +8718,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "S",
         "M",
         "L"
       ],
@@ -9446,10 +9426,8 @@
       "url": "https://areazero.biz/products/bolso-lacoste-gris-monogram-the-blend-messenger-bag",
       "price": 144.99,
       "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
+      "available": false,
+      "sizes": [],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/bolso-lacoste-gris-monogram-the-blend-messenger-bag.jpg?width=500",
       "created_at": "2026-09-28T15:54:16+02:00",
       "found_at": "2026-10-13T09:25:46.371927"
@@ -10486,7 +10464,8 @@
       "available": true,
       "sizes": [
         "S",
-        "M"
+        "M",
+        "L"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/tripack-boxers-psd-morados-purple-rain-standard-lenght-trunk.jpg?width=500",
       "created_at": "2026-09-22T12:52:23+02:00",
@@ -10652,7 +10631,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "S",
         "M",
         "L"
       ],
@@ -11240,7 +11218,6 @@
         "S",
         "M",
         "L",
-        "XL",
         "XXL"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/polar-champion-embroidered-logo-hooded-sherpa.jpg?width=500",
@@ -11807,7 +11784,6 @@
       "sizes": [
         "7",
         "7 1/8",
-        "7 3/8",
         "7 1/2",
         "7 5/8",
         "7 3/4",
@@ -12348,20 +12324,6 @@
       "created_at": "2026-09-07T20:07:57+02:00",
       "found_at": "2026-11-21T15:18:17.399479"
     },
-    "cinturon-negro-blanco-cruces-cross-belt": {
-      "handle": "cinturon-negro-blanco-cruces-cross-belt",
-      "title": "CINTURON NEGRO/BLANCO CRUCES CROSS BELT",
-      "brand": "OVER STREET",
-      "type": "CINTURONES",
-      "url": "https://areazero.biz/products/cinturon-negro-blanco-cruces-cross-belt",
-      "price": 19.99,
-      "compare": 0,
-      "available": false,
-      "sizes": [],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/blanco-cross-belt.jpg?width=500",
-      "created_at": "2026-09-07T20:07:51+02:00",
-      "found_at": "2026-10-13T09:25:47.895581"
-    },
     "cinturon-negro-cruces-cross-belt": {
       "handle": "cinturon-negro-cruces-cross-belt",
       "title": "CINTURON NEGRO CRUCES CROSS BELT",
@@ -12410,20 +12372,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/boxer-psd-negro-pantera-night-prowler-standard-lenght-trunk.jpg?width=500",
       "created_at": "2026-09-07T20:07:13+02:00",
       "found_at": "2026-10-13T09:25:47.895589"
-    },
-    "gorra-capslab-negra-wile-e-coyote-distressed-cap": {
-      "handle": "gorra-capslab-negra-wile-e-coyote-distressed-cap",
-      "title": "GORRA CAPSLAB NEGRA WILE E. COYOTE DISTRESSED CAP",
-      "brand": "CAPSLAB",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-capslab-negra-wile-e-coyote-distressed-cap",
-      "price": 34.99,
-      "compare": 0,
-      "available": false,
-      "sizes": [],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-capslab-negra-wile-e.-coyote-distressed-cap.jpg?width=500",
-      "created_at": "2026-09-07T20:07:05+02:00",
-      "found_at": "2026-11-27T00:59:40.024227"
     },
     "gorra-capslab-negra-one-piece-skull-distressed-trucker-cap": {
       "handle": "gorra-capslab-negra-one-piece-skull-distressed-trucker-cap",
@@ -12532,8 +12480,7 @@
       "available": true,
       "sizes": [
         "S",
-        "L",
-        "XL"
+        "L"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/camiseta-von-dutch-negra-eyepat-relaxed-fit-tee.jpg?width=500",
       "created_at": "2026-09-07T20:05:41+02:00",
@@ -12740,20 +12687,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/mochila-spraugrond-rosa-shark-central-pink-embroidered-shark-backpack.jpg?width=500",
       "created_at": "2026-09-01T13:38:49+02:00",
       "found_at": "2026-10-13T09:25:47.895662"
-    },
-    "mochila-sprayground-celeste-checkered-peanuts-snoopy-jams-backpack": {
-      "handle": "mochila-sprayground-celeste-checkered-peanuts-snoopy-jams-backpack",
-      "title": "MOCHILA SPRAYGROUND CELESTE CHECKERED PEANUTS SNOOPY JAMS BACKPACK",
-      "brand": "SPRAYGROUND",
-      "type": "MOCHILAS",
-      "url": "https://areazero.biz/products/mochila-sprayground-celeste-checkered-peanuts-snoopy-jams-backpack",
-      "price": 129.99,
-      "compare": 0,
-      "available": false,
-      "sizes": [],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/mochila-sprayground-celeste-checkered-peanuts-snoopy-jams-backpack.jpg?width=500",
-      "created_at": "2026-09-01T13:38:29+02:00",
-      "found_at": "2026-10-13T09:25:47.895665"
     },
     "mochila-sprayground-blanca-sharks-in-paris-3d-effect-backpack": {
       "handle": "mochila-sprayground-blanca-sharks-in-paris-3d-effect-backpack",
@@ -13516,10 +13449,8 @@
       "url": "https://areazero.biz/products/gorra-von-dutch-negra-sublimated-all-over-print-mecanic-trucker-cap",
       "price": 34.99,
       "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
+      "available": false,
+      "sizes": [],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-von-dutch-negra-sublimated-all-over-print-mecanic-trucker-cap.jpg?width=500",
       "created_at": "2026-08-29T12:22:31+02:00",
       "found_at": "2026-11-27T00:59:41.412073"
@@ -13587,20 +13518,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-von-dutch-marino-school-bus-semi-curved-cap.jpg?width=500",
       "created_at": "2026-08-29T12:21:41+02:00",
       "found_at": "2026-10-13T09:25:47.895831"
-    },
-    "gorra-von-dutch-verde-patches-17-distressed-trucker-cap": {
-      "handle": "gorra-von-dutch-verde-patches-17-distressed-trucker-cap",
-      "title": "GORRA VON DUTCH VERDE PATCHES 17 DISTRESSED TRUCKER CAP",
-      "brand": "VON DUTCH",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-von-dutch-verde-patches-17-distressed-trucker-cap",
-      "price": 34.99,
-      "compare": 0,
-      "available": false,
-      "sizes": [],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-von-dutch-verde-patches-17-distressed-trucker-cap.jpg?width=500",
-      "created_at": "2026-08-29T12:20:59+02:00",
-      "found_at": "2026-10-13T09:25:47.895834"
     },
     "gorra-capslab-gris-einstein-thug-life-trucker-cap": {
       "handle": "gorra-capslab-gris-einstein-thug-life-trucker-cap",
@@ -14113,20 +14030,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-47-brand-fuxia-logo-ny-bordado-frente-visera-curva.jpg?width=500",
       "created_at": "2026-08-11T18:22:14+02:00",
       "found_at": "2026-10-13T09:25:47.895928"
-    },
-    "gorra-47-brand-marino-boston-red-sox": {
-      "handle": "gorra-47-brand-marino-boston-red-sox",
-      "title": "GORRA 47 BRAND MARINO BOSTON RED SOX",
-      "brand": "47 BRAND",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-47-brand-marino-boston-red-sox",
-      "price": 25.99,
-      "compare": 0,
-      "available": false,
-      "sizes": [],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-47-brand-marino-boston-red-sox.jpg?width=500",
-      "created_at": "2026-08-11T18:22:08+02:00",
-      "found_at": "2026-10-13T09:25:47.895932"
     },
     "visor-curve-az-negro": {
       "handle": "visor-curve-az-negro",
@@ -15571,20 +15474,6 @@
       "created_at": "2026-07-10T12:27:49+02:00",
       "found_at": "2026-11-24T18:51:03.220183"
     },
-    "gorra-new-era-beige-raiders-nfl-colourblock-9forty-lasrai": {
-      "handle": "gorra-new-era-beige-raiders-nfl-colourblock-9forty-lasrai",
-      "title": "GORRA NEW ERA 9FORTY LAS VEGAS RAIDERS NFL COLOURBLOCK BEIGE",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-beige-raiders-nfl-colourblock-9forty-lasrai",
-      "price": 25.99,
-      "compare": 0,
-      "available": false,
-      "sizes": [],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-beige-raiders-nfl-colourblock-9forty-lasrai.jpg?width=500",
-      "created_at": "2026-07-10T12:27:03+02:00",
-      "found_at": "2026-11-27T00:59:41.412676"
-    },
     "gorra-new-era-beige-dodgers-food-icon-9forty-losdod": {
       "handle": "gorra-new-era-beige-dodgers-food-icon-9forty-losdod",
       "title": "GORRA NEW ERA 9FORTY LOS ANGELES DODGERS MLB FOOD ICON BEIGE",
@@ -15600,20 +15489,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-beige-dodgers-food-icon-9forty-losdod.jpg?width=500",
       "created_at": "2026-07-10T12:26:51+02:00",
       "found_at": "2026-10-13T09:25:49.522747"
-    },
-    "gorra-new-era-negra-bulls-nba-side-script-9forty-mc-chibul": {
-      "handle": "gorra-new-era-negra-bulls-nba-side-script-9forty-mc-chibul",
-      "title": "GORRA NEW ERA 9FORTY CHICAGO BULLS NBA SIDE SCRIPT NEGRA",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-negra-bulls-nba-side-script-9forty-mc-chibul",
-      "price": 27.99,
-      "compare": 0,
-      "available": false,
-      "sizes": [],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-negra-bulls-nba-side-script-9forty-mc-chibul.jpg?width=500",
-      "created_at": "2026-07-10T12:26:40+02:00",
-      "found_at": "2026-11-24T18:51:03.220190"
     },
     "gorra-new-era-beige-yankees-wmns-pattern-pu-9forty-neyyan": {
       "handle": "gorra-new-era-beige-yankees-wmns-pattern-pu-9forty-neyyan",
@@ -16314,6 +16189,7 @@
       "compare": 0,
       "available": true,
       "sizes": [
+        "S",
         "M",
         "L",
         "XL",
@@ -16475,27 +16351,11 @@
       "url": "https://areazero.biz/products/gorra-new-era-beige-athletics-team-outline-9forty-oakath",
       "price": 25.99,
       "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
+      "available": false,
+      "sizes": [],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-beige-athletics-team-outline-9forty-oakath.jpg?width=500",
       "created_at": "2026-07-03T01:55:10+02:00",
       "found_at": "2026-10-13T09:25:49.522920"
-    },
-    "gorra-new-era-gris-yankees-stretch-mesh-39thirty-neyyan-1": {
-      "handle": "gorra-new-era-gris-yankees-stretch-mesh-39thirty-neyyan-1",
-      "title": "GORRA NEW ERA GRIS YANKEES STRETCH MESH 39THIRTY NEYYAN",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-gris-yankees-stretch-mesh-39thirty-neyyan-1",
-      "price": 25.99,
-      "compare": 0,
-      "available": false,
-      "sizes": [],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-gris-yankees-stretch-mesh-39thirty-neyyan_653c8a60-6f76-4778-bf35-67ba1a898a31.jpg?width=500",
-      "created_at": "2026-07-03T01:54:56+02:00",
-      "found_at": "2026-11-27T00:59:41.412896"
     },
     "gorra-new-era-gris-dodgers-mlb-graphic-9forty-apex-losdod": {
       "handle": "gorra-new-era-gris-dodgers-mlb-graphic-9forty-apex-losdod",
@@ -17080,5 +16940,5 @@
       "found_at": "2026-11-27T00:59:41.413045"
     }
   },
-  "last_check": "2026-11-28T22:43:40.856611"
+  "last_check": "2026-11-29T16:12:14.672322"
 }
