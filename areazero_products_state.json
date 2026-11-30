@@ -386,7 +386,6 @@
       "available": true,
       "sizes": [
         "S",
-        "M",
         "L",
         "XL",
         "XXL"
@@ -444,6 +443,7 @@
       "compare": 0,
       "available": true,
       "sizes": [
+        "S",
         "M",
         "L",
         "XL",
@@ -463,8 +463,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "M",
-        "L",
         "XL",
         "XXL"
       ],
@@ -502,7 +500,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "L",
         "XL",
         "XXL"
       ],
@@ -2054,8 +2051,7 @@
         "S",
         "M",
         "L",
-        "XL",
-        "XXL"
+        "XL"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/camiseta-lacoste-negra-printed-croco-ultra-dry-sport-tee.jpg?width=500",
       "created_at": "2026-11-04T14:45:00+01:00",
@@ -5079,8 +5075,7 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "7 1/8",
-        "7 1/4"
+        "7 1/8"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-new-york-yankees-59fifty-wire-negra.jpg?width=500",
       "created_at": "2026-10-16T18:37:30+02:00",
@@ -5956,7 +5951,6 @@
       "sizes": [
         "M",
         "L",
-        "XL",
         "XXL"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/cazadora-grimey-marron-wild-one-pu-leather-jacket-washed-brown.jpg?width=500",
@@ -6007,9 +6001,7 @@
       "sizes": [
         "XS",
         "S",
-        "M",
-        "XL",
-        "XXL"
+        "M"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/chaqueta-tical-x-grimey-negra-pu-leather-track-jacket.jpg?width=500",
       "created_at": "2026-10-15T19:46:06+02:00",
@@ -7855,10 +7847,8 @@
       "url": "https://areazero.biz/products/gorra-goorin-bros-negra-suede-black-out-lion-trucker-cap",
       "price": 44.99,
       "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
+      "available": false,
+      "sizes": [],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-goorin-bros-negra-suede-black-out-lion-trucker-cap.jpg?width=500",
       "created_at": "2026-10-09T12:38:10+02:00",
       "found_at": "2026-11-24T18:51:00.341006"
@@ -9407,20 +9397,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/sudadera-lacoste-blanca-contrast-colourblock-crewneck.jpg?width=500",
       "created_at": "2026-09-28T15:54:45+02:00",
       "found_at": "2026-10-13T09:25:46.371921"
-    },
-    "bolso-lacoste-gris-monogram-the-blend-messenger-bag": {
-      "handle": "bolso-lacoste-gris-monogram-the-blend-messenger-bag",
-      "title": "BOLSO LACOSTE GRIS MONOGRAM THE BLEND MESSENGER BAG",
-      "brand": "LACOSTE",
-      "type": "BOLSOS Y BANDOLERAS",
-      "url": "https://areazero.biz/products/bolso-lacoste-gris-monogram-the-blend-messenger-bag",
-      "price": 144.99,
-      "compare": 0,
-      "available": false,
-      "sizes": [],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/bolso-lacoste-gris-monogram-the-blend-messenger-bag.jpg?width=500",
-      "created_at": "2026-09-28T15:54:16+02:00",
-      "found_at": "2026-10-13T09:25:46.371927"
     },
     "bolso-lacoste-marino-monogram-camera-bag": {
       "handle": "bolso-lacoste-marino-monogram-camera-bag",
@@ -11130,8 +11106,7 @@
       "sizes": [
         "S",
         "M",
-        "L",
-        "XL"
+        "L"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/bipack-boxers-puma-negros-everyday-basic-boxers.jpg?width=500",
       "created_at": "2026-09-22T12:40:56+02:00",
@@ -11502,20 +11477,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/llavero-sprayground-marron-checker-bear-head-keychain.jpg?width=500",
       "created_at": "2026-09-17T17:12:38+02:00",
       "found_at": "2026-10-13T09:25:47.895443"
-    },
-    "mochila-sprayground-marron-shark-in-paris-pyramid-backpack": {
-      "handle": "mochila-sprayground-marron-shark-in-paris-pyramid-backpack",
-      "title": "MOCHILA SPRAYGROUND MARRON SHARK IN PARIS PYRAMID BACKPACK",
-      "brand": "SPRAYGROUND",
-      "type": "MOCHILAS",
-      "url": "https://areazero.biz/products/mochila-sprayground-marron-shark-in-paris-pyramid-backpack",
-      "price": 159.99,
-      "compare": 0,
-      "available": false,
-      "sizes": [],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/mochila-sprayground-marron-shark-in-paris-pyramid-backpack.jpg?width=500",
-      "created_at": "2026-09-17T17:12:15+02:00",
-      "found_at": "2026-10-13T09:25:47.895449"
     },
     "mochila-sprayground-rosa-pink-new-check-faces-mini-backpack": {
       "handle": "mochila-sprayground-rosa-pink-new-check-faces-mini-backpack",
@@ -13226,20 +13187,6 @@
       "created_at": "2026-08-29T12:25:57+02:00",
       "found_at": "2026-10-13T09:25:47.895782"
     },
-    "bolso-lacoste-monogram-the-blend-messenger-bag": {
-      "handle": "bolso-lacoste-monogram-the-blend-messenger-bag",
-      "title": "BOLSO LACOSTE MONOGRAM THE BLEND MESSENGER BAG",
-      "brand": "LACOSTE",
-      "type": "BOLSOS Y BANDOLERAS",
-      "url": "https://areazero.biz/products/bolso-lacoste-monogram-the-blend-messenger-bag",
-      "price": 144.99,
-      "compare": 0,
-      "available": false,
-      "sizes": [],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/bolso-lacoste-monogram-the-blend-messenger-bag.jpg?width=500",
-      "created_at": "2026-08-29T12:25:44+02:00",
-      "found_at": "2026-10-13T09:25:47.895785"
-    },
     "gorra-new-era-9fifty-los-angeles-dodgers-2t-cord-31088-azul": {
       "handle": "gorra-new-era-9fifty-los-angeles-dodgers-2t-cord-31088-azul",
       "title": "GORRA NEW ERA 9FIFTY LOS ANGELES DODGERS 2T CORD 31088 AZUL",
@@ -13426,20 +13373,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-von-dutch-verde-embroidered-script-trucker-cap.jpg?width=500",
       "created_at": "2026-08-29T12:22:48+02:00",
       "found_at": "2026-10-13T09:25:47.895817"
-    },
-    "gorra-von-dutch-negra-sublimated-all-over-print-mecanic-trucker-cap": {
-      "handle": "gorra-von-dutch-negra-sublimated-all-over-print-mecanic-trucker-cap",
-      "title": "GORRA VON DUTCH NEGRA SUBLIMATED ALL OVER PRINT MECANIC TRUCKER CAP",
-      "brand": "VON DUTCH",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-von-dutch-negra-sublimated-all-over-print-mecanic-trucker-cap",
-      "price": 34.99,
-      "compare": 0,
-      "available": false,
-      "sizes": [],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-von-dutch-negra-sublimated-all-over-print-mecanic-trucker-cap.jpg?width=500",
-      "created_at": "2026-08-29T12:22:31+02:00",
-      "found_at": "2026-11-27T00:59:41.412073"
     },
     "gorra-von-dutch-beige-naming-cafe11-trucker-cap": {
       "handle": "gorra-von-dutch-beige-naming-cafe11-trucker-cap",
@@ -14775,20 +14708,6 @@
       "created_at": "2026-07-14T20:38:53+02:00",
       "found_at": "2026-10-13T09:25:49.522631"
     },
-    "gorra-mitchell-ness-off-white-celtics-tilted-pro-snapback": {
-      "handle": "gorra-mitchell-ness-off-white-celtics-tilted-pro-snapback",
-      "title": "GORRA MITCHELL & NESS BOSTON CELTICS NBA TILTED PRO SNAPBACK OFF WHITE",
-      "brand": "MITCHELL & NESS",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-mitchell-ness-off-white-celtics-tilted-pro-snapback",
-      "price": 31.99,
-      "compare": 0,
-      "available": false,
-      "sizes": [],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-mitchell-_-ness-off-white-celtics-tilted-pro-snapback.jpg?width=500",
-      "created_at": "2026-07-14T20:36:18+02:00",
-      "found_at": "2026-10-13T09:25:49.522634"
-    },
     "gorra-mitchell-ness-negra-lakers-best-in-class-pro-snapback": {
       "handle": "gorra-mitchell-ness-negra-lakers-best-in-class-pro-snapback",
       "title": "GORRA MITCHELL & NESS LOS ANGELES LAKERS NBA BEST IN CLASS PRO SNAPBACK NEGRA",
@@ -14908,8 +14827,7 @@
       "compare": 17.99,
       "available": true,
       "sizes": [
-        "L",
-        "XL"
+        "L"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/camiseta-beige-chicago-perfection-oversized-tee_f3dc761f-1c25-4885-9aa5-1732c3bbbe57.jpg?width=500",
       "created_at": "2026-07-13T19:31:13+02:00",
@@ -15059,14 +14977,14 @@
         "S",
         "S",
         "S",
-        "S",
-        "M",
-        "M",
-        "M",
-        "M",
-        "M",
         "L",
-        "L"
+        "L",
+        "L",
+        "L",
+        "XL",
+        "XL",
+        "XL",
+        "XL"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/chaqueta-clan-negra-keep-respect-the-clan-trackjacket_c8d3787d-0993-4cf0-b46d-4e0304840dc8.jpg?width=500",
       "created_at": "2026-07-13T16:33:04+02:00",
@@ -16327,20 +16245,6 @@
       "created_at": "2026-07-03T01:55:33+02:00",
       "found_at": "2026-10-13T09:25:49.522917"
     },
-    "gorra-new-era-beige-athletics-team-outline-9forty-oakath": {
-      "handle": "gorra-new-era-beige-athletics-team-outline-9forty-oakath",
-      "title": "GORRA NEW ERA 9FORTY OAKLAND ATHLETICS MLB TEAM OUTLINE BEIGE",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-beige-athletics-team-outline-9forty-oakath",
-      "price": 25.99,
-      "compare": 0,
-      "available": false,
-      "sizes": [],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-beige-athletics-team-outline-9forty-oakath.jpg?width=500",
-      "created_at": "2026-07-03T01:55:10+02:00",
-      "found_at": "2026-10-13T09:25:49.522920"
-    },
     "gorra-new-era-gris-dodgers-mlb-graphic-9forty-apex-losdod": {
       "handle": "gorra-new-era-gris-dodgers-mlb-graphic-9forty-apex-losdod",
       "title": "GORRA NEW ERA 9FORTY LOS ANGELES DODGERS MLB GRAPHIC APEX GRIS",
@@ -16732,7 +16636,6 @@
       "sizes": [
         "XS",
         "S",
-        "M",
         "XXL"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/camiseta-new-era-marino-san-diego-padres-nos-mlb-regular-tee-sadpad.jpg?width=500",
@@ -16923,5 +16826,5 @@
       "found_at": "2026-11-27T00:59:41.413045"
     }
   },
-  "last_check": "2026-11-29T23:03:50.723594"
+  "last_check": "2026-11-30T20:10:27.391610"
 }
