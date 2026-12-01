@@ -1,5 +1,231 @@
 {
   "products": {
+    "boxer-ovst-rosa-graffiti-drip-standard-lenght-brief": {
+      "handle": "boxer-ovst-rosa-graffiti-drip-standard-lenght-brief",
+      "title": "BOXER OVER STREET ROSA GRAFFITI DRIP STANDARD LENGTH BRIEF",
+      "brand": "OVER STREET",
+      "type": "ROPA INTERIOR",
+      "url": "https://areazero.biz/products/boxer-ovst-rosa-graffiti-drip-standard-lenght-brief",
+      "price": 14.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/boxer-ovst-rosa-graffiti-drip-standard-lenght-brief.jpg?width=500",
+      "created_at": "2026-11-30T18:53:50+01:00",
+      "found_at": "2026-12-01T07:37:50.164417"
+    },
+    "boxer-ovst-negro-tiger-roses-standard-lenght-brief": {
+      "handle": "boxer-ovst-negro-tiger-roses-standard-lenght-brief",
+      "title": "BOXER OVER STREET NEGRO TIGER & ROSES STANDARD LENGTH BRIEF",
+      "brand": "OVER STREET",
+      "type": "ROPA INTERIOR",
+      "url": "https://areazero.biz/products/boxer-ovst-negro-tiger-roses-standard-lenght-brief",
+      "price": 14.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/boxer-ovst-negro-tiger-_-roses-standard-lenght-brief.jpg?width=500",
+      "created_at": "2026-11-30T18:53:34+01:00",
+      "found_at": "2026-12-01T07:37:50.164445"
+    },
+    "boxer-ovst-azul-camo-mouth-standard-lenght-brief": {
+      "handle": "boxer-ovst-azul-camo-mouth-standard-lenght-brief",
+      "title": "BOXER OVER STREET AZUL CAMO MOUTH STANDARD LENGTH BRIEF",
+      "brand": "OVER STREET",
+      "type": "ROPA INTERIOR",
+      "url": "https://areazero.biz/products/boxer-ovst-azul-camo-mouth-standard-lenght-brief",
+      "price": 14.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/boxer-ovst-azul-camo-mouth-standard-lenght-brief.jpg?width=500",
+      "created_at": "2026-11-30T18:53:18+01:00",
+      "found_at": "2026-12-01T07:37:50.164455"
+    },
+    "boxer-ovst-gris-100-dollars-standard-lenght-brief": {
+      "handle": "boxer-ovst-gris-100-dollars-standard-lenght-brief",
+      "title": "BOXER OVER STREET GRIS 100 DOLLARS STANDARD LENGTH BRIEF",
+      "brand": "OVER STREET",
+      "type": "ROPA INTERIOR",
+      "url": "https://areazero.biz/products/boxer-ovst-gris-100-dollars-standard-lenght-brief",
+      "price": 14.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/boxer-ovst-gris-100-dollars-standard-lenght-brief.jpg?width=500",
+      "created_at": "2026-11-30T18:53:01+01:00",
+      "found_at": "2026-12-01T07:37:50.164463"
+    },
+    "boxer-ovst-negro-essential-standard-lenght-brief": {
+      "handle": "boxer-ovst-negro-essential-standard-lenght-brief",
+      "title": "BOXER OVER STREET NEGRO ESSENTIAL STANDARD LENGTH BRIEF",
+      "brand": "OVER STREET",
+      "type": "ROPA INTERIOR",
+      "url": "https://areazero.biz/products/boxer-ovst-negro-essential-standard-lenght-brief",
+      "price": 14.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/boxer-ovst-negro-essential-standard-lenght-brief.jpg?width=500",
+      "created_at": "2026-11-30T18:52:43+01:00",
+      "found_at": "2026-12-01T07:37:50.164471"
+    },
+    "boxer-ovst-rosa-miami-beach-standard-lenght-brief": {
+      "handle": "boxer-ovst-rosa-miami-beach-standard-lenght-brief",
+      "title": "BOXER OVER STREET ROSA MIAMI BEACH STANDARD LENGTH BRIEF",
+      "brand": "OVER STREET",
+      "type": "ROPA INTERIOR",
+      "url": "https://areazero.biz/products/boxer-ovst-rosa-miami-beach-standard-lenght-brief",
+      "price": 14.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/boxer-ovst-rosa-miami-beach-standard-lenght-brief.jpg?width=500",
+      "created_at": "2026-11-30T18:52:30+01:00",
+      "found_at": "2026-12-01T07:37:50.164478"
+    },
+    "boxer-ovst-negro-scary-face-standard-lenght-brief": {
+      "handle": "boxer-ovst-negro-scary-face-standard-lenght-brief",
+      "title": "BOXER OVER STREET NEGRO SCARY FACE STANDARD LENGTH BRIEF",
+      "brand": "OVER STREET",
+      "type": "ROPA INTERIOR",
+      "url": "https://areazero.biz/products/boxer-ovst-negro-scary-face-standard-lenght-brief",
+      "price": 14.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/boxer-ovst-negro-scary-face-standard-lenght-brief.jpg?width=500",
+      "created_at": "2026-11-30T18:52:14+01:00",
+      "found_at": "2026-12-01T07:37:50.164485"
+    },
+    "boxer-ovst-azul-chicago-neon-roses-standard-lenght-brief": {
+      "handle": "boxer-ovst-azul-chicago-neon-roses-standard-lenght-brief",
+      "title": "BOXER OVER STREET AZUL CHICAGO NEON ROSES STANDARD LENGTH BRIEF",
+      "brand": "OVER STREET",
+      "type": "ROPA INTERIOR",
+      "url": "https://areazero.biz/products/boxer-ovst-azul-chicago-neon-roses-standard-lenght-brief",
+      "price": 14.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/boxer-ovst-azul-chicago-neon-roses-standard-lenght-brief.jpg?width=500",
+      "created_at": "2026-11-30T18:51:58+01:00",
+      "found_at": "2026-12-01T07:37:50.164491"
+    },
+    "boxer-ovst-rojo-wired-mouth-standard-lenght-brief": {
+      "handle": "boxer-ovst-rojo-wired-mouth-standard-lenght-brief",
+      "title": "BOXER OVER STREET ROJO WIRED MOUTH STANDARD LENGTH BRIEF",
+      "brand": "OVER STREET",
+      "type": "ROPA INTERIOR",
+      "url": "https://areazero.biz/products/boxer-ovst-rojo-wired-mouth-standard-lenght-brief",
+      "price": 14.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/boxer-ovst-rojo-wired-mouth-standard-lenght-brief.jpg?width=500",
+      "created_at": "2026-11-30T18:51:41+01:00",
+      "found_at": "2026-12-01T07:37:50.164497"
+    },
+    "boxer-ovst-rojo-money-roses-standard-lenght-brief": {
+      "handle": "boxer-ovst-rojo-money-roses-standard-lenght-brief",
+      "title": "BOXER OVER STREET ROJO MONEY & ROSES STANDARD LENGTH BRIEF",
+      "brand": "OVER STREET",
+      "type": "ROPA INTERIOR",
+      "url": "https://areazero.biz/products/boxer-ovst-rojo-money-roses-standard-lenght-brief",
+      "price": 14.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/boxer-ovst-rojo-money-_-roses-standard-lenght-brief.jpg?width=500",
+      "created_at": "2026-11-30T18:51:26+01:00",
+      "found_at": "2026-12-01T07:37:50.164503"
+    },
+    "guantes-ovst-negros-termotouch-lightweigth-gloves": {
+      "handle": "guantes-ovst-negros-termotouch-lightweigth-gloves",
+      "title": "GUANTES OVER STREET NEGROS TERMOTOUCH LIGHTWEIGHT GLOVES",
+      "brand": "OVER STREET",
+      "type": "GUANTES",
+      "url": "https://areazero.biz/products/guantes-ovst-negros-termotouch-lightweigth-gloves",
+      "price": 19.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "SM",
+        "LXL"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/guantes-ovst-negros-termotouch-lightweigth-gloves.jpg?width=500",
+      "created_at": "2026-11-30T18:51:10+01:00",
+      "found_at": "2026-12-01T07:37:50.164510"
+    },
+    "guantes-ovst-negros-termotouch-pro-heavyweigth-gloves": {
+      "handle": "guantes-ovst-negros-termotouch-pro-heavyweigth-gloves",
+      "title": "GUANTES OVER STREET NEGROS TERMOTOUCH PRO HEAVYWEIGHT GLOVES",
+      "brand": "OVER STREET",
+      "type": "GUANTES",
+      "url": "https://areazero.biz/products/guantes-ovst-negros-termotouch-pro-heavyweigth-gloves",
+      "price": 24.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/guantes-ovst-negros-termotouch-pro-heavyweigth-gloves.jpg?width=500",
+      "created_at": "2026-11-30T18:50:56+01:00",
+      "found_at": "2026-12-01T07:37:50.164516"
+    },
     "sudadera-gris-biggest-fan-diamond-hoodie": {
       "handle": "sudadera-gris-biggest-fan-diamond-hoodie",
       "title": "SUDADERA OVER STREET GRIS BIGGEST FAN DIAMOND HOODIE",
@@ -386,7 +612,6 @@
       "available": true,
       "sizes": [
         "S",
-        "L",
         "XL",
         "XXL"
       ],
@@ -2841,7 +3066,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "6 7/8",
         "7",
         "7 1/8",
         "7 1/4",
@@ -7839,20 +8063,6 @@
       "created_at": "2026-10-09T12:38:28+02:00",
       "found_at": "2026-10-13T09:25:46.371657"
     },
-    "gorra-goorin-bros-negra-suede-black-out-lion-trucker-cap": {
-      "handle": "gorra-goorin-bros-negra-suede-black-out-lion-trucker-cap",
-      "title": "GORRA GOORIN BROS NEGRA SUEDE BLACK OUT LION TRUCKER CAP",
-      "brand": "GOORIN BROS",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-goorin-bros-negra-suede-black-out-lion-trucker-cap",
-      "price": 44.99,
-      "compare": 0,
-      "available": false,
-      "sizes": [],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-goorin-bros-negra-suede-black-out-lion-trucker-cap.jpg?width=500",
-      "created_at": "2026-10-09T12:38:10+02:00",
-      "found_at": "2026-11-24T18:51:00.341006"
-    },
     "gorra-goorin-bros-negra-arana-suede-black-out-spider-trucker-cap": {
       "handle": "gorra-goorin-bros-negra-arana-suede-black-out-spider-trucker-cap",
       "title": "GORRA GOORIN BROS NEGRA ARAÑA SUEDE BLACK OUT SPIDER TRUCKER CAP",
@@ -8338,7 +8548,8 @@
       "available": true,
       "sizes": [
         "M",
-        "L"
+        "L",
+        "XXL"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/sudadera-new-era-gris-golden-state-warriors-spt-classic-hoodie.jpg?width=500",
       "created_at": "2026-10-02T13:15:04+02:00",
@@ -16826,5 +17037,5 @@
       "found_at": "2026-11-27T00:59:41.413045"
     }
   },
-  "last_check": "2026-11-30T20:10:27.391610"
+  "last_check": "2026-12-01T07:37:55.515570"
 }
