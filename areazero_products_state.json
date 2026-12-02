@@ -649,6 +649,7 @@
       "compare": 0,
       "available": true,
       "sizes": [
+        "S",
         "M",
         "L",
         "XL",
@@ -688,6 +689,8 @@
       "compare": 0,
       "available": true,
       "sizes": [
+        "M",
+        "L",
         "XL",
         "XXL"
       ],
@@ -725,6 +728,7 @@
       "compare": 0,
       "available": true,
       "sizes": [
+        "M",
         "XL",
         "XXL"
       ],
@@ -1416,6 +1420,7 @@
       "compare": 0,
       "available": true,
       "sizes": [
+        "XS",
         "S",
         "M",
         "L",
@@ -1908,22 +1913,6 @@
       "created_at": "2026-11-06T21:20:41+01:00",
       "found_at": "2026-11-06T22:00:23.152619"
     },
-    "gorra-new-era-san-antonio-spurs-9fifty-a-frame-hardwood-classic-blanca": {
-      "handle": "gorra-new-era-san-antonio-spurs-9fifty-a-frame-hardwood-classic-blanca",
-      "title": "GORRA NEW ERA SAN ANTONIO SPURS 9FIFTY A FRAME HARDWOOD CLASSIC BLANCA",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-san-antonio-spurs-9fifty-a-frame-hardwood-classic-blanca",
-      "price": 43.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-san-antonio-spurs-9fifty-a-frame-hardwood-classic-blanca.jpg?width=500",
-      "created_at": "2026-11-06T21:20:27+01:00",
-      "found_at": "2026-11-06T22:00:23.152622"
-    },
     "zapatillas-lacoste-grises-l003-neo-2261-sneakers": {
       "handle": "zapatillas-lacoste-grises-l003-neo-2261-sneakers",
       "title": "ZAPATILLAS LACOSTE GRISES L003 NEO 2261 SNEAKERS",
@@ -2182,22 +2171,6 @@
       "created_at": "2026-11-06T18:47:36+01:00",
       "found_at": "2026-11-06T22:00:23.152686"
     },
-    "gorra-goorin-bros-granate-elefante-gilded-beast-goals-trucker-cap": {
-      "handle": "gorra-goorin-bros-granate-elefante-gilded-beast-goals-trucker-cap",
-      "title": "GORRA GOORIN BROS GRANATE ELEFANTE GILDED BEAST GOALS TRUCKER CAP",
-      "brand": "GOORIN BROS",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-goorin-bros-granate-elefante-gilded-beast-goals-trucker-cap",
-      "price": 54.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-goorin-bros-granate-elefante-gilded-beast-goals-trucker-cap.jpg?width=500",
-      "created_at": "2026-11-04T14:46:04+01:00",
-      "found_at": "2026-11-04T15:22:28.092620"
-    },
     "gorra-goorin-bros-negra-hipopotamo-gilded-beast-swole-trucker-cap": {
       "handle": "gorra-goorin-bros-negra-hipopotamo-gilded-beast-swole-trucker-cap",
       "title": "GORRA GOORIN BROS NEGRA HIPOPOTAMO GILDED BEAST SWOLE TRUCKER CAP",
@@ -2382,7 +2355,8 @@
         "XS",
         "S",
         "M",
-        "L"
+        "L",
+        "XXL"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/cazadora-grimey-blanca-sho-nuff-pull-over-jacket.jpg?width=500",
       "created_at": "2026-11-04T14:43:05+01:00",
@@ -2522,7 +2496,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "S",
         "M",
         "L",
         "XL",
@@ -3089,7 +3062,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "S",
         "M",
         "L",
         "XL",
@@ -3303,22 +3275,6 @@
       "created_at": "2026-10-29T15:01:42+01:00",
       "found_at": "2026-10-29T21:44:10.369887"
     },
-    "gorra-mitchell-ness-cruda-chicago-bulls-brown-cream-pro-snapback": {
-      "handle": "gorra-mitchell-ness-cruda-chicago-bulls-brown-cream-pro-snapback",
-      "title": "GORRA MITCHELL & NESS CRUDA CHICAGO BULLS BROWN & CREAM PRO SNAPBACK",
-      "brand": "MITCHELL & NESS",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-mitchell-ness-cruda-chicago-bulls-brown-cream-pro-snapback",
-      "price": 29.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-mitchell-_-ness-cruda-chicago-bulls-brown-_-cream-pro-snapback.jpg?width=500",
-      "created_at": "2026-10-29T15:01:29+01:00",
-      "found_at": "2026-10-29T21:44:10.369893"
-    },
     "gorra-mitchell-ness-marron-chicago-bulls-brown-cream-snapback": {
       "handle": "gorra-mitchell-ness-marron-chicago-bulls-brown-cream-snapback",
       "title": "GORRA MITCHELL & NESS MARRON CHICAGO BULLS BROWN & CREAM SNAPBACK",
@@ -3351,12 +3307,12 @@
       "created_at": "2026-10-29T15:01:02+01:00",
       "found_at": "2026-10-29T21:44:10.369903"
     },
-    "gorra-mitchell-ness-cruda-brooklin-nets-retro-roots-stripe-pro-snapback": {
-      "handle": "gorra-mitchell-ness-cruda-brooklin-nets-retro-roots-stripe-pro-snapback",
-      "title": "GORRA MITCHELL & NESS CRUDA BROOKLIN NETS RETRO ROOTS STRIPE PRO SNAPBACK",
+    "gorra-mitchell-ness-cruda-brooklyn-nets-retro-roots-stripe-pro-snapback": {
+      "handle": "gorra-mitchell-ness-cruda-brooklyn-nets-retro-roots-stripe-pro-snapback",
+      "title": "GORRA MITCHELL & NESS CRUDA BROOKLYN NETS RETRO ROOTS STRIPE PRO SNAPBACK",
       "brand": "MITCHELL & NESS",
       "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-mitchell-ness-cruda-brooklin-nets-retro-roots-stripe-pro-snapback",
+      "url": "https://areazero.biz/products/gorra-mitchell-ness-cruda-brooklyn-nets-retro-roots-stripe-pro-snapback",
       "price": 35.99,
       "compare": 0,
       "available": true,
@@ -3365,7 +3321,7 @@
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-mitchell-_-ness-cruda-brooklin-nets-retro-roots-stripe-pro-snapback.jpg?width=500",
       "created_at": "2026-10-29T15:00:54+01:00",
-      "found_at": "2026-10-29T21:44:10.369909"
+      "found_at": "2026-12-02T04:20:29.647956"
     },
     "gorra-mitchell-ness-negra-los-angeles-lakers-triple-check-pro-snapback": {
       "handle": "gorra-mitchell-ness-negra-los-angeles-lakers-triple-check-pro-snapback",
@@ -3399,12 +3355,12 @@
       "created_at": "2026-10-29T15:00:28+01:00",
       "found_at": "2026-10-29T21:44:10.369921"
     },
-    "gorra-mitchell-ness-negra-brooklin-nets-triple-check-pro-snapback": {
-      "handle": "gorra-mitchell-ness-negra-brooklin-nets-triple-check-pro-snapback",
-      "title": "GORRA MITCHELL & NESS NEGRA BROOKLIN NETS TRIPLE CHECK PRO SNAPBACK",
+    "gorra-mitchell-ness-negra-brooklyn-nets-triple-check-pro-snapback": {
+      "handle": "gorra-mitchell-ness-negra-brooklyn-nets-triple-check-pro-snapback",
+      "title": "GORRA MITCHELL & NESS NEGRA BROOKLYN NETS TRIPLE CHECK PRO SNAPBACK",
       "brand": "MITCHELL & NESS",
       "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-mitchell-ness-negra-brooklin-nets-triple-check-pro-snapback",
+      "url": "https://areazero.biz/products/gorra-mitchell-ness-negra-brooklyn-nets-triple-check-pro-snapback",
       "price": 33.99,
       "compare": 0,
       "available": true,
@@ -3413,7 +3369,7 @@
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-mitchell-_-ness-negra-brooklin-nets-triple-check-pro-snapback.jpg?width=500",
       "created_at": "2026-10-29T15:00:14+01:00",
-      "found_at": "2026-10-29T21:44:10.369926"
+      "found_at": "2026-12-02T04:20:29.647967"
     },
     "gorra-mitchell-ness-negra-boston-celtics-triple-check-pro-snapback": {
       "handle": "gorra-mitchell-ness-negra-boston-celtics-triple-check-pro-snapback",
@@ -4819,20 +4775,6 @@
       "created_at": "2026-10-22T15:18:10+02:00",
       "found_at": "2026-10-22T20:29:17.186064"
     },
-    "tabla-santa-cruz-x-pokemon-tcg-blind-bag-deck": {
-      "handle": "tabla-santa-cruz-x-pokemon-tcg-blind-bag-deck",
-      "title": "TABLA SKATE SANTA CRUZ X POKEMON TCG BLIND BAG DECK",
-      "brand": "SANTA CRUZ",
-      "type": "ACCESORIOS",
-      "url": "https://areazero.biz/products/tabla-santa-cruz-x-pokemon-tcg-blind-bag-deck",
-      "price": 179.99,
-      "compare": 0,
-      "available": false,
-      "sizes": [],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/shopping.webp2.webp?width=500",
-      "created_at": "2026-10-16T18:48:28+02:00",
-      "found_at": "2026-10-17T19:12:26.905838"
-    },
     "sudadera-santa-cruz-x-pokemon-roja-tcg-hand-zip-hoodes-sweatshirt": {
       "handle": "sudadera-santa-cruz-x-pokemon-roja-tcg-hand-zip-hoodes-sweatshirt",
       "title": "SUDADERA SANTA CRUZ X POKEMON ROJA TCG HAND ZIP HOODED SWEATSHIRT",
@@ -4979,22 +4921,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-los-angeles-lakers-9forty-team-outline-antracita.jpg?width=500",
       "created_at": "2026-10-16T18:41:54+02:00",
       "found_at": "2026-10-16T19:52:59.127837"
-    },
-    "gorra-new-era-new-york-yankees-9forty-mcrown-wmns-fabric-mix-cruda": {
-      "handle": "gorra-new-era-new-york-yankees-9forty-mcrown-wmns-fabric-mix-cruda",
-      "title": "GORRA NEW ERA NEW YORK YANKEES 9FORTY M CROWN WMNS FABRIC MIX CRUDA",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-new-york-yankees-9forty-mcrown-wmns-fabric-mix-cruda",
-      "price": 34.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-new-york-yankees-9forty-mcrown-wmns-fabric-mix-cruda.jpg?width=500",
-      "created_at": "2026-10-16T18:41:32+02:00",
-      "found_at": "2026-10-16T19:52:59.127848"
     },
     "gorra-new-era-detroit-tigers-e-frame-suede-visor-marino": {
       "handle": "gorra-new-era-detroit-tigers-e-frame-suede-visor-marino",
@@ -5366,7 +5292,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "7 1/8",
         "7 1/4",
         "7 3/8"
       ],
@@ -6295,7 +6220,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "XS",
         "S",
         "M",
         "L",
@@ -7695,22 +7619,6 @@
       "created_at": "2026-10-09T12:44:30+02:00",
       "found_at": "2026-10-13T09:25:46.371587"
     },
-    "gorra-goorin-bros-negra-gorila-velour-boss-trucker-cap": {
-      "handle": "gorra-goorin-bros-negra-gorila-velour-boss-trucker-cap",
-      "title": "GORRA GOORIN BROS NEGRA GORILA VELOUR BOSS TRUCKER CAP",
-      "brand": "GOORIN BROS",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-goorin-bros-negra-gorila-velour-boss-trucker-cap",
-      "price": 49.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-goorin-bros-negra-gorila-velour-boss-trucker-cap.jpg?width=500",
-      "created_at": "2026-10-09T12:44:24+02:00",
-      "found_at": "2026-11-27T00:59:38.688373"
-    },
     "gorra-goorin-bros-granate-unicornio-velour-legend-trucker-cap": {
       "handle": "gorra-goorin-bros-granate-unicornio-velour-legend-trucker-cap",
       "title": "GORRA GOORIN BROS GRANATE UNICORNIO VELOUR LEGEND TRUCKER CAP",
@@ -8765,7 +8673,6 @@
       "available": true,
       "sizes": [
         "XS",
-        "S",
         "M",
         "L",
         "XL"
@@ -8840,6 +8747,7 @@
       "compare": 0,
       "available": true,
       "sizes": [
+        "S",
         "XL",
         "XXL"
       ],
@@ -10713,7 +10621,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "S",
         "M",
         "L",
         "XL"
@@ -12201,7 +12108,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "L",
         "XL",
         "XXL"
       ],
@@ -12597,22 +12503,6 @@
       "created_at": "2026-09-07T20:06:22+02:00",
       "found_at": "2026-10-13T09:25:47.895606"
     },
-    "gorra-47-brand-roja-yankees-bordado-frente-visera-curva": {
-      "handle": "gorra-47-brand-roja-yankees-bordado-frente-visera-curva",
-      "title": "GORRA 47 BRAND ROJA YANKEES BORDADO FRENTE VISERA CURVA",
-      "brand": "47 BRAND",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-47-brand-roja-yankees-bordado-frente-visera-curva",
-      "price": 25.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-47-brand-roja-bordado-yankeees-frente-visera-curva.jpg?width=500",
-      "created_at": "2026-09-07T20:06:15+02:00",
-      "found_at": "2026-10-13T09:25:47.895609"
-    },
     "camiseta-von-dutch-cruda-von-cat-relaxed-fit-tee": {
       "handle": "camiseta-von-dutch-cruda-von-cat-relaxed-fit-tee",
       "title": "CAMISETA VON DUTCH CRUDA VON CAT RELAXED FIT TEE",
@@ -12863,6 +12753,22 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/mochila-sprayground-blanca-sharks-in-paris-3d-effect-backpack.jpg?width=500",
       "created_at": "2026-09-01T13:37:23+02:00",
       "found_at": "2026-10-13T09:25:47.895671"
+    },
+    "mochila-sprayground-marron-brown-and-cream-drip-check-shark-backpack": {
+      "handle": "mochila-sprayground-marron-brown-and-cream-drip-check-shark-backpack",
+      "title": "MOCHILA SPRAYGROUND MARRON BROWN AND CREAM DRIP CHECK SHARK BACKPACK",
+      "brand": "SPRAYGROUND",
+      "type": "MOCHILAS",
+      "url": "https://areazero.biz/products/mochila-sprayground-marron-brown-and-cream-drip-check-shark-backpack",
+      "price": 119.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "TU"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/mochila-sprayground-marron-brown-and-cream-drip-check-shark-backpack.jpg?width=500",
+      "created_at": "2026-09-01T13:36:13+02:00",
+      "found_at": "2026-12-02T04:20:33.584010"
     },
     "estuche-sprayground-billetes-money-banks-pouch": {
       "handle": "estuche-sprayground-billetes-money-banks-pouch",
@@ -13318,22 +13224,6 @@
       "created_at": "2026-08-31T11:50:02+02:00",
       "found_at": "2026-10-13T09:25:47.895762"
     },
-    "gorra-new-era-9twenty-new-york-yankess-nos-league-essential-negra": {
-      "handle": "gorra-new-era-9twenty-new-york-yankess-nos-league-essential-negra",
-      "title": "GORRA NEW ERA 9TWENTY NEW YORK YANKEES NOS LEAGUE ESSENTIAL NEGRA",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-9twenty-new-york-yankess-nos-league-essential-negra",
-      "price": 25.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-9twenty-new-york-yankess-nos-league-essential-negra.jpg?width=500",
-      "created_at": "2026-08-29T12:26:56+02:00",
-      "found_at": "2026-10-13T09:25:47.895768"
-    },
     "gorra-new-era-9forty-new-york-yankees-wmns-beaded-beige": {
       "handle": "gorra-new-era-9forty-new-york-yankees-wmns-beaded-beige",
       "title": "GORRA NEW ERA 9FORTY NEW YORK YANKEES WMNS BEADED BEIGE",
@@ -13430,12 +13320,12 @@
       "created_at": "2026-08-29T12:25:17+02:00",
       "found_at": "2026-10-13T09:25:47.895791"
     },
-    "boxer-psd-rojo-king-gallo-standard-lenght-trunk": {
-      "handle": "boxer-psd-rojo-king-gallo-standard-lenght-trunk",
-      "title": "BOXER PSD ROJO KING GALLO STANDARD LENGHT TRUNK",
+    "boxer-psd-rojo-king-gallo-standard-length-trunk": {
+      "handle": "boxer-psd-rojo-king-gallo-standard-length-trunk",
+      "title": "BOXER PSD ROJO KING GALLO STANDARD LENGTH TRUNK",
       "brand": "PSD UNDERWEAR",
       "type": "ROPA INTERIOR",
-      "url": "https://areazero.biz/products/boxer-psd-rojo-king-gallo-standard-lenght-trunk",
+      "url": "https://areazero.biz/products/boxer-psd-rojo-king-gallo-standard-length-trunk",
       "price": 25.99,
       "compare": 0,
       "available": true,
@@ -13446,14 +13336,14 @@
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/boxer-psd-rojo-king-gallo-standard-lenght-trunk.jpg?width=500",
       "created_at": "2026-08-29T12:24:59+02:00",
-      "found_at": "2026-10-13T09:25:47.895794"
+      "found_at": "2026-12-02T04:20:33.584162"
     },
-    "boxer-psd-playboy-straw-playmate-standard-lenght-trunk": {
-      "handle": "boxer-psd-playboy-straw-playmate-standard-lenght-trunk",
-      "title": "BOXER PSD PLAYBOY STRAW PLAYMATE STANDARD LENGHT TRUNK",
+    "boxer-psd-playboy-straw-playmate-standard-length-trunk": {
+      "handle": "boxer-psd-playboy-straw-playmate-standard-length-trunk",
+      "title": "BOXER PSD PLAYBOY STRAW PLAYMATE STANDARD LENGTH TRUNK",
       "brand": "PSD UNDERWEAR",
       "type": "ROPA INTERIOR",
-      "url": "https://areazero.biz/products/boxer-psd-playboy-straw-playmate-standard-lenght-trunk",
+      "url": "https://areazero.biz/products/boxer-psd-playboy-straw-playmate-standard-length-trunk",
       "price": 27.99,
       "compare": 0,
       "available": true,
@@ -13464,14 +13354,14 @@
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/boxer-psd-playboy-straw-playmate-standard-lenght-trunk.jpg?width=500",
       "created_at": "2026-08-29T12:24:45+02:00",
-      "found_at": "2026-10-13T09:25:47.895797"
+      "found_at": "2026-12-02T04:20:33.584166"
     },
-    "boxer-psd-negro-playboy-snakes-standard-lenght-trunk": {
-      "handle": "boxer-psd-negro-playboy-snakes-standard-lenght-trunk",
-      "title": "BOXER PSD NEGRO PLAYBOY SNAKES STANDARD LENGHT TRUNK",
+    "boxer-psd-negro-playboy-snakes-standard-length-trunk": {
+      "handle": "boxer-psd-negro-playboy-snakes-standard-length-trunk",
+      "title": "BOXER PSD NEGRO PLAYBOY SNAKES STANDARD LENGTH TRUNK",
       "brand": "PSD UNDERWEAR",
       "type": "ROPA INTERIOR",
-      "url": "https://areazero.biz/products/boxer-psd-negro-playboy-snakes-standard-lenght-trunk",
+      "url": "https://areazero.biz/products/boxer-psd-negro-playboy-snakes-standard-length-trunk",
       "price": 27.99,
       "compare": 0,
       "available": true,
@@ -13482,14 +13372,14 @@
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/boxer-psd-negro-playboy-snakes-standard-lenght-trunk.jpg?width=500",
       "created_at": "2026-08-29T12:24:29+02:00",
-      "found_at": "2026-10-13T09:25:47.895800"
+      "found_at": "2026-12-02T04:20:33.584171"
     },
-    "tripack-boxers-psd-gold-rush-standard-lenght-trunk": {
-      "handle": "tripack-boxers-psd-gold-rush-standard-lenght-trunk",
-      "title": "TRIPACK BOXERS PSD GOLD RUSH STANDARD LENGHT TRUNK",
+    "tripack-boxers-psd-gold-rush-standard-length-trunk": {
+      "handle": "tripack-boxers-psd-gold-rush-standard-length-trunk",
+      "title": "TRIPACK BOXERS PSD GOLD RUSH STANDARD LENGTH TRUNK",
       "brand": "PSD UNDERWEAR",
       "type": "ROPA INTERIOR",
-      "url": "https://areazero.biz/products/tripack-boxers-psd-gold-rush-standard-lenght-trunk",
+      "url": "https://areazero.biz/products/tripack-boxers-psd-gold-rush-standard-length-trunk",
       "price": 64.99,
       "compare": 0,
       "available": true,
@@ -13500,14 +13390,14 @@
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/tripack-boxers-psd-gold-rush-standard-lenght-trunk.jpg?width=500",
       "created_at": "2026-08-29T12:23:58+02:00",
-      "found_at": "2026-10-13T09:25:47.895802"
+      "found_at": "2026-12-02T04:20:33.584176"
     },
-    "boxer-psd-negro-oso-grizzlie-standard-lenght-trunk": {
-      "handle": "boxer-psd-negro-oso-grizzlie-standard-lenght-trunk",
-      "title": "BOXER PSD NEGRO OSO GRIZZLIE STANDARD LENGHT TRUNK",
+    "boxer-psd-negro-oso-grizzlie-standard-length-trunk": {
+      "handle": "boxer-psd-negro-oso-grizzlie-standard-length-trunk",
+      "title": "BOXER PSD NEGRO OSO GRIZZLIE STANDARD LENGTH TRUNK",
       "brand": "PSD UNDERWEAR",
       "type": "ROPA INTERIOR",
-      "url": "https://areazero.biz/products/boxer-psd-negro-oso-grizzlie-standard-lenght-trunk",
+      "url": "https://areazero.biz/products/boxer-psd-negro-oso-grizzlie-standard-length-trunk",
       "price": 25.99,
       "compare": 0,
       "available": true,
@@ -13517,14 +13407,14 @@
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/boxer-psd-negro-oso-grizzlie-standard-lenght-trunk.jpg?width=500",
       "created_at": "2026-08-29T12:23:45+02:00",
-      "found_at": "2026-10-13T09:25:47.895805"
+      "found_at": "2026-12-02T04:20:33.584180"
     },
-    "boxer-psd-morado-playboy-bubble-standard-lenght-trunk": {
-      "handle": "boxer-psd-morado-playboy-bubble-standard-lenght-trunk",
-      "title": "BOXER PSD MORADO PLAYBOY BUBBLE STANDARD LENGHT TRUNK",
+    "boxer-psd-morado-playboy-bubble-standard-length-trunk": {
+      "handle": "boxer-psd-morado-playboy-bubble-standard-length-trunk",
+      "title": "BOXER PSD MORADO PLAYBOY BUBBLE STANDARD LENGTH TRUNK",
       "brand": "PSD UNDERWEAR",
       "type": "ROPA INTERIOR",
-      "url": "https://areazero.biz/products/boxer-psd-morado-playboy-bubble-standard-lenght-trunk",
+      "url": "https://areazero.biz/products/boxer-psd-morado-playboy-bubble-standard-length-trunk",
       "price": 27.99,
       "compare": 0,
       "available": true,
@@ -13535,7 +13425,7 @@
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/boxer-psd-morado-playboy-bubble-standard-lenght-trunk.jpg?width=500",
       "created_at": "2026-08-29T12:23:31+02:00",
-      "found_at": "2026-10-13T09:25:47.895808"
+      "found_at": "2026-12-02T04:20:33.584184"
     },
     "gorra-von-dutch-marino-terry-patch-beige-blue-trucker-cap": {
       "handle": "gorra-von-dutch-marino-terry-patch-beige-blue-trucker-cap",
@@ -15635,22 +15525,6 @@
       "created_at": "2026-07-10T12:25:53+02:00",
       "found_at": "2026-10-13T09:25:49.522761"
     },
-    "gorra-new-era-negra-wmns-diamante-pu-9forty-mc-neyyan": {
-      "handle": "gorra-new-era-negra-wmns-diamante-pu-9forty-mc-neyyan",
-      "title": "GORRA NEW ERA 9FORTY NEW YORK YANKEES MLB WMNS DIAMANTE PU NEGRA",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-negra-wmns-diamante-pu-9forty-mc-neyyan",
-      "price": 36.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-negra-wmns-diamante-pu-9forty-mc-neyyan.jpg?width=500",
-      "created_at": "2026-07-10T12:25:32+02:00",
-      "found_at": "2026-10-13T09:25:49.522764"
-    },
     "gorra-new-era-negra-yankees-sporty-apex-neyyan": {
       "handle": "gorra-new-era-negra-yankees-sporty-apex-neyyan",
       "title": "GORRA NEW ERA NEW YORK YANKEES MLB SPORTY APEX NEGRA",
@@ -16195,7 +16069,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "7 5/8",
         "7 3/4"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-beige-yankees-cooperstown-logo-59fifty-lp-neyyan.jpg?width=500",
@@ -16847,6 +16720,7 @@
       "sizes": [
         "XS",
         "S",
+        "M",
         "XXL"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/camiseta-new-era-marino-san-diego-padres-nos-mlb-regular-tee-sadpad.jpg?width=500",
@@ -17037,5 +16911,5 @@
       "found_at": "2026-11-27T00:59:41.413045"
     }
   },
-  "last_check": "2026-12-01T07:37:55.515570"
+  "last_check": "2026-12-02T04:20:34.966487"
 }
