@@ -4783,10 +4783,8 @@
       "url": "https://areazero.biz/products/sudadera-santa-cruz-x-pokemon-negra-tcg-hand-zip-hooded-sweatshirt",
       "price": 94.99,
       "compare": 0,
-      "available": true,
-      "sizes": [
-        "L"
-      ],
+      "available": false,
+      "sizes": [],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/6.png?width=500",
       "created_at": "2026-10-16T18:48:10+02:00",
       "found_at": "2026-10-16T19:52:59.127789"
@@ -5611,6 +5609,7 @@
       "compare": 0,
       "available": true,
       "sizes": [
+        "S",
         "M",
         "L",
         "XL",
@@ -5651,7 +5650,6 @@
       "available": true,
       "sizes": [
         "S",
-        "M",
         "L",
         "XL",
         "XXL"
@@ -5670,6 +5668,7 @@
       "compare": 0,
       "available": true,
       "sizes": [
+        "S",
         "M",
         "L",
         "XL",
@@ -6047,6 +6046,7 @@
       "compare": 0,
       "available": true,
       "sizes": [
+        "S",
         "M",
         "L",
         "XL",
@@ -9046,10 +9046,8 @@
       "url": "https://areazero.biz/products/gorra-l-ab-c-o-off-white-beige-clamp-arrows-curved-brim-trucker-cap",
       "price": 69.99,
       "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
+      "available": false,
+      "sizes": [],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/LAB7200169-BIR-FLOAT-3.jpg?width=500",
       "created_at": "2026-09-30T11:30:19+02:00",
       "found_at": "2026-10-13T09:25:46.371852"
@@ -12775,10 +12773,8 @@
       "url": "https://areazero.biz/products/bolsa-de-deporte-sprayground-negra-sharks-in-paris-wtf-bubbly-black-check-duffle",
       "price": 189.99,
       "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
+      "available": false,
+      "sizes": [],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/bolsa-de-deporte-sprayground-negra-shark-in-paris-wtf-bubbly-bkacl-check-duffle.jpg?width=500",
       "created_at": "2026-09-01T13:33:03+02:00",
       "found_at": "2026-10-13T09:25:47.895690"
@@ -14289,10 +14285,8 @@
       "url": "https://areazero.biz/products/gorra-von-dutch-rosa-royalp-diamond-logo-trucker-cap",
       "price": 34.99,
       "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
+      "available": false,
+      "sizes": [],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-von-dutch-rosa-royalp-diamond-logo-trucker-cap.jpg?width=500",
       "created_at": "2026-07-24T21:52:58+02:00",
       "found_at": "2026-10-13T09:25:47.895980"
@@ -16844,5 +16838,5 @@
       "found_at": "2026-11-27T00:59:41.413045"
     }
   },
-  "last_check": "2026-12-03T08:57:36.777243"
+  "last_check": "2026-12-03T18:43:58.856071"
 }
