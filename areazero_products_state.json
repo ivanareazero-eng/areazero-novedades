@@ -571,7 +571,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "S",
         "M",
         "L",
         "XL",
@@ -669,7 +668,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "S",
         "M",
         "L",
         "XL",
@@ -1422,10 +1420,8 @@
       "sizes": [
         "XS",
         "S",
-        "M",
         "L",
-        "XL",
-        "XXL"
+        "XL"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/pantalon-negro-side-pockets-jogger-pant.jpg?width=500",
       "created_at": "2026-11-24T20:45:35+01:00",
@@ -4775,20 +4771,6 @@
       "created_at": "2026-10-16T18:48:19+02:00",
       "found_at": "2026-10-16T19:52:59.127778"
     },
-    "sudadera-santa-cruz-x-pokemon-negra-tcg-hand-zip-hooded-sweatshirt": {
-      "handle": "sudadera-santa-cruz-x-pokemon-negra-tcg-hand-zip-hooded-sweatshirt",
-      "title": "SUDADERA SANTA CRUZ X POKEMON NEGRA TCG HAND ZIP HOODED SWEATSHIRT",
-      "brand": "SANTA CRUZ",
-      "type": "SUDADERAS",
-      "url": "https://areazero.biz/products/sudadera-santa-cruz-x-pokemon-negra-tcg-hand-zip-hooded-sweatshirt",
-      "price": 94.99,
-      "compare": 0,
-      "available": false,
-      "sizes": [],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/6.png?width=500",
-      "created_at": "2026-10-16T18:48:10+02:00",
-      "found_at": "2026-10-16T19:52:59.127789"
-    },
     "sudadera-santa-cruz-x-pokemon-negra-energy-dot-hoodie": {
       "handle": "sudadera-santa-cruz-x-pokemon-negra-energy-dot-hoodie",
       "title": "SUDADERA SANTA CRUZ X POKEMON NEGRA ENERGY DOT HOODIE",
@@ -5884,7 +5866,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "L",
         "XL"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/cazadora-grimey-negra-the-props-reversible-leopard-hooded-jacket.jpg?width=500",
@@ -6064,10 +6045,8 @@
       "url": "https://areazero.biz/products/gorra-tical-x-grimey-negra-nueva-york-snapback-cap",
       "price": 44.99,
       "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
+      "available": false,
+      "sizes": [],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-tical-x-grimey-negra-nueva-york-snapback-cap.jpg?width=500",
       "created_at": "2026-10-15T19:46:36+02:00",
       "found_at": "2026-10-15T20:15:56.001978"
@@ -6151,7 +6130,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "XS",
         "S",
         "M",
         "L"
@@ -8767,7 +8745,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "M",
         "L"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/cazadora-blanca-brooklin-23-faux-fur-jacket.jpg?width=500",
@@ -9038,20 +9015,6 @@
       "created_at": "2026-09-30T11:30:23+02:00",
       "found_at": "2026-10-13T09:25:46.371849"
     },
-    "gorra-l-ab-c-o-off-white-beige-clamp-arrows-curved-brim-trucker-cap": {
-      "handle": "gorra-l-ab-c-o-off-white-beige-clamp-arrows-curved-brim-trucker-cap",
-      "title": "GORRA L/AB c/o Off-White BEIGE CLAMP ARROWS CURVED BRIM TRUCKER CAP",
-      "brand": "L/AB c/o Off-White™",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-l-ab-c-o-off-white-beige-clamp-arrows-curved-brim-trucker-cap",
-      "price": 69.99,
-      "compare": 0,
-      "available": false,
-      "sizes": [],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/LAB7200169-BIR-FLOAT-3.jpg?width=500",
-      "created_at": "2026-09-30T11:30:19+02:00",
-      "found_at": "2026-10-13T09:25:46.371852"
-    },
     "gorra-l-ab-c-o-off-white-verde-embroidered-flat-brim-twill-cap": {
       "handle": "gorra-l-ab-c-o-off-white-verde-embroidered-flat-brim-twill-cap",
       "title": "GORRA L/AB c/o Off-White VERDE EMBROIDERED FLAT BRIM TWILL CAP",
@@ -9292,9 +9255,7 @@
       "sizes": [
         "XS",
         "S",
-        "M",
-        "L",
-        "XL"
+        "L"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/chandal-lacoste-blanco-colourblock-classic-logo-tracksuit.jpg?width=500",
       "created_at": "2026-09-28T15:58:12+02:00",
@@ -9332,7 +9293,6 @@
       "available": true,
       "sizes": [
         "XS",
-        "S",
         "M",
         "L",
         "XL",
@@ -12685,22 +12645,6 @@
       "created_at": "2026-09-01T13:37:23+02:00",
       "found_at": "2026-10-13T09:25:47.895671"
     },
-    "mochila-sprayground-marron-brown-and-cream-drip-check-shark-backpack": {
-      "handle": "mochila-sprayground-marron-brown-and-cream-drip-check-shark-backpack",
-      "title": "MOCHILA SPRAYGROUND MARRON BROWN AND CREAM DRIP CHECK SHARK BACKPACK",
-      "brand": "SPRAYGROUND",
-      "type": "MOCHILAS",
-      "url": "https://areazero.biz/products/mochila-sprayground-marron-brown-and-cream-drip-check-shark-backpack",
-      "price": 119.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/mochila-sprayground-marron-brown-and-cream-drip-check-shark-backpack.jpg?width=500",
-      "created_at": "2026-09-01T13:36:13+02:00",
-      "found_at": "2026-12-02T04:20:33.584010"
-    },
     "estuche-sprayground-billetes-money-banks-pouch": {
       "handle": "estuche-sprayground-billetes-money-banks-pouch",
       "title": "ESTUCHE SPRAYGROUND BILLETES MONEY BANKS POUCH",
@@ -12764,20 +12708,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/maleta-sprayground-negra-sharks-in-paris-wtf-bubbly-black-check-full-size-luggage.jpg?width=500",
       "created_at": "2026-09-01T13:33:18+02:00",
       "found_at": "2026-10-13T09:25:47.895688"
-    },
-    "bolsa-de-deporte-sprayground-negra-sharks-in-paris-wtf-bubbly-black-check-duffle": {
-      "handle": "bolsa-de-deporte-sprayground-negra-sharks-in-paris-wtf-bubbly-black-check-duffle",
-      "title": "BOLSA DE DEPORTE SPRAYGROUND NEGRA SHARKS IN PARIS WTF BUBBLY BLACK CHECK DUFFLE",
-      "brand": "SPRAYGROUND",
-      "type": "MALETAS",
-      "url": "https://areazero.biz/products/bolsa-de-deporte-sprayground-negra-sharks-in-paris-wtf-bubbly-black-check-duffle",
-      "price": 189.99,
-      "compare": 0,
-      "available": false,
-      "sizes": [],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/bolsa-de-deporte-sprayground-negra-shark-in-paris-wtf-bubbly-bkacl-check-duffle.jpg?width=500",
-      "created_at": "2026-09-01T13:33:03+02:00",
-      "found_at": "2026-10-13T09:25:47.895690"
     },
     "gorra-von-dutch-negra-leopard-foil-trucker-cap": {
       "handle": "gorra-von-dutch-negra-leopard-foil-trucker-cap",
@@ -14063,7 +13993,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "L",
         "XL"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/camiseta-upscale-negra-2pac-fck-the-world-oversized-tee.jpg?width=500",
@@ -14276,20 +14205,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-von-dutch-rosa-cheetah-print-trucker-cap.jpg?width=500",
       "created_at": "2026-07-24T21:53:50+02:00",
       "found_at": "2026-10-13T09:25:47.895977"
-    },
-    "gorra-von-dutch-rosa-royalp-diamond-logo-trucker-cap": {
-      "handle": "gorra-von-dutch-rosa-royalp-diamond-logo-trucker-cap",
-      "title": "GORRA VON DUTCH ROSA ROYALP DIAMOND LOGO TRUCKER CAP",
-      "brand": "VON DUTCH",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-von-dutch-rosa-royalp-diamond-logo-trucker-cap",
-      "price": 34.99,
-      "compare": 0,
-      "available": false,
-      "sizes": [],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-von-dutch-rosa-royalp-diamond-logo-trucker-cap.jpg?width=500",
-      "created_at": "2026-07-24T21:52:58+02:00",
-      "found_at": "2026-10-13T09:25:47.895980"
     },
     "gorra-new-era-marino-dodgers-mlb-recycled-9forty-losdod": {
       "handle": "gorra-new-era-marino-dodgers-mlb-recycled-9forty-losdod",
@@ -16288,22 +16203,6 @@
       "created_at": "2026-07-03T01:53:29+02:00",
       "found_at": "2026-10-13T09:25:49.522931"
     },
-    "gorra-new-era-roja-bulls-nba-outline-9forty-chibul": {
-      "handle": "gorra-new-era-roja-bulls-nba-outline-9forty-chibul",
-      "title": "GORRA NEW ERA 9FORTY CHICAGO BULLS NBA OUTLINE ROJA",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-roja-bulls-nba-outline-9forty-chibul",
-      "price": 25.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-roja-bulls-nba-outline-9forty-chibul.jpg?width=500",
-      "created_at": "2026-07-03T01:53:03+02:00",
-      "found_at": "2026-10-13T09:25:49.522934"
-    },
     "gorra-new-era-verde-dodgers-flawless-mesh-9forty-losdod": {
       "handle": "gorra-new-era-verde-dodgers-flawless-mesh-9forty-losdod",
       "title": "GORRA NEW ERA 9FORTY LOS ANGELES DODGERS MLB FLAWLESS MESH VERDE",
@@ -16820,23 +16719,7 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/capillo-jason-markk-ultra-delicates-cleaning-brush.jpg?width=500",
       "created_at": "2026-07-02T15:17:20+02:00",
       "found_at": "2026-10-13T09:25:49.523017"
-    },
-    "sofsole-gel-cleaner": {
-      "handle": "sofsole-gel-cleaner",
-      "title": "SOFSOLE GEL CLEANER",
-      "brand": "SOFSOLE",
-      "type": "ACCESORIOS",
-      "url": "https://areazero.biz/products/sofsole-gel-cleaner",
-      "price": 7.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/sofsole-gel-cleaner.jpg?width=500",
-      "created_at": "2026-07-02T15:17:11+02:00",
-      "found_at": "2026-11-27T00:59:41.413045"
     }
   },
-  "last_check": "2026-12-03T18:43:58.856071"
+  "last_check": "2026-12-04T15:52:48.908336"
 }
