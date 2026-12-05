@@ -1,5 +1,93 @@
 {
   "products": {
+    "chaqueta-fred-perry-cruda-contrast-tape-track-jacket-2": {
+      "handle": "chaqueta-fred-perry-cruda-contrast-tape-track-jacket-2",
+      "title": "CHAQUETA FRED PERRY CRUDA CONTRAST TAPE TRACK JACKET",
+      "brand": "FRED PERRY",
+      "type": "CHAQUETAS",
+      "url": "https://areazero.biz/products/chaqueta-fred-perry-cruda-contrast-tape-track-jacket-2",
+      "price": 154.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "Crudo",
+        "Crudo",
+        "Crudo",
+        "Crudo"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/chaqueta-fred-perry-cruda-contrast-tape-track-jacket_6e289865-d50c-4f6c-9f14-b48a49b46719.jpg?width=500",
+      "created_at": "2026-12-04T17:14:18+01:00",
+      "found_at": "2026-12-05T16:18:48.876377"
+    },
+    "magnetic-capclip-welcome-to-las-vegas": {
+      "handle": "magnetic-capclip-welcome-to-las-vegas",
+      "title": "MAGNETIC CAPCLIP WELCOME TO LAS VEGAS",
+      "brand": "PIN",
+      "type": "PINS",
+      "url": "https://areazero.biz/products/magnetic-capclip-welcome-to-las-vegas",
+      "price": 4.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "Multicolor"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/magnetic-capclip-welcome-to-las-vegas.jpg?width=500",
+      "created_at": "2026-12-04T17:14:16+01:00",
+      "found_at": "2026-12-05T16:18:48.876398"
+    },
+    "camiseta-santa-cruz-negra-o-brien-scream-reaper-tee": {
+      "handle": "camiseta-santa-cruz-negra-o-brien-scream-reaper-tee",
+      "title": "CAMISETA SANTA CRUZ NEGRA O'BRIEN SCREAM REAPER TEE",
+      "brand": "SANTA CRUZ",
+      "type": "CAMISETAS",
+      "url": "https://areazero.biz/products/camiseta-santa-cruz-negra-o-brien-scream-reaper-tee",
+      "price": 34.19,
+      "compare": 37.99,
+      "available": true,
+      "sizes": [
+        "Negro",
+        "Negro"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/camiseta-santa-cruz-negra-obrien-scream-reaper-tee_7b0d2a17-82ee-41ba-a40f-926266b0d981.jpg?width=500",
+      "created_at": "2026-12-04T17:14:15+01:00",
+      "found_at": "2026-12-05T16:18:48.876405"
+    },
+    "camiseta-santa-cruz-blanca-o-brien-scream-reaper-tee": {
+      "handle": "camiseta-santa-cruz-blanca-o-brien-scream-reaper-tee",
+      "title": "CAMISETA SANTA CRUZ BLANCA O'BRIEN SCREAM REAPER TEE",
+      "brand": "SANTA CRUZ",
+      "type": "CAMISETAS",
+      "url": "https://areazero.biz/products/camiseta-santa-cruz-blanca-o-brien-scream-reaper-tee",
+      "price": 34.19,
+      "compare": 37.99,
+      "available": true,
+      "sizes": [
+        "Blanco",
+        "Blanco",
+        "Blanco",
+        "Blanco"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/camiseta-santa-cruz-blanca-obrien-scream-reaper-tee.jpg?width=500",
+      "created_at": "2026-12-04T17:14:13+01:00",
+      "found_at": "2026-12-05T16:18:48.876412"
+    },
+    "pantalon-beige-zipped-pocket-basic-jogger": {
+      "handle": "pantalon-beige-zipped-pocket-basic-jogger",
+      "title": "PANTALON OVER STREET BEIGE ZIPPED POCKET BASIC JOGGER",
+      "brand": "OVER STREET",
+      "type": "PANTALONES",
+      "url": "https://areazero.biz/products/pantalon-beige-zipped-pocket-basic-jogger",
+      "price": 15.99,
+      "compare": 19.99,
+      "available": true,
+      "sizes": [
+        "Verdoso",
+        "Beige"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/pantalon-verde-zipped-pocket-basic-jogger_3dbf9f97-37c5-4f7a-aa47-74b329d590e6.jpg?width=500",
+      "created_at": "2026-12-04T17:14:12+01:00",
+      "found_at": "2026-12-05T16:18:48.876418"
+    },
     "boxer-ovst-rosa-graffiti-drip-standard-lenght-brief": {
       "handle": "boxer-ovst-rosa-graffiti-drip-standard-lenght-brief",
       "title": "BOXER OVER STREET ROSA GRAFFITI DRIP STANDARD LENGTH BRIEF",
@@ -650,7 +738,6 @@
       "available": true,
       "sizes": [
         "S",
-        "M",
         "L",
         "XL",
         "XXL"
@@ -728,7 +815,7 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "M",
+        "L",
         "XL",
         "XXL"
       ],
@@ -4903,22 +4990,6 @@
       "created_at": "2026-10-16T18:40:39+02:00",
       "found_at": "2026-10-16T19:52:59.127875"
     },
-    "gorra-new-era-new-york-yankees-9forty-wmns-rose-sequin-cruda": {
-      "handle": "gorra-new-era-new-york-yankees-9forty-wmns-rose-sequin-cruda",
-      "title": "GORRA NEW ERA NEW YORK YANKEES 9FORTY WMNS ROSE SEQUIN CRUDA",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-new-york-yankees-9forty-wmns-rose-sequin-cruda",
-      "price": 29.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-new-york-yankees-9forty-wmns-rose-sequin-cruda.jpg?width=500",
-      "created_at": "2026-10-16T18:40:28+02:00",
-      "found_at": "2026-10-16T19:52:59.127881"
-    },
     "gorra-new-era-new-york-yankees-9forty-pu-weave-beige": {
       "handle": "gorra-new-era-new-york-yankees-9forty-pu-weave-beige",
       "title": "GORRA NEW ERA NEW YORK YANKEES 9FORTY PU WEAVE BEIGE",
@@ -4934,6 +5005,22 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-new-york-yankees-9forty-pu-weave-beige.jpg?width=500",
       "created_at": "2026-10-16T18:40:17+02:00",
       "found_at": "2026-10-16T19:52:59.127887"
+    },
+    "gorra-new-era-new-york-yankees-9forty-pu-weave-negra": {
+      "handle": "gorra-new-era-new-york-yankees-9forty-pu-weave-negra",
+      "title": "GORRA NEW ERA NEW YORK YANKEES 9FORTY PU WEAVE NEGRA",
+      "brand": "NEW ERA",
+      "type": "GORRAS",
+      "url": "https://areazero.biz/products/gorra-new-era-new-york-yankees-9forty-pu-weave-negra",
+      "price": 34.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "TU"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-new-york-yankees-9forty-pu-weave-negra.jpg?width=500",
+      "created_at": "2026-10-16T18:40:06+02:00",
+      "found_at": "2026-12-05T16:18:50.456790"
     },
     "gorra-new-era-new-york-yankees-9forty-wmns-ocelot-print-marron": {
       "handle": "gorra-new-era-new-york-yankees-9forty-wmns-ocelot-print-marron",
@@ -5131,6 +5218,23 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-chicago-white-sox-59fifty-cord-down-flap-negra.jpg?width=500",
       "created_at": "2026-10-16T18:37:49+02:00",
       "found_at": "2026-10-16T19:52:59.127976"
+    },
+    "gorra-new-era-new-york-yankees-59fifty-wire-negra": {
+      "handle": "gorra-new-era-new-york-yankees-59fifty-wire-negra",
+      "title": "GORRA NEW ERA NEW YORK YANKEES 59FIFTY WIRE NEGRA",
+      "brand": "NEW ERA",
+      "type": "GORRAS",
+      "url": "https://areazero.biz/products/gorra-new-era-new-york-yankees-59fifty-wire-negra",
+      "price": 54.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "7 1/8",
+        "7 1/4"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-new-york-yankees-59fifty-wire-negra.jpg?width=500",
+      "created_at": "2026-10-16T18:37:30+02:00",
+      "found_at": "2026-12-05T16:18:50.456834"
     },
     "gorra-new-era-los-angeles-dodgers-59fifty-cooperstown-floral-gris": {
       "handle": "gorra-new-era-los-angeles-dodgers-59fifty-cooperstown-floral-gris",
@@ -5942,20 +6046,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/cazadora-grimey-marron-wild-one-pu-leather-jacket-washed-brown.jpg?width=500",
       "created_at": "2026-10-15T19:46:49+02:00",
       "found_at": "2026-10-15T20:15:56.001971"
-    },
-    "gorra-tical-x-grimey-negra-nueva-york-snapback-cap": {
-      "handle": "gorra-tical-x-grimey-negra-nueva-york-snapback-cap",
-      "title": "GORRA TICAL X GRIMEY NEGRA NUEVA YORK SNAPBACK CAP",
-      "brand": "GRIMEY",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-tical-x-grimey-negra-nueva-york-snapback-cap",
-      "price": 44.99,
-      "compare": 0,
-      "available": false,
-      "sizes": [],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-tical-x-grimey-negra-nueva-york-snapback-cap.jpg?width=500",
-      "created_at": "2026-10-15T19:46:36+02:00",
-      "found_at": "2026-10-15T20:15:56.001978"
     },
     "gorra-tical-x-grimey-negra-snapback-cap": {
       "handle": "gorra-tical-x-grimey-negra-snapback-cap",
@@ -8593,22 +8683,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/cazadora-negra-brooklin-23-faux-fur-jacket.jpg?width=500",
       "created_at": "2026-09-30T15:06:39+02:00",
       "found_at": "2026-10-19T21:25:21.011780"
-    },
-    "cazadora-blanca-brooklyn-23-faux-fur-jacket": {
-      "handle": "cazadora-blanca-brooklyn-23-faux-fur-jacket",
-      "title": "CAZADORA OVER STREET BLANCA BROOKLYN 23 FAUX FUR JACKET",
-      "brand": "OVER STREET",
-      "type": "ABRIGOS",
-      "url": "https://areazero.biz/products/cazadora-blanca-brooklyn-23-faux-fur-jacket",
-      "price": 59.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "L"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/cazadora-blanca-brooklin-23-faux-fur-jacket.jpg?width=500",
-      "created_at": "2026-09-30T15:06:22+02:00",
-      "found_at": "2026-10-19T21:25:21.011787"
     },
     "sudadera-tostada-new-york-state-of-mind-velour-hoodie": {
       "handle": "sudadera-tostada-new-york-state-of-mind-velour-hoodie",
@@ -16551,5 +16625,5 @@
       "found_at": "2026-10-13T09:25:49.523017"
     }
   },
-  "last_check": "2026-12-04T23:47:00.515608"
+  "last_check": "2026-12-05T16:18:53.808404"
 }
