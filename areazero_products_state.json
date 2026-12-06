@@ -1595,22 +1595,6 @@
       "created_at": "2026-11-23T17:07:11+01:00",
       "found_at": "2026-11-27T00:59:37.181284"
     },
-    "portagorras-new-era-denim-6-pack-carrier-vaquero": {
-      "handle": "portagorras-new-era-denim-6-pack-carrier-vaquero",
-      "title": "PORTAGORRAS NEW ERA DENIM 6 PACK CARRIER VAQUERO",
-      "brand": "NEW ERA",
-      "type": "BOLSOS Y BANDOLERAS",
-      "url": "https://areazero.biz/products/portagorras-new-era-denim-6-pack-carrier-vaquero",
-      "price": 37.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/portagorras-new-era-denim-6-pack-carrier-vaquero.jpg?width=500",
-      "created_at": "2026-11-23T17:07:06+01:00",
-      "found_at": "2026-11-27T00:59:37.181288"
-    },
     "portagorras-new-era-denim-2-pack-carrier-vaquero": {
       "handle": "portagorras-new-era-denim-2-pack-carrier-vaquero",
       "title": "PORTAGORRAS NEW ERA DENIM 2 PACK CARRIER VAQUERO",
@@ -3099,8 +3083,7 @@
       "sizes": [
         "M",
         "L",
-        "XL",
-        "XXL"
+        "XL"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/camiseta-fanatics-new-england-patriots-60-core-foundation-nfl-jersey.jpg?width=500",
       "created_at": "2026-10-29T15:04:16+01:00",
@@ -5352,22 +5335,6 @@
       "created_at": "2026-10-16T18:33:37+02:00",
       "found_at": "2026-10-16T19:52:59.128058"
     },
-    "gorra-new-era-chicago-white-sox-950-a-frame-evergreen-negra": {
-      "handle": "gorra-new-era-chicago-white-sox-950-a-frame-evergreen-negra",
-      "title": "GORRA NEW ERA CHICAGO WHITE SOX 950 A FRAME EVERGREEN NEGRA",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-chicago-white-sox-950-a-frame-evergreen-negra",
-      "price": 40.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-chicago-white-sox-950-a-frame-evergreen-negra.jpg?width=500",
-      "created_at": "2026-10-16T18:33:23+02:00",
-      "found_at": "2026-10-16T19:52:59.128063"
-    },
     "gorra-new-era-los-angeles-dodgers-950-a-frame-evergreen-royal": {
       "handle": "gorra-new-era-los-angeles-dodgers-950-a-frame-evergreen-royal",
       "title": "GORRA NEW ERA LOS ANGELES DODGERS 950 A FRAME EVERGREEN ROYAL",
@@ -6094,7 +6061,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "S",
         "M",
         "L",
         "XL"
@@ -9424,22 +9390,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/zapatillas-lacoste-blancas-neo-shots-sneakers.jpg?width=500",
       "created_at": "2026-09-28T15:51:48+02:00",
       "found_at": "2026-10-13T09:25:46.371948"
-    },
-    "mochila-sprayground-negra-black-toon-shark-mini-backpack": {
-      "handle": "mochila-sprayground-negra-black-toon-shark-mini-backpack",
-      "title": "MOCHILA SPRAYGROUND NEGRA BLACK TOON SHARK MINI BACKPACK",
-      "brand": "SPRAYGROUND",
-      "type": "MOCHILAS",
-      "url": "https://areazero.biz/products/mochila-sprayground-negra-black-toon-shark-mini-backpack",
-      "price": 75.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/mochila-sprayground-negra-black-toon-shark-mini-backpack.jpg?width=500",
-      "created_at": "2026-09-28T15:51:38+02:00",
-      "found_at": "2026-12-04T23:46:58.621521"
     },
     "bolsa-sprayground-negra-4am-red-shark-carry-on-duffle-bag": {
       "handle": "bolsa-sprayground-negra-4am-red-shark-carry-on-duffle-bag",
@@ -14886,6 +14836,8 @@
       "compare": 0,
       "available": true,
       "sizes": [
+        "M",
+        "M",
         "L",
         "L",
         "XL",
@@ -16518,5 +16470,5 @@
       "found_at": "2026-10-13T09:25:49.523017"
     }
   },
-  "last_check": "2026-12-06T16:19:42.030247"
+  "last_check": "2026-12-06T23:12:45.731933"
 }
