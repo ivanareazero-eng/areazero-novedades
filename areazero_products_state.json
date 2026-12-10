@@ -1,5 +1,22 @@
 {
   "products": {
+    "chaqueta-fred-perry-negra-contrast-tape-trackjacket": {
+      "handle": "chaqueta-fred-perry-negra-contrast-tape-trackjacket",
+      "title": "CHAQUETA FRED PERRY NEGRA CONTRAST TAPE TRACKJACKET",
+      "brand": "FRED PERRY",
+      "type": "CHAQUETAS",
+      "url": "https://areazero.biz/products/chaqueta-fred-perry-negra-contrast-tape-trackjacket",
+      "price": 154.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "Negro",
+        "Negro"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/chaqueta-fred-perry-negra-contrast-tape-trackjacket_d66c8cd1-eff6-4dba-a87f-02876ce3c89a.jpg?width=500",
+      "created_at": "2026-12-09T10:37:55+01:00",
+      "found_at": "2026-12-10T06:44:18.608441"
+    },
     "chaqueta-fred-perry-cruda-contrast-tape-track-jacket-2": {
       "handle": "chaqueta-fred-perry-cruda-contrast-tape-track-jacket-2",
       "title": "CHAQUETA FRED PERRY CRUDA CONTRAST TAPE TRACK JACKET",
@@ -16527,5 +16544,5 @@
       "found_at": "2026-10-13T09:25:49.523017"
     }
   },
-  "last_check": "2026-12-09T22:21:12.271448"
+  "last_check": "2026-12-10T06:44:22.908475"
 }
