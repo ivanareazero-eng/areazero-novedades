@@ -67,7 +67,7 @@
     "bote-spray-flame-orange-signal-red": {
       "handle": "bote-spray-flame-orange-signal-red",
       "title": "BOTE SPRAY FLAME ORANGE SIGNAL RED",
-      "brand": "MOLOTOW",
+      "brand": "FLAME",
       "type": "ACCESORIOS",
       "url": "https://areazero.biz/products/bote-spray-flame-orange-signal-red",
       "price": 4.99,
@@ -83,7 +83,7 @@
     "bote-spray-flame-orange-deep-black": {
       "handle": "bote-spray-flame-orange-deep-black",
       "title": "BOTE SPRAY FLAME ORANGE DEEP BLACK",
-      "brand": "MOLOTOW",
+      "brand": "FLAME",
       "type": "ACCESORIOS",
       "url": "https://areazero.biz/products/bote-spray-flame-orange-deep-black",
       "price": 4.99,
@@ -99,7 +99,7 @@
     "bote-spray-flame-orange-ultra-chrome": {
       "handle": "bote-spray-flame-orange-ultra-chrome",
       "title": "BOTE SPRAY FLAME ORANGE ULTRA CHROME",
-      "brand": "MOLOTOW",
+      "brand": "FLAME",
       "type": "ACCESORIOS",
       "url": "https://areazero.biz/products/bote-spray-flame-orange-ultra-chrome",
       "price": 4.99,
@@ -115,7 +115,7 @@
     "bote-spray-flame-orange-pure-white": {
       "handle": "bote-spray-flame-orange-pure-white",
       "title": "BOTE SPRAY FLAME ORANGE PURE WHITE",
-      "brand": "MOLOTOW",
+      "brand": "FLAME",
       "type": "ACCESORIOS",
       "url": "https://areazero.biz/products/bote-spray-flame-orange-pure-white",
       "price": 4.99,
@@ -879,7 +879,6 @@
       "available": true,
       "sizes": [
         "S",
-        "L",
         "XL",
         "XXL"
       ],
@@ -917,7 +916,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "M",
         "XXL"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/pantalon-negro-peak-of-freedom-jogger-pant.jpg?width=500",
@@ -1645,9 +1643,12 @@
       "compare": 0,
       "available": true,
       "sizes": [
+        "XS",
         "S",
+        "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/pantalon-negro-side-pockets-jogger-pant.jpg?width=500",
       "created_at": "2026-11-24T20:45:35+01:00",
@@ -2118,22 +2119,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-detroit-pistons-9fifty-a-frame-hardwood-classic-negra.jpg?width=500",
       "created_at": "2026-11-06T21:20:41+01:00",
       "found_at": "2026-11-06T22:00:23.152619"
-    },
-    "gorra-new-era-san-antonio-spurs-9fifty-a-frame-hardwood-classic-blanca": {
-      "handle": "gorra-new-era-san-antonio-spurs-9fifty-a-frame-hardwood-classic-blanca",
-      "title": "GORRA NEW ERA SAN ANTONIO SPURS 9FIFTY A FRAME HARDWOOD CLASSIC BLANCA",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-san-antonio-spurs-9fifty-a-frame-hardwood-classic-blanca",
-      "price": 43.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-san-antonio-spurs-9fifty-a-frame-hardwood-classic-blanca.jpg?width=500",
-      "created_at": "2026-11-06T21:20:27+01:00",
-      "found_at": "2026-12-09T22:21:07.912909"
     },
     "zapatillas-lacoste-grises-l003-neo-2261-sneakers": {
       "handle": "zapatillas-lacoste-grises-l003-neo-2261-sneakers",
@@ -3443,22 +3428,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-mitchell-_-ness-cruda-milwaukee-bucks-brown-_-cream-pro-snapback.jpg?width=500",
       "created_at": "2026-10-29T15:01:42+01:00",
       "found_at": "2026-10-29T21:44:10.369887"
-    },
-    "gorra-mitchell-ness-marron-chicago-bulls-brown-cream-snapback": {
-      "handle": "gorra-mitchell-ness-marron-chicago-bulls-brown-cream-snapback",
-      "title": "GORRA MITCHELL & NESS MARRON CHICAGO BULLS BROWN & CREAM SNAPBACK",
-      "brand": "MITCHELL & NESS",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-mitchell-ness-marron-chicago-bulls-brown-cream-snapback",
-      "price": 30.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-mitchell-_-ness-marron-chicago-bulls-brown-_-cream-snapback.jpg?width=500",
-      "created_at": "2026-10-29T15:01:15+01:00",
-      "found_at": "2026-10-29T21:44:10.369898"
     },
     "gorra-mitchell-ness-marron-boston-celtics-brown-cream-snapback": {
       "handle": "gorra-mitchell-ness-marron-boston-celtics-brown-cream-snapback",
@@ -5088,22 +5057,6 @@
       "created_at": "2026-10-16T18:40:50+02:00",
       "found_at": "2026-10-16T19:52:59.127870"
     },
-    "gorra-new-era-los-angeles-dodgers-9forty-wmns-rose-sequin-negra": {
-      "handle": "gorra-new-era-los-angeles-dodgers-9forty-wmns-rose-sequin-negra",
-      "title": "GORRA NEW ERA LOS ANGELES DODGERS 9FORTY WMNS ROSE SEQUIN NEGRA",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-los-angeles-dodgers-9forty-wmns-rose-sequin-negra",
-      "price": 29.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-los-angeles-dodgers-9forty-wmns-rose-sequin-negra.jpg?width=500",
-      "created_at": "2026-10-16T18:40:39+02:00",
-      "found_at": "2026-10-16T19:52:59.127875"
-    },
     "gorra-new-era-new-york-yankees-9forty-pu-weave-beige": {
       "handle": "gorra-new-era-new-york-yankees-9forty-pu-weave-beige",
       "title": "GORRA NEW ERA NEW YORK YANKEES 9FORTY PU WEAVE BEIGE",
@@ -5401,6 +5354,22 @@
       "created_at": "2026-10-16T18:35:49+02:00",
       "found_at": "2026-10-16T19:52:59.128014"
     },
+    "gorra-new-era-los-angeles-dodgers-59fifty-mlb-mythical-royal": {
+      "handle": "gorra-new-era-los-angeles-dodgers-59fifty-mlb-mythical-royal",
+      "title": "GORRA NEW ERA LOS ANGELES DODGERS 59FIFTY MLB MYTHICAL ROYAL",
+      "brand": "NEW ERA",
+      "type": "GORRAS",
+      "url": "https://areazero.biz/products/gorra-new-era-los-angeles-dodgers-59fifty-mlb-mythical-royal",
+      "price": 54.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "7 1/4"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-los-angeles-dodgers-59fifty-mlb-mythical-royal.jpg?width=500",
+      "created_at": "2026-10-16T18:35:20+02:00",
+      "found_at": "2026-12-12T23:02:11.605513"
+    },
     "gorra-new-era-oakland-athletics-950-a-frame-evergreen-verde": {
       "handle": "gorra-new-era-oakland-athletics-950-a-frame-evergreen-verde",
       "title": "GORRA NEW ERA OAKLAND ATHLETICS 950 A FRAME EVERGREEN VERDE",
@@ -5432,38 +5401,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-san-diego-padres-950-a-frame-evergreen-marron.jpg?width=500",
       "created_at": "2026-10-16T18:34:40+02:00",
       "found_at": "2026-10-16T19:52:59.128037"
-    },
-    "gorra-new-era-pittsbourg-pirates-950-a-frame-evergreen-negra": {
-      "handle": "gorra-new-era-pittsbourg-pirates-950-a-frame-evergreen-negra",
-      "title": "GORRA NEW ERA PITTSBURGH PIRATES 950 A FRAME EVERGREEN NEGRA",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-pittsbourg-pirates-950-a-frame-evergreen-negra",
-      "price": 40.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-pittsbourg-pirates-950-a-frame-evergreen-negra.jpg?width=500",
-      "created_at": "2026-10-16T18:34:25+02:00",
-      "found_at": "2026-12-09T22:21:09.426254"
-    },
-    "gorra-new-era-new-york-yankees-950-a-frame-evergreen-marino": {
-      "handle": "gorra-new-era-new-york-yankees-950-a-frame-evergreen-marino",
-      "title": "GORRA NEW ERA NEW YORK YANKEES 950 A FRAME EVERGREEN MARINO",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-new-york-yankees-950-a-frame-evergreen-marino",
-      "price": 40.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-new-york-yankees-950-a-frame-evergreen-marino.jpg?width=500",
-      "created_at": "2026-10-16T18:34:10+02:00",
-      "found_at": "2026-10-16T19:52:59.128048"
     },
     "gorra-new-era-philadelphia-pillies-950-a-frame-evergreen-roja": {
       "handle": "gorra-new-era-philadelphia-pillies-950-a-frame-evergreen-roja",
@@ -5696,7 +5633,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "S",
         "M",
         "L",
         "XL",
@@ -5716,7 +5652,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "M",
         "L",
         "XL",
         "XXL",
@@ -5737,7 +5672,6 @@
       "available": true,
       "sizes": [
         "S",
-        "L",
         "XL",
         "XXL"
       ],
@@ -5776,7 +5710,6 @@
       "sizes": [
         "S",
         "M",
-        "L",
         "XL",
         "XXL"
       ],
@@ -5795,7 +5728,6 @@
       "available": true,
       "sizes": [
         "S",
-        "L",
         "XL",
         "XXL"
       ],
@@ -6808,22 +6740,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/violeta-anniston-slim-222-banda-jacket.jpg?width=500",
       "created_at": "2026-10-09T12:58:04+02:00",
       "found_at": "2026-10-13T09:25:46.371441"
-    },
-    "gorro-new-era-leopard-faux-fur-trapper": {
-      "handle": "gorro-new-era-leopard-faux-fur-trapper",
-      "title": "GORRO NEW ERA LEOPARD FAUX FUR TRAPPER",
-      "brand": "NEW ERA",
-      "type": "GORROS",
-      "url": "https://areazero.biz/products/gorro-new-era-leopard-faux-fur-trapper",
-      "price": 44.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "M"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorro-new-era-leopard-faux-fur-trapper.jpg?width=500",
-      "created_at": "2026-10-09T12:57:50+02:00",
-      "found_at": "2026-12-09T22:21:09.426784"
     },
     "gorra-new-era-hell-fire-lives-9forty-e-frame-stranger-things-10-years-negra": {
       "handle": "gorra-new-era-hell-fire-lives-9forty-e-frame-stranger-things-10-years-negra",
@@ -8003,22 +7919,6 @@
       "created_at": "2026-10-09T12:37:18+02:00",
       "found_at": "2026-10-13T09:25:46.371669"
     },
-    "gorra-goorin-bros-vaquera-osito-light-denim-cuddly-trucker-cap": {
-      "handle": "gorra-goorin-bros-vaquera-osito-light-denim-cuddly-trucker-cap",
-      "title": "GORRA GOORIN BROS VAQUERA OSITO LIGHT DENIM CUDDLY TRUCKER CAP",
-      "brand": "GOORIN BROS",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-goorin-bros-vaquera-osito-light-denim-cuddly-trucker-cap",
-      "price": 44.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-goorin-bros-vaquera-osito-light-denim-cuddly-trucker-cap.jpg?width=500",
-      "created_at": "2026-10-09T12:37:11+02:00",
-      "found_at": "2026-10-13T09:25:46.371671"
-    },
     "gorra-goorin-bros-vaquera-rottweiller-dark-denim-guard-trucker-cap": {
       "handle": "gorra-goorin-bros-vaquera-rottweiller-dark-denim-guard-trucker-cap",
       "title": "GORRA GOORIN BROS VAQUERA ROTTWEILLER DARK DENIM GUARD TRUCKER CAP",
@@ -8117,8 +8017,7 @@
       "sizes": [
         "S",
         "M",
-        "L",
-        "XL"
+        "L"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/sudadera-santa-cruz-negra-web-crewneck.jpg?width=500",
       "created_at": "2026-10-05T20:31:42+02:00",
@@ -9265,8 +9164,7 @@
         "XS",
         "S",
         "M",
-        "L",
-        "XL"
+        "L"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/chandal-lacoste-blanco-colourblock-classic-logo-tracksuit.jpg?width=500",
       "created_at": "2026-09-28T15:58:12+02:00",
@@ -10720,22 +10618,6 @@
       "created_at": "2026-09-22T12:47:51+02:00",
       "found_at": "2026-10-13T09:25:47.895325"
     },
-    "gorra-lacoste-negra-toned-croco-unstructured-cap": {
-      "handle": "gorra-lacoste-negra-toned-croco-unstructured-cap",
-      "title": "GORRA LACOSTE NEGRA TONED CROCO UNSTRUCTURED CAP",
-      "brand": "LACOSTE",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-lacoste-negra-toned-croco-unstructured-cap",
-      "price": 64.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-lacoste-negra-toned-croco-unstructured-cap.jpg?width=500",
-      "created_at": "2026-09-22T12:47:20+02:00",
-      "found_at": "2026-10-13T09:25:47.895329"
-    },
     "chaqueta-lacoste-marron-monogram-paris-jacquard-jacket": {
       "handle": "chaqueta-lacoste-marron-monogram-paris-jacquard-jacket",
       "title": "CHAQUETA LACOSTE MARRON MONOGRAM PARIS JACQUARD JACKET",
@@ -11623,8 +11505,7 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "M",
-        "L"
+        "M"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/chaqueta-fred-perry-negra-zip-through-sweatshirt.jpg?width=500",
       "created_at": "2026-09-11T19:48:48+02:00",
@@ -11841,22 +11722,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/chaqueta-champion-negra-chicago-white-sox-champion-poly-trackjacket.jpg?width=500",
       "created_at": "2026-09-11T19:44:42+02:00",
       "found_at": "2026-10-13T09:25:47.895516"
-    },
-    "gorro-champion-negro-essential-beanie": {
-      "handle": "gorro-champion-negro-essential-beanie",
-      "title": "GORRO CHAMPION NEGRO ESSENTIAL BEANIE",
-      "brand": "CHAMPION",
-      "type": "GORROS",
-      "url": "https://areazero.biz/products/gorro-champion-negro-essential-beanie",
-      "price": 16.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorro-champion-negro-essential-beanie.jpg?width=500",
-      "created_at": "2026-09-11T19:44:25+02:00",
-      "found_at": "2026-12-09T22:21:10.868862"
     },
     "gorro-champion-gris-essential-beanie": {
       "handle": "gorro-champion-gris-essential-beanie",
@@ -13253,22 +13118,6 @@
       "created_at": "2026-08-29T12:22:48+02:00",
       "found_at": "2026-10-13T09:25:47.895817"
     },
-    "gorra-von-dutch-beige-naming-cafe11-trucker-cap": {
-      "handle": "gorra-von-dutch-beige-naming-cafe11-trucker-cap",
-      "title": "GORRA VON DUTCH BEIGE NAMING CAFE11 TRUCKER CAP",
-      "brand": "VON DUTCH",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-von-dutch-beige-naming-cafe11-trucker-cap",
-      "price": 34.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-von-dutch-beige-naming-cafe11-trucker-cap_b2fd5655-93fd-4479-97db-82cf773b2ddd.jpg?width=500",
-      "created_at": "2026-08-29T12:22:19+02:00",
-      "found_at": "2026-10-13T09:25:47.895822"
-    },
     "gorra-von-dutch-verde-terry-20-patch-yellow-trucker-cap": {
       "handle": "gorra-von-dutch-verde-terry-20-patch-yellow-trucker-cap",
       "title": "GORRA VON DUTCH VERDE TERRY 20 PATCH YELLOW TRUCKER CAP",
@@ -13317,22 +13166,6 @@
       "created_at": "2026-08-29T12:21:41+02:00",
       "found_at": "2026-10-13T09:25:47.895831"
     },
-    "gorra-capslab-gris-einstein-thug-life-trucker-cap": {
-      "handle": "gorra-capslab-gris-einstein-thug-life-trucker-cap",
-      "title": "GORRA CAPSLAB GRIS EINSTEIN THUG LIFE TRUCKER CAP",
-      "brand": "CAPSLAB",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-capslab-gris-einstein-thug-life-trucker-cap",
-      "price": 34.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-capslab-gris-einstein-thug-life-trucker-cap.jpg?width=500",
-      "created_at": "2026-08-29T12:20:33+02:00",
-      "found_at": "2026-10-13T09:25:47.895839"
-    },
     "gorra-capslab-verde-natural-mystik-lion-trucker-cap": {
       "handle": "gorra-capslab-verde-natural-mystik-lion-trucker-cap",
       "title": "GORRA CAPSLAB VERDE NATURAL MYSTIK LION TRUCKER CAP",
@@ -13380,22 +13213,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-capslab-negra-snoopy-silver-plate-trucker-cap.jpg?width=500",
       "created_at": "2026-08-29T12:19:55+02:00",
       "found_at": "2026-10-13T09:25:47.895848"
-    },
-    "gorra-capslab-negra-michael-jackson-distressed-cap": {
-      "handle": "gorra-capslab-negra-michael-jackson-distressed-cap",
-      "title": "GORRA CAPSLAB NEGRA MICHAEL JACKSON DISTRESSED CAP",
-      "brand": "CAPSLAB",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-capslab-negra-michael-jackson-distressed-cap",
-      "price": 34.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-capslab-negra-michael-jackson-distressed-cap.jpg?width=500",
-      "created_at": "2026-08-29T12:19:46+02:00",
-      "found_at": "2026-10-13T09:25:47.895850"
     },
     "mochila-y-lunch-jordan-blancos-air-jordan-lunch-backpack": {
       "handle": "mochila-y-lunch-jordan-blancos-air-jordan-lunch-backpack",
@@ -13986,8 +13803,7 @@
       "available": true,
       "sizes": [
         "S",
-        "M",
-        "L"
+        "M"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/camiseta-upscale-negra-biggie-ready-to-die-oversized-tee.jpg?width=500",
       "created_at": "2026-07-24T21:55:42+02:00",
@@ -14670,7 +14486,6 @@
       "compare": 17.99,
       "available": true,
       "sizes": [
-        "XS",
         "S",
         "M",
         "L",
@@ -14949,8 +14764,13 @@
       "url": "https://areazero.biz/products/tracksuit-ovst-poly-gris",
       "price": 35.98,
       "compare": 0,
-      "available": false,
-      "sizes": [],
+      "available": true,
+      "sizes": [
+        "XS",
+        "S",
+        "L",
+        "XL"
+      ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/103.jpg?width=500",
       "created_at": "2026-07-13T14:01:15+02:00",
       "found_at": "2026-10-13T09:25:49.522699"
@@ -14965,6 +14785,8 @@
       "compare": 0,
       "available": true,
       "sizes": [
+        "M",
+        "M",
         "L",
         "L",
         "XL",
@@ -16609,5 +16431,5 @@
       "found_at": "2026-10-13T09:25:49.523017"
     }
   },
-  "last_check": "2026-12-11T08:26:31.033489"
+  "last_check": "2026-12-12T23:02:14.718602"
 }
