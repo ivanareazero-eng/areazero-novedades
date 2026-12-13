@@ -5009,22 +5009,6 @@
       "created_at": "2026-10-16T18:41:54+02:00",
       "found_at": "2026-10-16T19:52:59.127837"
     },
-    "gorra-new-era-detroit-tigers-e-frame-suede-visor-marino": {
-      "handle": "gorra-new-era-detroit-tigers-e-frame-suede-visor-marino",
-      "title": "GORRA NEW ERA DETROIT TIGERS E FRAME SUEDE VISOR MARINO",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-detroit-tigers-e-frame-suede-visor-marino",
-      "price": 31.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-detroit-tigers-e-frame-suede-visor-marino.jpg?width=500",
-      "created_at": "2026-10-16T18:41:11+02:00",
-      "found_at": "2026-12-09T22:21:09.426119"
-    },
     "gorra-new-era-los-angeles-dodgers-9forty-wordmark-granate": {
       "handle": "gorra-new-era-los-angeles-dodgers-9forty-wordmark-granate",
       "title": "GORRA NEW ERA LOS ANGELES DODGERS 9FORTY WORDMARK GRANATE",
@@ -5353,22 +5337,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-los-angeles-dodgers-59fifty-poly-kanji-royal.jpg?width=500",
       "created_at": "2026-10-16T18:35:49+02:00",
       "found_at": "2026-10-16T19:52:59.128014"
-    },
-    "gorra-new-era-los-angeles-dodgers-59fifty-mlb-mythical-royal": {
-      "handle": "gorra-new-era-los-angeles-dodgers-59fifty-mlb-mythical-royal",
-      "title": "GORRA NEW ERA LOS ANGELES DODGERS 59FIFTY MLB MYTHICAL ROYAL",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-los-angeles-dodgers-59fifty-mlb-mythical-royal",
-      "price": 54.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "7 1/4"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-los-angeles-dodgers-59fifty-mlb-mythical-royal.jpg?width=500",
-      "created_at": "2026-10-16T18:35:20+02:00",
-      "found_at": "2026-12-12T23:02:11.605513"
     },
     "gorra-new-era-oakland-athletics-950-a-frame-evergreen-verde": {
       "handle": "gorra-new-era-oakland-athletics-950-a-frame-evergreen-verde",
@@ -14709,10 +14677,6 @@
         "S",
         "S",
         "S",
-        "M",
-        "M",
-        "M",
-        "M",
         "XL",
         "XL",
         "XL",
@@ -14785,8 +14749,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "M",
-        "M",
         "L",
         "L",
         "XL",
@@ -16431,5 +16393,5 @@
       "found_at": "2026-10-13T09:25:49.523017"
     }
   },
-  "last_check": "2026-12-12T23:02:14.718602"
+  "last_check": "2026-12-13T06:49:03.888637"
 }
