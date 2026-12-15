@@ -707,7 +707,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "M",
         "L",
         "XL",
         "XXL"
@@ -4318,7 +4317,6 @@
       "available": true,
       "sizes": [
         "S",
-        "M",
         "L",
         "XL",
         "XXL"
@@ -4387,10 +4385,8 @@
       "url": "https://areazero.biz/products/gorra-new-era-new-york-yankees-9forty-league-essential-verde",
       "price": 30.99,
       "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
+      "available": false,
+      "sizes": [],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-new-york-yankees-9forty-league-essential-verde.jpg?width=500",
       "created_at": "2026-10-22T15:25:18+02:00",
       "found_at": "2026-10-22T20:29:17.185907"
@@ -5154,22 +5150,6 @@
       "created_at": "2026-10-16T18:38:14+02:00",
       "found_at": "2026-10-16T19:52:59.127965"
     },
-    "gorra-new-era-colorado-9forty-mcrown-marron": {
-      "handle": "gorra-new-era-colorado-9forty-mcrown-marron",
-      "title": "GORRA NEW ERA COLORADO 9FORTY M CROWN MARRON",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-colorado-9forty-mcrown-marron",
-      "price": 29.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-colorado-9forty-mcrown-marron.jpg?width=500",
-      "created_at": "2026-10-16T18:38:04+02:00",
-      "found_at": "2026-12-09T22:21:09.426208"
-    },
     "gorra-new-era-chicago-white-sox-59fifty-cord-down-flap-negra": {
       "handle": "gorra-new-era-chicago-white-sox-59fifty-cord-down-flap-negra",
       "title": "GORRA NEW ERA CHICAGO WHITE SOX 59FIFTY CORD DOWN FLAP NEGRA",
@@ -5440,7 +5420,6 @@
         "L",
         "XL",
         "XXL",
-        "S",
         "M"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/pantalon-negro-brooklin-brushed-script-jogger-pant.jpg?width=500",
@@ -10304,7 +10283,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "S",
         "M",
         "L",
         "XL"
@@ -11045,7 +11023,6 @@
         "S",
         "M",
         "L",
-        "XL",
         "XXL"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-negra-chicago-bulls-black-on-black-hoodie.jpg?width=500",
@@ -11153,23 +11130,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/sudadera-new-era-beige-new-york-yankees-mlb-le-midi-oversized-hoodie.jpg?width=500",
       "created_at": "2026-09-17T17:13:51+02:00",
       "found_at": "2026-10-13T09:25:47.895434"
-    },
-    "sudadera-new-era-gris-mlb-le-midi-yankees-crewneck-sweatshirt": {
-      "handle": "sudadera-new-era-gris-mlb-le-midi-yankees-crewneck-sweatshirt",
-      "title": "SUDADERA NEW ERA GRIS MLB LE MIDI YANKEES CREWNECK SWEATSHIRT",
-      "brand": "NEW ERA",
-      "type": "SUDADERAS",
-      "url": "https://areazero.biz/products/sudadera-new-era-gris-mlb-le-midi-yankees-crewneck-sweatshirt",
-      "price": 25.0,
-      "compare": 49.99,
-      "available": true,
-      "sizes": [
-        "XL",
-        "XXL"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/sudadera-new-era-gris-mlb-le-midi-yankees-crewneck-sweatshirt.jpg?width=500",
-      "created_at": "2026-09-17T17:13:26+02:00",
-      "found_at": "2026-10-13T09:25:47.895437"
     },
     "sudadera-new-era-negra-mlb-le-midi-yankees-crewneck-sweatshirt": {
       "handle": "sudadera-new-era-negra-mlb-le-midi-yankees-crewneck-sweatshirt",
@@ -11415,7 +11375,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "6 7/8",
         "7 3/8",
         "7 3/4",
         "7 7/8"
@@ -12777,22 +12736,6 @@
       "created_at": "2026-08-29T12:26:34+02:00",
       "found_at": "2026-10-13T09:25:47.895774"
     },
-    "neceser-lacoste-monogram-the-blend-toiletry-marrron": {
-      "handle": "neceser-lacoste-monogram-the-blend-toiletry-marrron",
-      "title": "NECESER LACOSTE MONOGRAM THE BLEND TOILETRY MARRON",
-      "brand": "LACOSTE",
-      "type": "BOLSOS Y BANDOLERAS",
-      "url": "https://areazero.biz/products/neceser-lacoste-monogram-the-blend-toiletry-marrron",
-      "price": 119.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/neceser-lacoste-monogram-the-blend-toiletry-marrron.jpg?width=500",
-      "created_at": "2026-08-29T12:26:21+02:00",
-      "found_at": "2026-10-13T09:25:47.895777"
-    },
     "bolso-lacoste-lcst-slimline-messenger-bag-negro": {
       "handle": "bolso-lacoste-lcst-slimline-messenger-bag-negro",
       "title": "BOLSO LACOSTE LCST SLIMLINE MESSENGER BAG NEGRO",
@@ -13724,22 +13667,6 @@
       "created_at": "2026-07-24T21:54:43+02:00",
       "found_at": "2026-10-13T09:25:47.895966"
     },
-    "gorra-capslab-negra-gotham-plate-trucker-cap": {
-      "handle": "gorra-capslab-negra-gotham-plate-trucker-cap",
-      "title": "GORRA CAPSLAB BATMAN GOTHAM PLATE TRUCKER NEGRA",
-      "brand": "CAPSLAB",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-capslab-negra-gotham-plate-trucker-cap",
-      "price": 34.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-capslab-negra-gotham-plate-trucker-cap.jpg?width=500",
-      "created_at": "2026-07-24T21:54:19+02:00",
-      "found_at": "2026-11-27T00:59:41.412296"
-    },
     "gorra-capslab-azul-cheers-jarras-trucker-cap": {
       "handle": "gorra-capslab-azul-cheers-jarras-trucker-cap",
       "title": "GORRA CAPSLAB CHEERS JARRAS TRUCKER AZUL",
@@ -14626,6 +14553,8 @@
       "compare": 0,
       "available": true,
       "sizes": [
+        "M",
+        "M",
         "L",
         "L",
         "XL",
@@ -16270,5 +16199,5 @@
       "found_at": "2026-10-13T09:25:49.523017"
     }
   },
-  "last_check": "2026-12-14T07:00:22.655085"
+  "last_check": "2026-12-15T03:31:26.957514"
 }
