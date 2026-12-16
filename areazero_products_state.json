@@ -2717,7 +2717,7 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "M",
+        "L",
         "XL",
         "XXL"
       ],
@@ -4881,6 +4881,7 @@
       "compare": 0,
       "available": true,
       "sizes": [
+        "M",
         "L"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/7.png?width=500",
@@ -5373,22 +5374,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-philadelphia-pillies-950-a-frame-evergreen-roja.jpg?width=500",
       "created_at": "2026-10-16T18:33:55+02:00",
       "found_at": "2026-10-16T19:52:59.128053"
-    },
-    "gorra-new-era-detroit-tigers-950-a-frame-evergreen-marino": {
-      "handle": "gorra-new-era-detroit-tigers-950-a-frame-evergreen-marino",
-      "title": "GORRA NEW ERA DETROIT TIGERS 950 A FRAME EVERGREEN MARINO",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-detroit-tigers-950-a-frame-evergreen-marino",
-      "price": 40.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-detroit-tigers-950-a-frame-evergreen-marino.jpg?width=500",
-      "created_at": "2026-10-16T18:33:37+02:00",
-      "found_at": "2026-12-16T17:55:03.931474"
     },
     "gorra-new-era-los-angeles-dodgers-950-a-frame-evergreen-royal": {
       "handle": "gorra-new-era-los-angeles-dodgers-950-a-frame-evergreen-royal",
@@ -6149,22 +6134,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-new-york-yankees-9forty-entry-cord-negra.jpg?width=500",
       "created_at": "2026-10-15T19:44:20+02:00",
       "found_at": "2026-10-15T20:15:56.002018"
-    },
-    "gorra-new-era-new-york-yankees-9forty-entry-cord-beige": {
-      "handle": "gorra-new-era-new-york-yankees-9forty-entry-cord-beige",
-      "title": "GORRA NEW ERA NEW YORK YANKEES 9FORTY ENTRY CORD BEIGE",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-new-york-yankees-9forty-entry-cord-beige",
-      "price": 27.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-new-york-yankees-9forty-entry-cord-beige.jpg?width=500",
-      "created_at": "2026-10-15T19:44:00+02:00",
-      "found_at": "2026-10-15T20:15:56.002024"
     },
     "gorra-new-era-new-york-yankees-59fifty-side-patch-evergreen-marino": {
       "handle": "gorra-new-era-new-york-yankees-59fifty-side-patch-evergreen-marino",
@@ -11222,8 +11191,7 @@
         "S",
         "M",
         "L",
-        "XL",
-        "XXL"
+        "XL"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/sudadera-new-era-negra-san-antonio-spurs-nba-regular-hoody.jpg?width=500",
       "created_at": "2026-09-17T17:14:16+02:00",
@@ -11344,8 +11312,7 @@
         "XS",
         "S",
         "M",
-        "L",
-        "XL"
+        "L"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/camiseta-champion-blanca.jpg?width=500",
       "created_at": "2026-09-17T17:10:51+02:00",
@@ -14680,6 +14647,10 @@
         "S",
         "S",
         "S",
+        "M",
+        "M",
+        "M",
+        "M",
         "XL",
         "XL",
         "XL",
@@ -14756,6 +14727,8 @@
       "compare": 0,
       "available": true,
       "sizes": [
+        "M",
+        "M",
         "L",
         "L",
         "XL",
@@ -16383,5 +16356,5 @@
       "found_at": "2026-10-13T09:25:49.523017"
     }
   },
-  "last_check": "2026-12-16T17:55:07.049409"
+  "last_check": "2026-12-16T23:23:53.179006"
 }
