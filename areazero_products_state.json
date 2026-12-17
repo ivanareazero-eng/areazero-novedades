@@ -155,7 +155,6 @@
       "available": true,
       "sizes": [
         "Crudo",
-        "Crudo",
         "Crudo"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/chaqueta-fred-perry-cruda-contrast-tape-track-jacket_6e289865-d50c-4f6c-9f14-b48a49b46719.jpg?width=500",
@@ -806,6 +805,7 @@
       "compare": 0,
       "available": true,
       "sizes": [
+        "S",
         "M",
         "L",
         "XL",
@@ -845,7 +845,9 @@
       "compare": 0,
       "available": true,
       "sizes": [
+        "S",
         "M",
+        "L",
         "XL",
         "XXL"
       ],
@@ -863,6 +865,7 @@
       "compare": 0,
       "available": true,
       "sizes": [
+        "S",
         "M",
         "L",
         "XL",
@@ -3658,7 +3661,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "7 1/8",
         "7 1/4",
         "7 3/8"
       ],
@@ -5307,22 +5309,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-san-diego-padres-950-a-frame-evergreen-marron.jpg?width=500",
       "created_at": "2026-10-16T18:34:40+02:00",
       "found_at": "2026-10-16T19:52:59.128037"
-    },
-    "gorra-new-era-new-york-yankees-950-a-frame-evergreen-marino": {
-      "handle": "gorra-new-era-new-york-yankees-950-a-frame-evergreen-marino",
-      "title": "GORRA NEW ERA NEW YORK YANKEES 950 A FRAME EVERGREEN MARINO",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-new-york-yankees-950-a-frame-evergreen-marino",
-      "price": 40.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-new-york-yankees-950-a-frame-evergreen-marino.jpg?width=500",
-      "created_at": "2026-10-16T18:34:10+02:00",
-      "found_at": "2026-12-16T17:55:03.931464"
     },
     "gorra-new-era-philadelphia-pillies-950-a-frame-evergreen-roja": {
       "handle": "gorra-new-era-philadelphia-pillies-950-a-frame-evergreen-roja",
@@ -10772,7 +10758,6 @@
         "41",
         "42",
         "43",
-        "44",
         "45",
         "46",
         "47"
@@ -11152,7 +11137,6 @@
       "available": true,
       "sizes": [
         "XS",
-        "S",
         "M",
         "L",
         "XL"
@@ -11888,22 +11872,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/chaqueta-champion-negra-tipped-sleeves-zipped-jacket.jpg?width=500",
       "created_at": "2026-09-11T19:40:35+02:00",
       "found_at": "2026-10-13T09:25:47.895558"
-    },
-    "gorra-47-brand-negra-la-dodgers-trucker-cap": {
-      "handle": "gorra-47-brand-negra-la-dodgers-trucker-cap",
-      "title": "GORRA 47 BRAND NEGRA LA DODGERS TRUCKER CAP",
-      "brand": "47 BRAND",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-47-brand-negra-la-dodgers-trucker-cap",
-      "price": 25.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-47-brand-negra-la-dodgers-trucker-cap.jpg?width=500",
-      "created_at": "2026-09-11T19:39:30+02:00",
-      "found_at": "2026-10-13T09:25:47.895561"
     },
     "bermuda-champion-celeste-icons-graphic-short": {
       "handle": "bermuda-champion-celeste-icons-graphic-short",
@@ -14610,6 +14578,10 @@
         "S",
         "S",
         "S",
+        "M",
+        "M",
+        "M",
+        "M",
         "XL",
         "XL",
         "XL",
@@ -14686,6 +14658,8 @@
       "compare": 0,
       "available": true,
       "sizes": [
+        "M",
+        "M",
         "L",
         "L",
         "XL",
@@ -16313,5 +16287,5 @@
       "found_at": "2026-10-13T09:25:49.523017"
     }
   },
-  "last_check": "2026-12-17T14:16:16.088844"
+  "last_check": "2026-12-17T21:06:01.633790"
 }
