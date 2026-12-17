@@ -846,7 +846,6 @@
       "available": true,
       "sizes": [
         "M",
-        "L",
         "XL",
         "XXL"
       ],
@@ -2450,8 +2449,7 @@
       "available": true,
       "sizes": [
         "XS",
-        "L",
-        "3XL"
+        "L"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/camiseta-lacoste-negra-printed-croco-ultra-dry-sport-tee.jpg?width=500",
       "created_at": "2026-11-04T14:45:00+01:00",
@@ -3679,7 +3677,6 @@
       "available": true,
       "sizes": [
         "7 1/8",
-        "7 1/4",
         "7 3/8"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-chicago-white-sox-59fifty-location-graphic-blanca.jpg?width=500",
@@ -5049,22 +5046,6 @@
       "created_at": "2026-10-16T18:40:17+02:00",
       "found_at": "2026-10-16T19:52:59.127887"
     },
-    "gorra-new-era-new-york-yankees-9forty-pu-weave-negra": {
-      "handle": "gorra-new-era-new-york-yankees-9forty-pu-weave-negra",
-      "title": "GORRA NEW ERA NEW YORK YANKEES 9FORTY PU WEAVE NEGRA",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-new-york-yankees-9forty-pu-weave-negra",
-      "price": 34.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-new-york-yankees-9forty-pu-weave-negra.jpg?width=500",
-      "created_at": "2026-10-16T18:40:06+02:00",
-      "found_at": "2026-12-16T17:55:03.931388"
-    },
     "gorra-new-era-new-york-yankees-9forty-wmns-ocelot-print-marron": {
       "handle": "gorra-new-era-new-york-yankees-9forty-wmns-ocelot-print-marron",
       "title": "GORRA NEW ERA NEW YORK YANKEES 9FORTY WMNS OCELOT PRINT MARRON",
@@ -5277,22 +5258,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-new-york-yankees-59fifty-cooperstown-floral-negra.jpg?width=500",
       "created_at": "2026-10-16T18:36:25+02:00",
       "found_at": "2026-12-09T22:21:09.426227"
-    },
-    "gorra-new-era-new-york-yankees-59fifty-poly-kanji-marino": {
-      "handle": "gorra-new-era-new-york-yankees-59fifty-poly-kanji-marino",
-      "title": "GORRA NEW ERA NEW YORK YANKEES 59FIFTY POLY KANJI MARINO",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-new-york-yankees-59fifty-poly-kanji-marino",
-      "price": 48.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "7 1/4"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-new-york-yankees-59fifty-poly-kanji-marino.jpg?width=500",
-      "created_at": "2026-10-16T18:36:07+02:00",
-      "found_at": "2026-12-16T17:55:03.931448"
     },
     "gorra-new-era-los-angeles-dodgers-59fifty-poly-kanji-royal": {
       "handle": "gorra-new-era-los-angeles-dodgers-59fifty-poly-kanji-royal",
@@ -9496,8 +9461,7 @@
       "available": true,
       "sizes": [
         "S",
-        "M",
-        "XL"
+        "M"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/negro-emerald-ice-everyday-trunks.jpg?width=500",
       "created_at": "2026-09-28T15:34:55+02:00",
@@ -11244,8 +11208,7 @@
       "compare": 49.99,
       "available": true,
       "sizes": [
-        "S",
-        "M"
+        "S"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/sudadera-new-era-negra-mlb-le-midi-yankees-crewneck-sweatshirt.jpg?width=500",
       "created_at": "2026-09-17T17:13:03+02:00",
@@ -12838,22 +12801,6 @@
       "created_at": "2026-08-29T12:26:34+02:00",
       "found_at": "2026-10-13T09:25:47.895774"
     },
-    "neceser-lacoste-monogram-the-blend-toiletry-marrron": {
-      "handle": "neceser-lacoste-monogram-the-blend-toiletry-marrron",
-      "title": "NECESER LACOSTE MONOGRAM THE BLEND TOILETRY MARRON",
-      "brand": "LACOSTE",
-      "type": "BOLSOS Y BANDOLERAS",
-      "url": "https://areazero.biz/products/neceser-lacoste-monogram-the-blend-toiletry-marrron",
-      "price": 119.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/neceser-lacoste-monogram-the-blend-toiletry-marrron.jpg?width=500",
-      "created_at": "2026-08-29T12:26:21+02:00",
-      "found_at": "2026-12-16T17:55:05.789157"
-    },
     "bolso-lacoste-lcst-slimline-messenger-bag-negro": {
       "handle": "bolso-lacoste-lcst-slimline-messenger-bag-negro",
       "title": "BOLSO LACOSTE LCST SLIMLINE MESSENGER BAG NEGRO",
@@ -13817,6 +13764,22 @@
       "created_at": "2026-07-24T21:54:43+02:00",
       "found_at": "2026-10-13T09:25:47.895966"
     },
+    "gorra-capslab-negra-gotham-plate-trucker-cap": {
+      "handle": "gorra-capslab-negra-gotham-plate-trucker-cap",
+      "title": "GORRA CAPSLAB BATMAN GOTHAM PLATE TRUCKER NEGRA",
+      "brand": "CAPSLAB",
+      "type": "GORRAS",
+      "url": "https://areazero.biz/products/gorra-capslab-negra-gotham-plate-trucker-cap",
+      "price": 34.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "TU"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-capslab-negra-gotham-plate-trucker-cap.jpg?width=500",
+      "created_at": "2026-07-24T21:54:19+02:00",
+      "found_at": "2026-12-17T14:16:16.086387"
+    },
     "gorra-capslab-azul-cheers-jarras-trucker-cap": {
       "handle": "gorra-capslab-azul-cheers-jarras-trucker-cap",
       "title": "GORRA CAPSLAB CHEERS JARRAS TRUCKER AZUL",
@@ -14647,10 +14610,6 @@
         "S",
         "S",
         "S",
-        "M",
-        "M",
-        "M",
-        "M",
         "XL",
         "XL",
         "XL",
@@ -14727,8 +14686,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "M",
-        "M",
         "L",
         "L",
         "XL",
@@ -14973,6 +14930,22 @@
       "created_at": "2026-07-10T12:27:59+02:00",
       "found_at": "2026-11-21T15:18:18.860236"
     },
+    "gorra-new-era-marino-yankees-tonal-cord-trucker-neyyan": {
+      "handle": "gorra-new-era-marino-yankees-tonal-cord-trucker-neyyan",
+      "title": "GORRA NEW ERA NEW YORK YANKEES MLB TONAL CORD TRUCKER MARINO",
+      "brand": "NEW ERA",
+      "type": "GORRAS",
+      "url": "https://areazero.biz/products/gorra-new-era-marino-yankees-tonal-cord-trucker-neyyan",
+      "price": 34.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "TU"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-marino-yankees-tonal-cord-trucker-neyyan.jpg?width=500",
+      "created_at": "2026-07-10T12:27:49+02:00",
+      "found_at": "2026-12-17T14:16:16.086754"
+    },
     "gorra-new-era-beige-dodgers-food-icon-9forty-losdod": {
       "handle": "gorra-new-era-beige-dodgers-food-icon-9forty-losdod",
       "title": "GORRA NEW ERA 9FORTY LOS ANGELES DODGERS MLB FOOD ICON BEIGE",
@@ -15020,22 +14993,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-blanca-dodgers-sporty-9forty-apex-losdod.jpg?width=500",
       "created_at": "2026-07-10T12:25:53+02:00",
       "found_at": "2026-10-13T09:25:49.522761"
-    },
-    "gorra-new-era-negra-wmns-diamante-pu-9forty-mc-neyyan": {
-      "handle": "gorra-new-era-negra-wmns-diamante-pu-9forty-mc-neyyan",
-      "title": "GORRA NEW ERA 9FORTY NEW YORK YANKEES MLB WMNS DIAMANTE PU NEGRA",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-negra-wmns-diamante-pu-9forty-mc-neyyan",
-      "price": 36.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-negra-wmns-diamante-pu-9forty-mc-neyyan.jpg?width=500",
-      "created_at": "2026-07-10T12:25:32+02:00",
-      "found_at": "2026-12-04T23:47:00.513754"
     },
     "gorra-new-era-negra-yankees-sporty-apex-neyyan": {
       "handle": "gorra-new-era-negra-yankees-sporty-apex-neyyan",
@@ -16356,5 +16313,5 @@
       "found_at": "2026-10-13T09:25:49.523017"
     }
   },
-  "last_check": "2026-12-16T23:23:53.179006"
+  "last_check": "2026-12-17T14:16:16.088844"
 }
