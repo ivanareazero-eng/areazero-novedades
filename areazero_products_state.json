@@ -1,5 +1,341 @@
 {
   "products": {
+    "bolsa-sprayground-negra-4am-flannel-mini-duffle-bag": {
+      "handle": "bolsa-sprayground-negra-4am-flannel-mini-duffle-bag",
+      "title": "BOLSA SPRAYGROUND NEGRA 4AM FLANNEL MINI DUFFLE BAG",
+      "brand": "SPRAYGROUND",
+      "type": "MALETAS",
+      "url": "https://areazero.biz/products/bolsa-sprayground-negra-4am-flannel-mini-duffle-bag",
+      "price": 114.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "Negro"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/bolsa-sprayground-negra-4am-flannel-mini-duffle-bag_d3a0eb5b-04d9-4ac2-920a-7214f9c35a41.jpg?width=500",
+      "created_at": "2026-12-18T18:07:31+01:00",
+      "found_at": "2026-12-18T21:03:00.846475"
+    },
+    "bolsa-sprayground-marron-sip-international-currency-duffle-bag": {
+      "handle": "bolsa-sprayground-marron-sip-international-currency-duffle-bag",
+      "title": "BOLSA SPRAYGROUND MARRON SIP INTERNATIONAL CURRENCY DUFFLE BAG",
+      "brand": "SPRAYGROUND",
+      "type": "MALETAS",
+      "url": "https://areazero.biz/products/bolsa-sprayground-marron-sip-international-currency-duffle-bag",
+      "price": 224.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "Marrón"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/bolsa-sprayground-marron-sip-international-currency-duffle-bag_9ce06e04-c493-48f6-a784-fcfbf10b2fda.jpg?width=500",
+      "created_at": "2026-12-18T18:07:30+01:00",
+      "found_at": "2026-12-18T21:03:00.846496"
+    },
+    "bolso-sprayground-negro-split-sketchy-shark-crossover-clutch": {
+      "handle": "bolso-sprayground-negro-split-sketchy-shark-crossover-clutch",
+      "title": "BOLSO SPRAYGROUND NEGRO SPLIT SKETCHY SHARK CROSSOVER CLUTCH",
+      "brand": "SPRAYGROUND",
+      "type": "BOLSOS Y BANDOLERAS",
+      "url": "https://areazero.biz/products/bolso-sprayground-negro-split-sketchy-shark-crossover-clutch",
+      "price": 74.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "Negro"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/bolso-sprayground-negro-split-sketchy-shark-crossover-clutch_fdaef465-44e5-4c89-9e6e-f6cab04775c5.jpg?width=500",
+      "created_at": "2026-12-18T18:07:29+01:00",
+      "found_at": "2026-12-18T21:03:00.846505"
+    },
+    "bolso-sprayground-negro-moneybear-shark-central-crossover-clutch": {
+      "handle": "bolso-sprayground-negro-moneybear-shark-central-crossover-clutch",
+      "title": "BOLSO SPRAYGROUND NEGRO MONEYBEAR SHARK CENTRAL CROSSOVER CLUTCH",
+      "brand": "SPRAYGROUND",
+      "type": "BOLSOS Y BANDOLERAS",
+      "url": "https://areazero.biz/products/bolso-sprayground-negro-moneybear-shark-central-crossover-clutch",
+      "price": 74.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "Negro"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/bolso-sprayground-negro-moneybear-shark-central-crossover-clutch_ae2b23a8-9976-4969-b0ef-fb586413ca4e.jpg?width=500",
+      "created_at": "2026-12-18T18:07:27+01:00",
+      "found_at": "2026-12-18T21:03:00.846513"
+    },
+    "neceser-sprayground-marron-checker-fade-toiletry-brick": {
+      "handle": "neceser-sprayground-marron-checker-fade-toiletry-brick",
+      "title": "NECESER SPRAYGROUND MARRON CHECKER FADE TOILETRY BRICK",
+      "brand": "SPRAYGROUND",
+      "type": "BOLSOS Y BANDOLERAS",
+      "url": "https://areazero.biz/products/neceser-sprayground-marron-checker-fade-toiletry-brick",
+      "price": 74.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "Marrón"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/neceser-sprayground-marron-chacker-fade-toiletry-brick_5358c502-f1df-4dca-973b-e2bf969f727a.jpg?width=500",
+      "created_at": "2026-12-18T18:07:26+01:00",
+      "found_at": "2026-12-18T21:03:00.846520"
+    },
+    "neceser-sprayground-negro-split-sketchy-shark-toiletry-brick": {
+      "handle": "neceser-sprayground-negro-split-sketchy-shark-toiletry-brick",
+      "title": "NECESER SPRAYGROUND NEGRO SPLIT SKETCHY SHARK TOILETRY BRICK",
+      "brand": "SPRAYGROUND",
+      "type": "BOLSOS Y BANDOLERAS",
+      "url": "https://areazero.biz/products/neceser-sprayground-negro-split-sketchy-shark-toiletry-brick",
+      "price": 74.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "Negro"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/neceser-sprayground-negro-split-sketchy-shark-toiletry-brick_18817431-8044-4747-b3e9-817617f0e8ec.jpg?width=500",
+      "created_at": "2026-12-18T18:07:24+01:00",
+      "found_at": "2026-12-18T21:03:00.846526"
+    },
+    "neceser-sprayground-negro-unwrapped-sip-toiletry-brick": {
+      "handle": "neceser-sprayground-negro-unwrapped-sip-toiletry-brick",
+      "title": "NECESER SPRAYGROUND NEGRO UNWRAPPED SIP TOILETRY BRICK",
+      "brand": "SPRAYGROUND",
+      "type": "BOLSOS Y BANDOLERAS",
+      "url": "https://areazero.biz/products/neceser-sprayground-negro-unwrapped-sip-toiletry-brick",
+      "price": 74.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "Negro"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/neceser-sprayground-negro-unwrapped-sip-toiletry-brick_e53a2f98-0289-4df5-96d5-0267a2dd685d.jpg?width=500",
+      "created_at": "2026-12-18T18:07:23+01:00",
+      "found_at": "2026-12-18T21:03:00.846532"
+    },
+    "mochila-sprayground-marron-brown-checker-sip-snakeskin-backpack": {
+      "handle": "mochila-sprayground-marron-brown-checker-sip-snakeskin-backpack",
+      "title": "MOCHILA SPRAYGROUND MARRON BROWN CHECKER SIP SNAKESKIN BACKPACK",
+      "brand": "SPRAYGROUND",
+      "type": "MOCHILAS",
+      "url": "https://areazero.biz/products/mochila-sprayground-marron-brown-checker-sip-snakeskin-backpack",
+      "price": 149.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "Marrón"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/mochila-sprayground-marron-brown-checker-sip-snakeskin-backpack_30def932-415f-4943-bb02-5dda4149aaaa.jpg?width=500",
+      "created_at": "2026-12-18T18:07:22+01:00",
+      "found_at": "2026-12-18T21:03:00.846538"
+    },
+    "mochila-sprayground-negra-midnight-melt-backpack": {
+      "handle": "mochila-sprayground-negra-midnight-melt-backpack",
+      "title": "MOCHILA SPRAYGROUND NEGRA MIDNIGHT MELT BACKPACK",
+      "brand": "SPRAYGROUND",
+      "type": "MOCHILAS",
+      "url": "https://areazero.biz/products/mochila-sprayground-negra-midnight-melt-backpack",
+      "price": 179.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "Negro"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/mochila-sprayground-negra-midnight-melt-backpack_e082144f-d16e-4e9d-9e79-34c66e9d8bbe.jpg?width=500",
+      "created_at": "2026-12-18T18:07:20+01:00",
+      "found_at": "2026-12-18T21:03:00.846543"
+    },
+    "mochila-sprayground-negra-razorback-check-backpack": {
+      "handle": "mochila-sprayground-negra-razorback-check-backpack",
+      "title": "MOCHILA SPRAYGROUND NEGRA RAZORBACK CHECK BACKPACK",
+      "brand": "SPRAYGROUND",
+      "type": "MOCHILAS",
+      "url": "https://areazero.biz/products/mochila-sprayground-negra-razorback-check-backpack",
+      "price": 149.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "Negro"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/mochila-sprayground-negra-razorback-check-backpack_9910782a-fa2d-4776-a00b-221ceeb3e62d.jpg?width=500",
+      "created_at": "2026-12-18T18:07:19+01:00",
+      "found_at": "2026-12-18T21:03:00.846548"
+    },
+    "mochila-sprayground-negra-ai-4-backpack": {
+      "handle": "mochila-sprayground-negra-ai-4-backpack",
+      "title": "MOCHILA SPRAYGROUND NEGRA AI 4 BACKPACK",
+      "brand": "SPRAYGROUND",
+      "type": "MOCHILAS",
+      "url": "https://areazero.biz/products/mochila-sprayground-negra-ai-4-backpack",
+      "price": 114.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "Negro"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/mochila-sprayground-negra-ai-4-backpack_620080d3-7cc7-4b53-b4b9-ff4c8ce7d504.jpg?width=500",
+      "created_at": "2026-12-18T18:07:17+01:00",
+      "found_at": "2026-12-18T21:03:00.846554"
+    },
+    "mochila-sprayground-marron-ai-zebra-check-backpack": {
+      "handle": "mochila-sprayground-marron-ai-zebra-check-backpack",
+      "title": "MOCHILA SPRAYGROUND MARRON AI ZEBRA CHECK BACKPACK",
+      "brand": "SPRAYGROUND",
+      "type": "MOCHILAS",
+      "url": "https://areazero.biz/products/mochila-sprayground-marron-ai-zebra-check-backpack",
+      "price": 114.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "Marrón"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/mochila-sprayground-marron-ai-zebra-chack-backpack_3bb8dbbb-ead9-4349-af9e-906a80025cb0.jpg?width=500",
+      "created_at": "2026-12-18T18:07:16+01:00",
+      "found_at": "2026-12-18T21:03:00.846559"
+    },
+    "mochila-sprayground-rosa-pink-jungle-print-backpack": {
+      "handle": "mochila-sprayground-rosa-pink-jungle-print-backpack",
+      "title": "MOCHILA SPRAYGROUND ROSA PINK JUNGLE PRINT BACKPACK",
+      "brand": "SPRAYGROUND",
+      "type": "MOCHILAS",
+      "url": "https://areazero.biz/products/mochila-sprayground-rosa-pink-jungle-print-backpack",
+      "price": 114.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "Rosa"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/mochila-sprayground-rosa-pink-jungle-print-backpack.jpg?width=500",
+      "created_at": "2026-12-18T18:07:14+01:00",
+      "found_at": "2026-12-18T21:03:00.846565"
+    },
+    "mochila-sprayground-negra-black-ripstop-shark-central-backpack": {
+      "handle": "mochila-sprayground-negra-black-ripstop-shark-central-backpack",
+      "title": "MOCHILA SPRAYGROUND NEGRA BLACK RIPSTOP SHARK CENTRAL BACKPACK",
+      "brand": "SPRAYGROUND",
+      "type": "MOCHILAS",
+      "url": "https://areazero.biz/products/mochila-sprayground-negra-black-ripstop-shark-central-backpack",
+      "price": 114.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "Negro"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/mochila-sprayground-negra-black-ripstop-shark-central-backpack_a13c6eb3-0691-4956-a3d3-b6814d605f7d.jpg?width=500",
+      "created_at": "2026-12-18T18:07:13+01:00",
+      "found_at": "2026-12-18T21:03:00.846570"
+    },
+    "mochila-sprayground-negra-unwrapped-sip-backpack": {
+      "handle": "mochila-sprayground-negra-unwrapped-sip-backpack",
+      "title": "MOCHILA SPRAYGROUND NEGRA UNWRAPPED SIP BACKPACK",
+      "brand": "SPRAYGROUND",
+      "type": "MOCHILAS",
+      "url": "https://areazero.biz/products/mochila-sprayground-negra-unwrapped-sip-backpack",
+      "price": 114.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "Negro"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/mochila-sprayground-negra-unwrapped-sip-backpack_c5ac91c5-5c1a-4174-b5cf-5106e9ed2a65.jpg?width=500",
+      "created_at": "2026-12-18T18:07:12+01:00",
+      "found_at": "2026-12-18T21:03:00.846575"
+    },
+    "mochila-sprayground-marron-checker-fade-backpack": {
+      "handle": "mochila-sprayground-marron-checker-fade-backpack",
+      "title": "MOCHILA SPRAYGROUND MARRON CHECKER FADE BACKPACK",
+      "brand": "SPRAYGROUND",
+      "type": "MOCHILAS",
+      "url": "https://areazero.biz/products/mochila-sprayground-marron-checker-fade-backpack",
+      "price": 114.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "Marrón"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/mochila-sprayground-marron-checker-fade-backpack.jpg?width=500",
+      "created_at": "2026-12-18T18:07:10+01:00",
+      "found_at": "2026-12-18T21:03:00.846581"
+    },
+    "mochila-sprayground-negra-split-sketchy-shark-backpack": {
+      "handle": "mochila-sprayground-negra-split-sketchy-shark-backpack",
+      "title": "MOCHILA SPRAYGROUND NEGRA SPLIT SKETCHY SHARK BACKPACK",
+      "brand": "SPRAYGROUND",
+      "type": "MOCHILAS",
+      "url": "https://areazero.biz/products/mochila-sprayground-negra-split-sketchy-shark-backpack",
+      "price": 114.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "Negro"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/mochila-sprayground-negra-split-sketchy-shark-backpack_5f5f39c0-3de6-4c1b-a814-cac89bc95598.jpg?width=500",
+      "created_at": "2026-12-18T18:07:09+01:00",
+      "found_at": "2026-12-18T21:03:00.846586"
+    },
+    "mochila-sprayground-negra-4am-flannel-backpack": {
+      "handle": "mochila-sprayground-negra-4am-flannel-backpack",
+      "title": "MOCHILA SPRAYGROUND NEGRA 4AM FLANNEL BACKPACK",
+      "brand": "SPRAYGROUND",
+      "type": "MOCHILAS",
+      "url": "https://areazero.biz/products/mochila-sprayground-negra-4am-flannel-backpack",
+      "price": 114.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "Negro"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/mochila-sprayground-negra-4am-flannel-backpack_324c060d-082c-4041-a02f-cb614940f909.jpg?width=500",
+      "created_at": "2026-12-18T18:07:07+01:00",
+      "found_at": "2026-12-18T21:03:00.846591"
+    },
+    "mochila-sprayground-negra-shark-central-gold-tag-backpack": {
+      "handle": "mochila-sprayground-negra-shark-central-gold-tag-backpack",
+      "title": "MOCHILA SPRAYGROUND NEGRA SHARK CENTRAL GOLD TAG BACKPACK",
+      "brand": "SPRAYGROUND",
+      "type": "MOCHILAS",
+      "url": "https://areazero.biz/products/mochila-sprayground-negra-shark-central-gold-tag-backpack",
+      "price": 149.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "Negro"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/mochila-sprayground-negra-shark-central-gold-tag-backpack_ab0809af-6193-40cb-81d2-198d7a322c65.jpg?width=500",
+      "created_at": "2026-12-18T18:07:06+01:00",
+      "found_at": "2026-12-18T21:03:00.846597"
+    },
+    "mochila-sprayground-marron-accordion-shark-backpack": {
+      "handle": "mochila-sprayground-marron-accordion-shark-backpack",
+      "title": "MOCHILA SPRAYGROUND MARRON ACCORDION SHARK BACKPACK",
+      "brand": "SPRAYGROUND",
+      "type": "MOCHILAS",
+      "url": "https://areazero.biz/products/mochila-sprayground-marron-accordion-shark-backpack",
+      "price": 114.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "Marrón"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/mochila-sprayground-marron-accordian-shark-backpack.jpg?width=500",
+      "created_at": "2026-12-18T18:07:05+01:00",
+      "found_at": "2026-12-18T21:03:00.846602"
+    },
+    "mochila-sprayground-negra-doodle-jet-backpack": {
+      "handle": "mochila-sprayground-negra-doodle-jet-backpack",
+      "title": "MOCHILA SPRAYGROUND NEGRA DOODLE JET BACKPACK",
+      "brand": "SPRAYGROUND",
+      "type": "MOCHILAS",
+      "url": "https://areazero.biz/products/mochila-sprayground-negra-doodle-jet-backpack",
+      "price": 114.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "Negro"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/mochila-sprayground-negra-doodle-jet-backpack_b65c5e6b-2af6-48ce-8d32-a6288f672c98.jpg?width=500",
+      "created_at": "2026-12-18T18:07:03+01:00",
+      "found_at": "2026-12-18T21:03:00.846608"
+    },
     "rotulador-gris-molotow-dripstick-chrome-silver": {
       "handle": "rotulador-gris-molotow-dripstick-chrome-silver",
       "title": "ROTULADOR GRIS MOLOTOW DRIPSTICK CHROME SILVER",
@@ -7908,22 +8244,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/sudadera-santa-cruz-negra-web-crewneck.jpg?width=500",
       "created_at": "2026-10-05T20:31:42+02:00",
       "found_at": "2026-10-13T09:25:46.371691"
-    },
-    "sudadera-santa-cruz-negra-pinstripe-crewneck": {
-      "handle": "sudadera-santa-cruz-negra-pinstripe-crewneck",
-      "title": "SUDADERA SANTA CRUZ NEGRA PINSTRIPE CREWNECK",
-      "brand": "SANTA CRUZ",
-      "type": "SUDADERAS",
-      "url": "https://areazero.biz/products/sudadera-santa-cruz-negra-pinstripe-crewneck",
-      "price": 79.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "L"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/sudadera-santa-cruz-negra-pinstripe-crewneck.jpg?width=500",
-      "created_at": "2026-10-05T20:31:26+02:00",
-      "found_at": "2026-10-13T09:25:46.371694"
     },
     "sudadera-santa-cruz-negra-grabke-exploding-dot-crewneck": {
       "handle": "sudadera-santa-cruz-negra-grabke-exploding-dot-crewneck",
@@ -16230,22 +16550,6 @@
       "created_at": "2026-07-03T01:46:23+02:00",
       "found_at": "2026-10-13T09:25:49.522993"
     },
-    "camiseta-new-era-blanca-miami-dolphins-nos-nfl-regular-tee-miadol": {
-      "handle": "camiseta-new-era-blanca-miami-dolphins-nos-nfl-regular-tee-miadol",
-      "title": "CAMISETA NEW ERA MIAMI DOLPHINS NFL REGULAR TEE BLANCA",
-      "brand": "NEW ERA",
-      "type": "CAMISETAS",
-      "url": "https://areazero.biz/products/camiseta-new-era-blanca-miami-dolphins-nos-nfl-regular-tee-miadol",
-      "price": 18.0,
-      "compare": 35.99,
-      "available": true,
-      "sizes": [
-        "S"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/camiseta-new-era-blanca-miami-dolphins-nos-nfl-regular-tee-miadol.jpg?width=500",
-      "created_at": "2026-07-03T01:45:54+02:00",
-      "found_at": "2026-10-13T09:25:49.522996"
-    },
     "camiseta-new-era-blanca-oakland-athletics-nob-mlb-regular-tee-oakath": {
       "handle": "camiseta-new-era-blanca-oakland-athletics-nob-mlb-regular-tee-oakath",
       "title": "CAMISETA NEW ERA OAKLAND ATHLETICS MLB REGULAR TEE BLANCA",
@@ -16346,5 +16650,5 @@
       "found_at": "2026-10-13T09:25:49.523017"
     }
   },
-  "last_check": "2026-12-18T13:47:19.530741"
+  "last_check": "2026-12-18T21:03:06.034410"
 }
