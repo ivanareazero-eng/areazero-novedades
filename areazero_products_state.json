@@ -1082,7 +1082,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "M",
         "L",
         "XL",
         "XXL"
@@ -5647,22 +5646,6 @@
       "created_at": "2026-10-16T18:34:10+02:00",
       "found_at": "2026-12-18T13:47:17.020611"
     },
-    "gorra-new-era-philadelphia-pillies-950-a-frame-evergreen-roja": {
-      "handle": "gorra-new-era-philadelphia-pillies-950-a-frame-evergreen-roja",
-      "title": "GORRA NEW ERA PHILADELPHIA PHILLIES 950 A FRAME EVERGREEN ROJA",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-philadelphia-pillies-950-a-frame-evergreen-roja",
-      "price": 40.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-philadelphia-pillies-950-a-frame-evergreen-roja.jpg?width=500",
-      "created_at": "2026-10-16T18:33:55+02:00",
-      "found_at": "2026-10-16T19:52:59.128053"
-    },
     "gorra-new-era-chicago-white-sox-950-a-frame-evergreen-negra": {
       "handle": "gorra-new-era-chicago-white-sox-950-a-frame-evergreen-negra",
       "title": "GORRA NEW ERA CHICAGO WHITE SOX 950 A FRAME EVERGREEN NEGRA",
@@ -6272,7 +6255,6 @@
       "available": true,
       "sizes": [
         "S",
-        "M",
         "L",
         "XL",
         "XXL"
@@ -9466,8 +9448,7 @@
       "available": true,
       "sizes": [
         "S",
-        "M",
-        "L"
+        "M"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/chandal-lacoste-negro-diamond-taffeta-sports-tracksuit.jpg?width=500",
       "created_at": "2026-09-28T15:56:26+02:00",
@@ -10384,7 +10365,6 @@
         "S",
         "M",
         "L",
-        "XL",
         "XXL"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/camiseta-santa-cruz-negra-grabke-exploding-dot-tee.jpg?width=500",
@@ -12481,22 +12461,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-47-brand-camel-yankees-mvp.jpg?width=500",
       "created_at": "2026-09-07T20:06:22+02:00",
       "found_at": "2026-10-13T09:25:47.895606"
-    },
-    "camiseta-von-dutch-cruda-von-cat-relaxed-fit-tee": {
-      "handle": "camiseta-von-dutch-cruda-von-cat-relaxed-fit-tee",
-      "title": "CAMISETA VON DUTCH CRUDA VON CAT RELAXED FIT TEE",
-      "brand": "VON DUTCH",
-      "type": "CAMISETAS",
-      "url": "https://areazero.biz/products/camiseta-von-dutch-cruda-von-cat-relaxed-fit-tee",
-      "price": 34.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "M"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/camiseta-von-dutch-cruda-von-cat-relaxed-fit-tee.jpg?width=500",
-      "created_at": "2026-09-07T20:05:51+02:00",
-      "found_at": "2026-11-27T00:59:40.024248"
     },
     "camiseta-von-dutch-negra-eyepat-relaxed-fit-tee": {
       "handle": "camiseta-von-dutch-negra-eyepat-relaxed-fit-tee",
@@ -14978,10 +14942,6 @@
         "S",
         "S",
         "S",
-        "M",
-        "M",
-        "M",
-        "M",
         "XL",
         "XL",
         "XL",
@@ -16601,6 +16561,22 @@
       "created_at": "2026-07-03T01:44:38+02:00",
       "found_at": "2026-10-13T09:25:49.523005"
     },
+    "gorra-new-era-gris-essential-9forty-002-rbullf1-gra": {
+      "handle": "gorra-new-era-gris-essential-9forty-002-rbullf1-gra",
+      "title": "GORRA NEW ERA GRIS ESSENTIAL 9FORTY 002 RBULLF1 GRA",
+      "brand": "NEW ERA",
+      "type": "GORRAS",
+      "url": "https://areazero.biz/products/gorra-new-era-gris-essential-9forty-002-rbullf1-gra",
+      "price": 35.0,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "TU"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-gris-essential-9forty-002-rbullf1-gra.jpg?width=500",
+      "created_at": "2026-07-03T01:44:14+02:00",
+      "found_at": "2026-12-19T13:09:32.999786"
+    },
     "cepillo-jason-markk-durables-cleaning-brush": {
       "handle": "cepillo-jason-markk-durables-cleaning-brush",
       "title": "CEPILLO JASON MARKK DURABLES CLEANING BRUSH",
@@ -16650,5 +16626,5 @@
       "found_at": "2026-10-13T09:25:49.523017"
     }
   },
-  "last_check": "2026-12-18T21:03:06.034410"
+  "last_check": "2026-12-19T13:09:33.001779"
 }
