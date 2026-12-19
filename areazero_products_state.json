@@ -1181,8 +1181,6 @@
       "available": true,
       "sizes": [
         "S",
-        "M",
-        "L",
         "XL",
         "XXL"
       ],
@@ -4779,10 +4777,8 @@
       "url": "https://areazero.biz/products/gorra-new-era-beige-new-york-yankees-9forty-league-essential",
       "price": 30.99,
       "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
+      "available": false,
+      "sizes": [],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-beige-new-york-yankees-9forty-league-essential.jpg?width=500",
       "created_at": "2026-10-22T15:25:06+02:00",
       "found_at": "2026-10-22T20:29:17.185912"
@@ -5549,22 +5545,6 @@
       "created_at": "2026-10-16T18:37:49+02:00",
       "found_at": "2026-10-16T19:52:59.127976"
     },
-    "gorra-new-era-los-angeles-dodgers-59fifty-cooperstown-floral-gris": {
-      "handle": "gorra-new-era-los-angeles-dodgers-59fifty-cooperstown-floral-gris",
-      "title": "GORRA NEW ERA LOS ANGELES DODGERS 59FIFTY COOPERSTOWN FLORAL GRIS",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-los-angeles-dodgers-59fifty-cooperstown-floral-gris",
-      "price": 58.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "7 3/8"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-los-angeles-dodgers-59fifty-cooperstown-floral-gris.jpg?width=500",
-      "created_at": "2026-10-16T18:36:54+02:00",
-      "found_at": "2026-12-16T17:55:03.931438"
-    },
     "gorra-new-era-new-york-yankees-59fifty-cooperstown-floral-negra": {
       "handle": "gorra-new-era-new-york-yankees-59fifty-cooperstown-floral-negra",
       "title": "GORRA NEW ERA NEW YORK YANKEES 59FIFTY COOPERSTOWN FLORAL NEGRA",
@@ -5613,22 +5593,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-oakland-athletics-950-a-frame-evergreen-verde.jpg?width=500",
       "created_at": "2026-10-16T18:34:53+02:00",
       "found_at": "2026-10-16T19:52:59.128032"
-    },
-    "gorra-new-era-san-diego-padres-950-a-frame-evergreen-marron": {
-      "handle": "gorra-new-era-san-diego-padres-950-a-frame-evergreen-marron",
-      "title": "GORRA NEW ERA SAN DIEGO PADRES 950 A FRAME EVERGREEN MARRON",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-san-diego-padres-950-a-frame-evergreen-marron",
-      "price": 40.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-san-diego-padres-950-a-frame-evergreen-marron.jpg?width=500",
-      "created_at": "2026-10-16T18:34:40+02:00",
-      "found_at": "2026-10-16T19:52:59.128037"
     },
     "gorra-new-era-new-york-yankees-950-a-frame-evergreen-marino": {
       "handle": "gorra-new-era-new-york-yankees-950-a-frame-evergreen-marino",
@@ -7061,7 +7025,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "S",
         "M",
         "L",
         "XL",
@@ -7994,22 +7957,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-goorin-bros-blanca-chihuahua-tonal-amigo-trucker-cap.jpg?width=500",
       "created_at": "2026-10-09T12:39:26+02:00",
       "found_at": "2026-10-13T09:25:46.371648"
-    },
-    "gorra-goorin-bros-antracita-lobo-circle-of-life-loner-toned-trucker-cap": {
-      "handle": "gorra-goorin-bros-antracita-lobo-circle-of-life-loner-toned-trucker-cap",
-      "title": "GORRA GOORIN BROS ANTRACITA LOBO CIRCLE OF LIFE LONER TONED TRUCKER CAP",
-      "brand": "GOORIN BROS",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-goorin-bros-antracita-lobo-circle-of-life-loner-toned-trucker-cap",
-      "price": 39.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-goorin-bros-antracita-lobo-circle-of-life-loner-toned-trucker-cap.jpg?width=500",
-      "created_at": "2026-10-09T12:39:09+02:00",
-      "found_at": "2026-10-13T09:25:46.371651"
     },
     "gorra-goorin-verde-serpiente-circle-of-vicious-toned-trucker-cap": {
       "handle": "gorra-goorin-verde-serpiente-circle-of-vicious-toned-trucker-cap",
@@ -11204,7 +11151,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "41",
         "42",
         "43",
         "44",
@@ -11342,8 +11288,7 @@
         "XS",
         "S",
         "M",
-        "L",
-        "XL"
+        "L"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/sudadera-new-era-gris-new-york-kniks-nba-regular-hoody.jpg?width=500",
       "created_at": "2026-09-17T17:17:18+02:00",
@@ -11827,7 +11772,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "7",
         "7 1/2",
         "7 5/8",
         "7 3/4",
@@ -11848,7 +11792,6 @@
       "available": true,
       "sizes": [
         "7 1/8",
-        "7 1/2",
         "7 5/8",
         "7 3/4",
         "7 7/8"
@@ -12445,22 +12388,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-capslab-verde-bob-marley-trucker-cap.jpg?width=500",
       "created_at": "2026-09-07T20:06:52+02:00",
       "found_at": "2026-12-16T17:55:05.788970"
-    },
-    "gorra-47-brand-camel-yankees-mvp": {
-      "handle": "gorra-47-brand-camel-yankees-mvp",
-      "title": "GORRA 47 BRAND CAMEL YANKEES MVP",
-      "brand": "47 BRAND",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-47-brand-camel-yankees-mvp",
-      "price": 25.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-47-brand-camel-yankees-mvp.jpg?width=500",
-      "created_at": "2026-09-07T20:06:22+02:00",
-      "found_at": "2026-10-13T09:25:47.895606"
     },
     "camiseta-von-dutch-negra-eyepat-relaxed-fit-tee": {
       "handle": "camiseta-von-dutch-negra-eyepat-relaxed-fit-tee",
@@ -14942,6 +14869,10 @@
         "S",
         "S",
         "S",
+        "M",
+        "M",
+        "M",
+        "M",
         "XL",
         "XL",
         "XL",
@@ -15035,11 +14966,8 @@
       "url": "https://areazero.biz/products/tracksuit-ovst-straight-gris",
       "price": 39.98,
       "compare": 0,
-      "available": true,
-      "sizes": [
-        "XL",
-        "XL"
-      ],
+      "available": false,
+      "sizes": [],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/pantalon-gris-straight-trackpant_65e079d4-950f-4835-8aba-07e7beaad66e.jpg?width=500",
       "created_at": "2026-07-13T13:54:50+02:00",
       "found_at": "2026-10-13T09:25:49.522708"
@@ -16626,5 +16554,5 @@
       "found_at": "2026-10-13T09:25:49.523017"
     }
   },
-  "last_check": "2026-12-19T13:09:33.001779"
+  "last_check": "2026-12-19T20:11:32.312622"
 }
