@@ -272,22 +272,6 @@
       "created_at": "2026-12-18T18:07:09+01:00",
       "found_at": "2026-12-18T21:03:00.846586"
     },
-    "mochila-sprayground-negra-4am-flannel-backpack": {
-      "handle": "mochila-sprayground-negra-4am-flannel-backpack",
-      "title": "MOCHILA SPRAYGROUND NEGRA 4AM FLANNEL BACKPACK",
-      "brand": "SPRAYGROUND",
-      "type": "MOCHILAS",
-      "url": "https://areazero.biz/products/mochila-sprayground-negra-4am-flannel-backpack",
-      "price": 114.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "Negro"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/mochila-sprayground-negra-4am-flannel-backpack_324c060d-082c-4041-a02f-cb614940f909.jpg?width=500",
-      "created_at": "2026-12-18T18:07:07+01:00",
-      "found_at": "2026-12-18T21:03:00.846591"
-    },
     "mochila-sprayground-negra-shark-central-gold-tag-backpack": {
       "handle": "mochila-sprayground-negra-shark-central-gold-tag-backpack",
       "title": "MOCHILA SPRAYGROUND NEGRA SHARK CENTRAL GOLD TAG BACKPACK",
@@ -1317,7 +1301,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "S",
         "M",
         "L",
         "XL",
@@ -1806,7 +1789,6 @@
         "S",
         "M",
         "L",
-        "XL",
         "XXL"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/sudadera-new-era-gris-baseballman-nos-mlb-regular-crewneck.jpg?width=500",
@@ -3693,22 +3675,6 @@
       "created_at": "2026-10-29T15:02:35+01:00",
       "found_at": "2026-12-18T13:47:15.672926"
     },
-    "gorra-nike-marron-boston-red-sox-dri-fit-rise-structured-cap": {
-      "handle": "gorra-nike-marron-boston-red-sox-dri-fit-rise-structured-cap",
-      "title": "GORRA NIKE MARRON BOSTON RED SOX DRI-FIT RISE STRUCTURED CAP",
-      "brand": "NIKE",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-nike-marron-boston-red-sox-dri-fit-rise-structured-cap",
-      "price": 34.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-nike-marron-boston-red-sox-dri-fit-rise-structured-cap.jpg?width=500",
-      "created_at": "2026-10-29T15:02:30+01:00",
-      "found_at": "2026-10-29T21:44:10.369866"
-    },
     "gorra-mitchell-ness-cruda-anaheim-ducks-brown-cream-pro-snapback": {
       "handle": "gorra-mitchell-ness-cruda-anaheim-ducks-brown-cream-pro-snapback",
       "title": "GORRA MITCHELL & NESS CRUDA ANAHEIM DUCKS BROWN & CREAM PRO SNAPBACK",
@@ -3717,10 +3683,8 @@
       "url": "https://areazero.biz/products/gorra-mitchell-ness-cruda-anaheim-ducks-brown-cream-pro-snapback",
       "price": 29.99,
       "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
+      "available": false,
+      "sizes": [],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-mitchell-_-ness-cruda-anaheim-ducks-brown-_-cream-pro-snapback.jpg?width=500",
       "created_at": "2026-10-29T15:02:05+01:00",
       "found_at": "2026-10-29T21:44:10.369877"
@@ -4710,7 +4674,6 @@
       "sizes": [
         "S",
         "L",
-        "XL",
         "XXL"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/boxer-freegun-rosa-batman-liquid-logo-standard-lenght-trunk.jpg?width=500",
@@ -5609,22 +5572,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-new-york-yankees-950-a-frame-evergreen-marino.jpg?width=500",
       "created_at": "2026-10-16T18:34:10+02:00",
       "found_at": "2026-12-18T13:47:17.020611"
-    },
-    "gorra-new-era-chicago-white-sox-950-a-frame-evergreen-negra": {
-      "handle": "gorra-new-era-chicago-white-sox-950-a-frame-evergreen-negra",
-      "title": "GORRA NEW ERA CHICAGO WHITE SOX 950 A FRAME EVERGREEN NEGRA",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-chicago-white-sox-950-a-frame-evergreen-negra",
-      "price": 40.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-chicago-white-sox-950-a-frame-evergreen-negra.jpg?width=500",
-      "created_at": "2026-10-16T18:33:23+02:00",
-      "found_at": "2026-12-18T13:47:17.020618"
     },
     "gorra-new-era-los-angeles-dodgers-950-a-frame-evergreen-royal": {
       "handle": "gorra-new-era-los-angeles-dodgers-950-a-frame-evergreen-royal",
@@ -6945,22 +6892,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-59fifty-stranger-things-10-years-negra.jpg?width=500",
       "created_at": "2026-10-09T12:56:36+02:00",
       "found_at": "2026-11-21T15:18:15.921166"
-    },
-    "boina-new-era-new-york-yankees-leopard-beret-marron": {
-      "handle": "boina-new-era-new-york-yankees-leopard-beret-marron",
-      "title": "BOINA NEW ERA NEW YORK YANKEES LEOPARD BERET MARRON",
-      "brand": "NEW ERA",
-      "type": "GORROS",
-      "url": "https://areazero.biz/products/boina-new-era-new-york-yankees-leopard-beret-marron",
-      "price": 48.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/boina-new-era-new-york-yankees-leopard-beret-marron.jpg?width=500",
-      "created_at": "2026-10-09T12:56:21+02:00",
-      "found_at": "2026-12-18T13:47:17.020962"
     },
     "chaqueta-champion-junior-gris-buttoned-bomber-sweatchirt": {
       "handle": "chaqueta-champion-junior-gris-buttoned-bomber-sweatchirt",
@@ -8912,7 +8843,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "S",
         "M",
         "L",
         "XL",
@@ -9046,7 +8976,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "S",
         "M",
         "L",
         "XL",
@@ -10868,8 +10797,7 @@
         "XS",
         "S",
         "M",
-        "L",
-        "XL"
+        "L"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/sudadera-lacoste-blanca-toned-logo-fleece-hoodie.jpg?width=500",
       "created_at": "2026-09-22T12:45:53+02:00",
@@ -11440,23 +11368,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/sudadera-new-era-beige-new-york-yankees-mlb-le-midi-oversized-hoodie.jpg?width=500",
       "created_at": "2026-09-17T17:13:51+02:00",
       "found_at": "2026-10-13T09:25:47.895434"
-    },
-    "sudadera-new-era-gris-mlb-le-midi-yankees-crewneck-sweatshirt": {
-      "handle": "sudadera-new-era-gris-mlb-le-midi-yankees-crewneck-sweatshirt",
-      "title": "SUDADERA NEW ERA GRIS MLB LE MIDI YANKEES CREWNECK SWEATSHIRT",
-      "brand": "NEW ERA",
-      "type": "SUDADERAS",
-      "url": "https://areazero.biz/products/sudadera-new-era-gris-mlb-le-midi-yankees-crewneck-sweatshirt",
-      "price": 25.0,
-      "compare": 49.99,
-      "available": true,
-      "sizes": [
-        "XL",
-        "XXL"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/sudadera-new-era-gris-mlb-le-midi-yankees-crewneck-sweatshirt.jpg?width=500",
-      "created_at": "2026-09-17T17:13:26+02:00",
-      "found_at": "2026-12-16T17:55:05.788686"
     },
     "sudadera-new-era-negra-mlb-le-midi-yankees-crewneck-sweatshirt": {
       "handle": "sudadera-new-era-negra-mlb-le-midi-yankees-crewneck-sweatshirt",
@@ -14837,6 +14748,10 @@
         "S",
         "S",
         "S",
+        "M",
+        "M",
+        "M",
+        "M",
         "XL",
         "XL",
         "XL",
@@ -16502,5 +16417,5 @@
       "found_at": "2026-10-13T09:25:49.523017"
     }
   },
-  "last_check": "2026-12-20T13:13:57.074803"
+  "last_check": "2026-12-20T20:31:43.628781"
 }
