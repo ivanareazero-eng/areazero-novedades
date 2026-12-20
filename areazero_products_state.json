@@ -10137,22 +10137,6 @@
       "created_at": "2026-09-25T14:35:16+02:00",
       "found_at": "2026-10-13T09:25:46.372068"
     },
-    "cartera-santa-cruz-verde-dot-guy-nylon-wallet": {
-      "handle": "cartera-santa-cruz-verde-dot-guy-nylon-wallet",
-      "title": "CARTERA SANTA CRUZ VERDE DOT GUY NYLON WALLET",
-      "brand": "SANTA CRUZ",
-      "type": "CARTERAS",
-      "url": "https://areazero.biz/products/cartera-santa-cruz-verde-dot-guy-nylon-wallet",
-      "price": 21.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/cartera-santa-cruz-verde-dot-guy-nylon-wallet.jpg?width=500",
-      "created_at": "2026-09-25T14:35:10+02:00",
-      "found_at": "2026-10-13T09:25:46.372071"
-    },
     "cinturon-santa-cruz-negro-screaming-mini-hand-belt": {
       "handle": "cinturon-santa-cruz-negro-screaming-mini-hand-belt",
       "title": "CINTURON SANTA CRUZ NEGRO SCREAMING MINI HAND BELT",
@@ -10805,22 +10789,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/boxer-psd-celeste-batman-acid-standard-lenght-trunk.jpg?width=500",
       "created_at": "2026-09-22T12:47:51+02:00",
       "found_at": "2026-10-13T09:25:47.895325"
-    },
-    "gorra-lacoste-negra-toned-croco-unstructured-cap": {
-      "handle": "gorra-lacoste-negra-toned-croco-unstructured-cap",
-      "title": "GORRA LACOSTE NEGRA TONED CROCO UNSTRUCTURED CAP",
-      "brand": "LACOSTE",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-lacoste-negra-toned-croco-unstructured-cap",
-      "price": 64.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-lacoste-negra-toned-croco-unstructured-cap.jpg?width=500",
-      "created_at": "2026-09-22T12:47:20+02:00",
-      "found_at": "2026-12-16T17:55:05.788453"
     },
     "chaqueta-lacoste-marron-monogram-paris-jacquard-jacket": {
       "handle": "chaqueta-lacoste-marron-monogram-paris-jacquard-jacket",
@@ -14869,10 +14837,6 @@
         "S",
         "S",
         "S",
-        "M",
-        "M",
-        "M",
-        "M",
         "XL",
         "XL",
         "XL",
@@ -15895,22 +15859,6 @@
       "created_at": "2026-07-10T00:54:36+02:00",
       "found_at": "2026-10-13T09:25:49.522886"
     },
-    "gorra-new-era-marino-california-license-plate-trucker-cap": {
-      "handle": "gorra-new-era-marino-california-license-plate-trucker-cap",
-      "title": "GORRA NEW ERA MARINO CALIFORNIA LICENSE PLATE TRUCKER CAP",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-marino-california-license-plate-trucker-cap",
-      "price": 31.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-marino-california-license-plate-trucker-cap.jpg?width=500",
-      "created_at": "2026-07-03T01:58:17+02:00",
-      "found_at": "2026-11-24T18:51:03.220392"
-    },
     "gorra-new-era-marino-dodgers-metallic-outline-eframe-losdod": {
       "handle": "gorra-new-era-marino-dodgers-metallic-outline-eframe-losdod",
       "title": "GORRA NEW ERA LOS ANGELES DODGERS MLB METALLIC OUTLINE E-FRAME MARINO",
@@ -16554,5 +16502,5 @@
       "found_at": "2026-10-13T09:25:49.523017"
     }
   },
-  "last_check": "2026-12-19T20:11:32.312622"
+  "last_check": "2026-12-20T13:13:57.074803"
 }
