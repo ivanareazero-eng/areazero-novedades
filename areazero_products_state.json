@@ -7242,22 +7242,6 @@
       "created_at": "2026-10-09T12:50:23+02:00",
       "found_at": "2026-10-13T09:25:46.371524"
     },
-    "gorra-goorin-bros-negra-arana-over-the-line-spider-trucker-cap": {
-      "handle": "gorra-goorin-bros-negra-arana-over-the-line-spider-trucker-cap",
-      "title": "GORRA GOORIN BROS NEGRA ARAÑA OVER THE LINE SPIDER TRUCKER CAP",
-      "brand": "GOORIN BROS",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-goorin-bros-negra-arana-over-the-line-spider-trucker-cap",
-      "price": 44.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-goorin-bros-negra-arana-over-the-line-spider-trucker-cap.jpg?width=500",
-      "created_at": "2026-10-09T12:50:04+02:00",
-      "found_at": "2026-12-18T13:47:17.021048"
-    },
     "gorra-goorin-bros-negra-caballo-canyon-gambler-trucker-cap": {
       "handle": "gorra-goorin-bros-negra-caballo-canyon-gambler-trucker-cap",
       "title": "GORRA GOORIN BROS NEGRA CABALLO CANYON GAMBLER TRUCKER CAP",
@@ -7834,22 +7818,6 @@
       "created_at": "2026-10-09T12:39:48+02:00",
       "found_at": "2026-10-13T09:25:46.371640"
     },
-    "gorra-goorin-bros-blanca-chihuahua-tonal-amigo-trucker-cap": {
-      "handle": "gorra-goorin-bros-blanca-chihuahua-tonal-amigo-trucker-cap",
-      "title": "GORRA GOORIN BROS BLANCA CHIHUAHUA TONAL AMIGO TRUCKER CAP",
-      "brand": "GOORIN BROS",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-goorin-bros-blanca-chihuahua-tonal-amigo-trucker-cap",
-      "price": 39.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-goorin-bros-blanca-chihuahua-tonal-amigo-trucker-cap.jpg?width=500",
-      "created_at": "2026-10-09T12:39:26+02:00",
-      "found_at": "2026-10-13T09:25:46.371648"
-    },
     "gorra-goorin-verde-serpiente-circle-of-vicious-toned-trucker-cap": {
       "handle": "gorra-goorin-verde-serpiente-circle-of-vicious-toned-trucker-cap",
       "title": "GORRA GOORIN BROS VERDE SERPIENTE CIRCLE OF VICIOUS TONED TRUCKER CAP",
@@ -8364,7 +8332,6 @@
       "compare": 64.99,
       "available": true,
       "sizes": [
-        "S",
         "M",
         "L",
         "XL"
@@ -11267,8 +11234,7 @@
         "S",
         "M",
         "L",
-        "XL",
-        "XXL"
+        "XL"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/sudadera-new-era-gris-boston-celtics-nba-regular-hoody.jpg?width=500",
       "created_at": "2026-09-17T17:14:41+02:00",
@@ -14690,10 +14656,6 @@
         "S",
         "S",
         "S",
-        "M",
-        "M",
-        "M",
-        "M",
         "XL",
         "XL",
         "XL",
@@ -16375,5 +16337,5 @@
       "found_at": "2026-10-13T09:25:49.523017"
     }
   },
-  "last_check": "2026-12-21T23:30:32.797474"
+  "last_check": "2026-12-22T14:56:45.407852"
 }
