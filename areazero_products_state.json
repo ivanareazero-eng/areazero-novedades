@@ -1027,7 +1027,6 @@
       "available": true,
       "sizes": [
         "S",
-        "M",
         "L",
         "XL",
         "XXL"
@@ -1241,7 +1240,6 @@
       "available": true,
       "sizes": [
         "S",
-        "M",
         "L",
         "XXL"
       ],
@@ -2811,8 +2809,7 @@
         "S",
         "M",
         "L",
-        "XL",
-        "XXL"
+        "XL"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/camiseta-lacoste-blanca-printed-croco-ultra-dry-sport-tee.jpg?width=500",
       "created_at": "2026-11-04T14:43:52+01:00",
@@ -3013,8 +3010,7 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "XL",
-        "XXL"
+        "XL"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/sudadera-champion-marino-back-logo-rugby-sweatshirt.jpg?width=500",
       "created_at": "2026-11-04T14:41:10+01:00",
@@ -11173,8 +11169,7 @@
         "XS",
         "S",
         "M",
-        "L",
-        "XXL"
+        "L"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-negra-chicago-bulls-black-on-black-hoodie.jpg?width=500",
       "created_at": "2026-09-17T17:15:53+02:00",
@@ -11270,7 +11265,6 @@
       "available": true,
       "sizes": [
         "S",
-        "M",
         "L",
         "XL",
         "XXL"
@@ -16205,22 +16199,6 @@
       "created_at": "2026-07-03T01:46:23+02:00",
       "found_at": "2026-10-13T09:25:49.522993"
     },
-    "camiseta-new-era-blanca-miami-dolphins-nos-nfl-regular-tee-miadol": {
-      "handle": "camiseta-new-era-blanca-miami-dolphins-nos-nfl-regular-tee-miadol",
-      "title": "CAMISETA NEW ERA MIAMI DOLPHINS NFL REGULAR TEE BLANCA",
-      "brand": "NEW ERA",
-      "type": "CAMISETAS",
-      "url": "https://areazero.biz/products/camiseta-new-era-blanca-miami-dolphins-nos-nfl-regular-tee-miadol",
-      "price": 18.0,
-      "compare": 35.99,
-      "available": true,
-      "sizes": [
-        "S"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/camiseta-new-era-blanca-miami-dolphins-nos-nfl-regular-tee-miadol.jpg?width=500",
-      "created_at": "2026-07-03T01:45:54+02:00",
-      "found_at": "2026-12-21T16:49:13.760815"
-    },
     "camiseta-new-era-blanca-oakland-athletics-nob-mlb-regular-tee-oakath": {
       "handle": "camiseta-new-era-blanca-oakland-athletics-nob-mlb-regular-tee-oakath",
       "title": "CAMISETA NEW ERA OAKLAND ATHLETICS MLB REGULAR TEE BLANCA",
@@ -16337,5 +16315,5 @@
       "found_at": "2026-10-13T09:25:49.523017"
     }
   },
-  "last_check": "2026-12-22T14:56:45.407852"
+  "last_check": "2026-12-22T21:52:01.814104"
 }
