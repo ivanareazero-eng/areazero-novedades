@@ -1196,8 +1196,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "S",
-        "M",
         "XL",
         "XXL"
       ],
@@ -1945,7 +1943,6 @@
       "available": true,
       "sizes": [
         "S",
-        "M",
         "L",
         "XL",
         "XXL"
@@ -5539,38 +5536,6 @@
       "created_at": "2026-10-16T18:33:55+02:00",
       "found_at": "2026-12-23T21:53:17.916979"
     },
-    "gorra-new-era-detroit-tigers-950-a-frame-evergreen-marino": {
-      "handle": "gorra-new-era-detroit-tigers-950-a-frame-evergreen-marino",
-      "title": "GORRA NEW ERA DETROIT TIGERS 950 A FRAME EVERGREEN MARINO",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-detroit-tigers-950-a-frame-evergreen-marino",
-      "price": 40.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-detroit-tigers-950-a-frame-evergreen-marino.jpg?width=500",
-      "created_at": "2026-10-16T18:33:37+02:00",
-      "found_at": "2026-12-23T21:53:17.916988"
-    },
-    "gorra-new-era-chicago-white-sox-950-a-frame-evergreen-negra": {
-      "handle": "gorra-new-era-chicago-white-sox-950-a-frame-evergreen-negra",
-      "title": "GORRA NEW ERA CHICAGO WHITE SOX 950 A FRAME EVERGREEN NEGRA",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-chicago-white-sox-950-a-frame-evergreen-negra",
-      "price": 40.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-chicago-white-sox-950-a-frame-evergreen-negra.jpg?width=500",
-      "created_at": "2026-10-16T18:33:23+02:00",
-      "found_at": "2026-12-23T21:53:17.916998"
-    },
     "gorra-new-era-los-angeles-dodgers-950-a-frame-evergreen-royal": {
       "handle": "gorra-new-era-los-angeles-dodgers-950-a-frame-evergreen-royal",
       "title": "GORRA NEW ERA LOS ANGELES DODGERS 950 A FRAME EVERGREEN ROYAL",
@@ -7962,22 +7927,6 @@
       "created_at": "2026-10-09T12:37:18+02:00",
       "found_at": "2026-10-13T09:25:46.371669"
     },
-    "gorra-goorin-bros-vaquera-osito-light-denim-cuddly-trucker-cap": {
-      "handle": "gorra-goorin-bros-vaquera-osito-light-denim-cuddly-trucker-cap",
-      "title": "GORRA GOORIN BROS VAQUERA OSITO LIGHT DENIM CUDDLY TRUCKER CAP",
-      "brand": "GOORIN BROS",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-goorin-bros-vaquera-osito-light-denim-cuddly-trucker-cap",
-      "price": 44.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-goorin-bros-vaquera-osito-light-denim-cuddly-trucker-cap.jpg?width=500",
-      "created_at": "2026-10-09T12:37:11+02:00",
-      "found_at": "2026-12-16T17:55:03.932162"
-    },
     "gorra-goorin-bros-vaquera-rottweiller-dark-denim-guard-trucker-cap": {
       "handle": "gorra-goorin-bros-vaquera-rottweiller-dark-denim-guard-trucker-cap",
       "title": "GORRA GOORIN BROS VAQUERA ROTTWEILLER DARK DENIM GUARD TRUCKER CAP",
@@ -8328,8 +8277,7 @@
       "available": true,
       "sizes": [
         "M",
-        "L",
-        "XL"
+        "L"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/chaqueta-new-era-marino-los-angeles-dodgers-mlb-wordmark-varsity-jacket.jpg?width=500",
       "created_at": "2026-10-02T13:16:06+02:00",
@@ -8703,7 +8651,6 @@
       "available": true,
       "sizes": [
         "S",
-        "M",
         "L"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/cazadora-negra-brooklin-23-faux-fur-jacket.jpg?width=500",
@@ -11634,7 +11581,6 @@
       "available": true,
       "sizes": [
         "7 1/8",
-        "7 5/8",
         "7 3/4",
         "7 7/8"
       ],
@@ -13698,7 +13644,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "M",
         "XL"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/camiseta-upscale-negra-2pac-fck-the-world-oversized-tee.jpg?width=500",
@@ -13807,10 +13752,8 @@
       "url": "https://areazero.biz/products/gorra-new-era-marron-yankees-animal-print-9twenty",
       "price": 34.99,
       "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
+      "available": false,
+      "sizes": [],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-marron-yankees-animal-print-9twenty.jpg?width=500",
       "created_at": "2026-07-24T21:55:09+02:00",
       "found_at": "2026-10-13T09:25:47.895960"
@@ -15152,22 +15095,6 @@
       "created_at": "2026-07-10T12:24:05+02:00",
       "found_at": "2026-10-13T09:25:49.522779"
     },
-    "gorra-new-era-negra-dodgers-wmns-cosy-leopard-9forty-losdod": {
-      "handle": "gorra-new-era-negra-dodgers-wmns-cosy-leopard-9forty-losdod",
-      "title": "GORRA NEW ERA 9FORTY LOS ANGELES DODGERS MLB WMNS COSY LEOPARD NEGRA",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-negra-dodgers-wmns-cosy-leopard-9forty-losdod",
-      "price": 31.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-negra-dodgers-wmns-cosy-leopard-9forty-losdod.jpg?width=500",
-      "created_at": "2026-07-10T12:23:42+02:00",
-      "found_at": "2026-12-23T21:53:21.715997"
-    },
     "gorra-new-era-beige-dodgers-faux-pony-infill-9forty-losdod": {
       "handle": "gorra-new-era-beige-dodgers-faux-pony-infill-9forty-losdod",
       "title": "GORRA NEW ERA 9FORTY LOS ANGELES DODGERS MLB FAUX PONY INFILL BEIGE",
@@ -15765,22 +15692,6 @@
       "created_at": "2026-07-03T01:57:41+02:00",
       "found_at": "2026-10-13T09:25:49.522901"
     },
-    "gorra-new-era-marron-dodgers-league-essential-e-frame-losdod": {
-      "handle": "gorra-new-era-marron-dodgers-league-essential-e-frame-losdod",
-      "title": "GORRA NEW ERA LOS ANGELES DODGERS MLB LEAGUE ESSENTIAL E-FRAME MARRÓN",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-marron-dodgers-league-essential-e-frame-losdod",
-      "price": 30.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-marron-dodgers-league-essential-e-frame-losdod.jpg?width=500",
-      "created_at": "2026-07-03T01:56:56+02:00",
-      "found_at": "2026-10-13T09:25:49.522904"
-    },
     "gorra-new-era-negra-new-york-license-plate-trucker-cap": {
       "handle": "gorra-new-era-negra-new-york-license-plate-trucker-cap",
       "title": "GORRA NEW ERA NEGRA NEW YORK LICENSE PLATE TRUCKER CAP",
@@ -16359,5 +16270,5 @@
       "found_at": "2026-10-13T09:25:49.523017"
     }
   },
-  "last_check": "2026-12-23T21:53:21.718355"
+  "last_check": "2026-12-24T14:48:08.267600"
 }
