@@ -1177,7 +1177,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "S",
         "XL",
         "XXL"
       ],
@@ -2427,8 +2426,7 @@
         "XS",
         "S",
         "M",
-        "L",
-        "XL"
+        "L"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/sudadera-new-era-negra-essentials-oversized-crewneck-sweatshirt.jpg?width=500",
       "created_at": "2026-11-06T18:51:39+01:00",
@@ -2873,7 +2871,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "S",
         "M",
         "L",
         "XL",
@@ -3482,7 +3479,6 @@
       "available": true,
       "sizes": [
         "7 3/8",
-        "7 1/2",
         "7 5/8"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-nike-royal-los-angeles-dodgers-dri-fit-true-structured-round-bill-fitted.jpg?width=500",
@@ -5200,22 +5196,6 @@
       "created_at": "2026-10-16T18:40:17+02:00",
       "found_at": "2026-10-16T19:52:59.127887"
     },
-    "gorra-new-era-new-york-yankees-9forty-wmns-ocelot-print-marron": {
-      "handle": "gorra-new-era-new-york-yankees-9forty-wmns-ocelot-print-marron",
-      "title": "GORRA NEW ERA NEW YORK YANKEES 9FORTY WMNS OCELOT PRINT MARRON",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-new-york-yankees-9forty-wmns-ocelot-print-marron",
-      "price": 31.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-new-york-yankees-9forty-wmns-ocelot-print-marron.jpg?width=500",
-      "created_at": "2026-10-16T18:39:55+02:00",
-      "found_at": "2026-10-16T19:52:59.127898"
-    },
     "gorra-new-era-los-angeles-dodgers-9forty-wmns-fruit-icon-negra": {
       "handle": "gorra-new-era-los-angeles-dodgers-9forty-wmns-fruit-icon-negra",
       "title": "GORRA NEW ERA LOS ANGELES DODGERS 9FORTY WMNS FRUIT ICON NEGRA",
@@ -5760,7 +5740,6 @@
         "XXS",
         "XS",
         "S",
-        "M",
         "L",
         "XL",
         "XXL"
@@ -8522,7 +8501,6 @@
       "available": true,
       "sizes": [
         "S",
-        "M",
         "L"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/cazadora-negra-brooklin-23-faux-fur-jacket.jpg?width=500",
@@ -9112,8 +9090,7 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "S",
-        "M"
+        "S"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/chandal-lacoste-negro-diamond-taffeta-sports-tracksuit.jpg?width=500",
       "created_at": "2026-09-28T15:56:26+02:00",
@@ -10377,22 +10354,6 @@
       "created_at": "2026-09-22T12:49:50+02:00",
       "found_at": "2026-10-13T09:25:46.372156"
     },
-    "tripack-boxers-psd-wf-surge-standard-length-trunk-pack": {
-      "handle": "tripack-boxers-psd-wf-surge-standard-length-trunk-pack",
-      "title": "TRIPACK BOXERS PSD WF SURGE STANDARD LENGTH TRUNK PACK",
-      "brand": "PSD UNDERWEAR",
-      "type": "ROPA INTERIOR",
-      "url": "https://areazero.biz/products/tripack-boxers-psd-wf-surge-standard-length-trunk-pack",
-      "price": 64.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "L"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/tripack-boxers-psd-wf-surge-standard-length-trunk-pack.jpg?width=500",
-      "created_at": "2026-09-22T12:49:37+02:00",
-      "found_at": "2026-10-13T09:25:46.372159"
-    },
     "boxer-psd-antracita-wf-smoke-weed-standard-lenght-trunk": {
       "handle": "boxer-psd-antracita-wf-smoke-weed-standard-lenght-trunk",
       "title": "BOXER PSD ANTRACITA WF SMOKE WEED STANDARD LENGTH TRUNK",
@@ -11377,24 +11338,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-washington-commanders-nfl-the-league-granate.jpg?width=500",
       "created_at": "2026-09-11T19:48:39+02:00",
       "found_at": "2026-10-13T09:25:47.895481"
-    },
-    "gorra-new-era-cruda-yankees-league-essential-colour-block-59fifty-neyyan-1": {
-      "handle": "gorra-new-era-cruda-yankees-league-essential-colour-block-59fifty-neyyan-1",
-      "title": "GORRA NEW ERA CRUDA YANKEES LEAGUE ESSENTIAL COLOUR BLOCK 59FIFTY NEYYAN",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-cruda-yankees-league-essential-colour-block-59fifty-neyyan-1",
-      "price": 38.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "7 3/8",
-        "7 5/8",
-        "7 7/8"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-cruda-yankees-league-essential-colour-block-59fifty-neyyan_40d1e6e3-18a1-44c6-be2f-304e76b0ef9e.jpg?width=500",
-      "created_at": "2026-09-11T19:48:08+02:00",
-      "found_at": "2026-10-13T09:25:47.895484"
     },
     "gorra-new-era-cruda-yankees-league-essential-colour-block-59fifty-neyyan": {
       "handle": "gorra-new-era-cruda-yankees-league-essential-colour-block-59fifty-neyyan",
@@ -13439,7 +13382,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "S",
         "M",
         "L",
         "XL",
@@ -14449,10 +14391,6 @@
         "S",
         "S",
         "S",
-        "M",
-        "M",
-        "M",
-        "M",
         "XL",
         "XL",
         "XL",
@@ -15835,7 +15773,6 @@
       "sizes": [
         "S",
         "M",
-        "L",
         "XL",
         "XXL"
       ],
@@ -16088,5 +16025,5 @@
       "found_at": "2026-10-13T09:25:49.523017"
     }
   },
-  "last_check": "2026-12-26T14:06:41.401406"
+  "last_check": "2026-12-26T20:45:30.987652"
 }
