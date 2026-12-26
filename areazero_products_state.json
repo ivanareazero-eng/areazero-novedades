@@ -1121,8 +1121,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "S",
-        "L",
         "XL",
         "XXL"
       ],
@@ -1149,23 +1147,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/chaqueta-beige-nyc-suede-trackjacket.jpg?width=500",
       "created_at": "2026-11-24T20:56:24+01:00",
       "found_at": "2026-11-27T00:59:37.181059"
-    },
-    "pantalon-negro-nyc": {
-      "handle": "pantalon-negro-nyc",
-      "title": "PANTALON OVER STREET NEGRO NYC SUEDE TRACKPANT",
-      "brand": "OVER STREET",
-      "type": "PANTALONES",
-      "url": "https://areazero.biz/products/pantalon-negro-nyc",
-      "price": 19.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "S",
-        "XXL"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/pantalon-negro-nyc.jpg?width=500",
-      "created_at": "2026-11-24T20:56:09+01:00",
-      "found_at": "2026-11-27T00:59:37.181063"
     },
     "chaqueta-negra-nyc-suede-trackjacket": {
       "handle": "chaqueta-negra-nyc-suede-trackjacket",
@@ -1196,6 +1177,7 @@
       "compare": 0,
       "available": true,
       "sizes": [
+        "S",
         "XL",
         "XXL"
       ],
@@ -2527,7 +2509,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "7 1/4",
         "7 3/8",
         "7 5/8"
       ],
@@ -2752,7 +2733,6 @@
         "XS",
         "S",
         "M",
-        "L",
         "XL"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/camiseta-lacoste-blanca-printed-croco-ultra-dry-sport-tee.jpg?width=500",
@@ -2794,8 +2774,7 @@
         "XS",
         "S",
         "M",
-        "L",
-        "XXL"
+        "L"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/cazadora-grimey-blanca-sho-nuff-pull-over-jacket.jpg?width=500",
       "created_at": "2026-11-04T14:43:05+01:00",
@@ -3176,22 +3155,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-mitchell-_-ness-beige-vancouver-grizzlies-retro-roots-deadstock.jpg?width=500",
       "created_at": "2026-11-04T14:38:05+01:00",
       "found_at": "2026-11-04T15:22:28.092807"
-    },
-    "gorra-mitchell-ness-cruda-anaheim-ducks-retro-roots-stripe-pro-snapback": {
-      "handle": "gorra-mitchell-ness-cruda-anaheim-ducks-retro-roots-stripe-pro-snapback",
-      "title": "GORRA MITCHELL & NESS CRUDA ANAHEIM DUCKS RETRO ROOTS STRIPE PRO SNAPBACK",
-      "brand": "MITCHELL & NESS",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-mitchell-ness-cruda-anaheim-ducks-retro-roots-stripe-pro-snapback",
-      "price": 35.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-mitchell-_-ness-cruda-anaheim-ducks-retro-roots-stripe-pro-snapback.jpg?width=500",
-      "created_at": "2026-11-04T14:37:59+01:00",
-      "found_at": "2026-11-04T15:22:28.092811"
     },
     "gorra-mitchell-ness-cruda-chicago-bulls-retro-roots-stripe-pro-snapback": {
       "handle": "gorra-mitchell-ness-cruda-chicago-bulls-retro-roots-stripe-pro-snapback",
@@ -3923,8 +3886,7 @@
       "available": true,
       "sizes": [
         "7 1/8",
-        "7 1/4",
-        "7 3/8"
+        "7 1/4"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-new-york-yankees-59fifty-localized-graphics-blanca.jpg?width=500",
       "created_at": "2026-10-28T17:23:19+01:00",
@@ -4941,10 +4903,8 @@
       "url": "https://areazero.biz/products/bolso-jordan-negro-jam-airborne-ii-festival-bag",
       "price": 22.99,
       "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
+      "available": false,
+      "sizes": [],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/bolso-jordan-negro-jam-airborne-ii-festival-bag.jpg?width=500",
       "created_at": "2026-10-22T15:20:22+02:00",
       "found_at": "2026-10-22T20:29:17.186025"
@@ -5737,7 +5697,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "S",
         "M",
         "XL",
         "XXL"
@@ -6161,8 +6120,7 @@
       "sizes": [
         "S",
         "M",
-        "L",
-        "XXL"
+        "L"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/sudadera-tical-x-grimey-regular-hoodie-black-yellow.jpg?width=500",
       "created_at": "2026-10-15T19:45:18+02:00",
@@ -6380,7 +6338,6 @@
         "7 3/8",
         "7 1/2",
         "7 5/8",
-        "7 3/4",
         "8"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-philladelphia-phillies-59fifty-evergreen-roja.jpg?width=500",
@@ -8601,7 +8558,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "S",
         "XL",
         "XXL"
       ],
@@ -8712,7 +8668,6 @@
       "available": true,
       "sizes": [
         "M",
-        "L",
         "XL",
         "XXL"
       ],
@@ -8825,6 +8780,7 @@
       "compare": 0,
       "available": true,
       "sizes": [
+        "S",
         "M",
         "L",
         "XL",
@@ -10447,7 +10403,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "S",
         "M",
         "L"
       ],
@@ -10987,7 +10942,6 @@
       "compare": 69.99,
       "available": true,
       "sizes": [
-        "XS",
         "S",
         "M",
         "L",
@@ -11183,7 +11137,6 @@
       "compare": 59.99,
       "available": true,
       "sizes": [
-        "S",
         "L",
         "XL",
         "XXL"
@@ -11453,7 +11406,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "7 1/8",
         "7 3/8",
         "7 5/8",
         "7 3/4",
@@ -11475,8 +11427,7 @@
       "sizes": [
         "7 1/2",
         "7 5/8",
-        "7 3/4",
-        "7 7/8"
+        "7 3/4"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-marino-yankees-mlb-icon-59fifty-neyyan.jpg?width=500",
       "created_at": "2026-09-11T19:47:15+02:00",
@@ -13169,22 +13120,6 @@
       "created_at": "2026-08-11T18:24:49+02:00",
       "found_at": "2026-10-13T09:25:47.895873"
     },
-    "bolsa-de-deporte-over-street-negra-damero-classic-barrel": {
-      "handle": "bolsa-de-deporte-over-street-negra-damero-classic-barrel",
-      "title": "BOLSA DE DEPORTE OVER STREET NEGRA DAMERO CLASSIC BARREL",
-      "brand": "OVER STREET",
-      "type": "BOLSOS Y BANDOLERAS",
-      "url": "https://areazero.biz/products/bolsa-de-deporte-over-street-negra-damero-classic-barrel",
-      "price": 69.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/bolsa-de-deporte-negra-checkered-classic-barrel-bag.jpg?width=500",
-      "created_at": "2026-08-11T18:24:46+02:00",
-      "found_at": "2026-10-13T09:25:47.895876"
-    },
     "gorra-47-brand-roja-yankees-raised-kids-mvp-cap": {
       "handle": "gorra-47-brand-roja-yankees-raised-kids-mvp-cap",
       "title": "GORRA 47 BRAND ROJA YANKEES RAISED KIDS MVP CAP",
@@ -13344,22 +13279,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-47-brand-negra-pug-dog-clean-up-base-runner-icon.jpg?width=500",
       "created_at": "2026-08-11T18:23:35+02:00",
       "found_at": "2026-10-13T09:25:47.895906"
-    },
-    "gorra-47-brand-turquesa-san-jose-sharks-dark-teal-mvp-cap": {
-      "handle": "gorra-47-brand-turquesa-san-jose-sharks-dark-teal-mvp-cap",
-      "title": "GORRA 47 BRAND TURQUESA SAN JOSE SHARKS DARK TEAL MVP CAP",
-      "brand": "47 BRAND",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-47-brand-turquesa-san-jose-sharks-dark-teal-mvp-cap",
-      "price": 29.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-47-brand-turquesa-san-jose-sarks-dark-teal-mvp-cap.jpg?width=500",
-      "created_at": "2026-08-11T18:23:22+02:00",
-      "found_at": "2026-12-16T17:55:07.046579"
     },
     "gorra-47-brand-gris-las-vegas-raiders-legend-mvp-cap": {
       "handle": "gorra-47-brand-gris-las-vegas-raiders-legend-mvp-cap",
@@ -13595,7 +13514,6 @@
       "available": true,
       "sizes": [
         "XS",
-        "S",
         "M"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/camiseta-upscale-negra-biggie-smalls-concrete-oversized-tee.jpg?width=500",
@@ -14531,6 +14449,10 @@
         "S",
         "S",
         "S",
+        "M",
+        "M",
+        "M",
+        "M",
         "XL",
         "XL",
         "XL",
@@ -14830,22 +14752,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-negra-dodgers-wmns-tort-infill-9forty-losdod.jpg?width=500",
       "created_at": "2026-07-10T12:28:33+02:00",
       "found_at": "2026-11-27T00:59:41.412662"
-    },
-    "gorra-new-era-beige-newyork-wordmark-suede-eframe-neyyan": {
-      "handle": "gorra-new-era-beige-newyork-wordmark-suede-eframe-neyyan",
-      "title": "GORRA NEW ERA BEIGE NEWYORK WORDMARK SUEDE EFRAME NEYYAN",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-beige-newyork-wordmark-suede-eframe-neyyan",
-      "price": 34.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-beige-newyork-wordmark-suede-eframe-neyyan.jpg?width=500",
-      "created_at": "2026-07-10T12:27:59+02:00",
-      "found_at": "2026-11-21T15:18:18.860236"
     },
     "gorra-new-era-marino-yankees-tonal-cord-trucker-neyyan": {
       "handle": "gorra-new-era-marino-yankees-tonal-cord-trucker-neyyan",
@@ -15588,6 +15494,22 @@
       "created_at": "2026-07-03T01:57:41+02:00",
       "found_at": "2026-10-13T09:25:49.522901"
     },
+    "gorra-new-era-marron-dodgers-league-essential-e-frame-losdod": {
+      "handle": "gorra-new-era-marron-dodgers-league-essential-e-frame-losdod",
+      "title": "GORRA NEW ERA LOS ANGELES DODGERS MLB LEAGUE ESSENTIAL E-FRAME MARRÓN",
+      "brand": "NEW ERA",
+      "type": "GORRAS",
+      "url": "https://areazero.biz/products/gorra-new-era-marron-dodgers-league-essential-e-frame-losdod",
+      "price": 30.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "TU"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-marron-dodgers-league-essential-e-frame-losdod.jpg?width=500",
+      "created_at": "2026-07-03T01:56:56+02:00",
+      "found_at": "2026-12-26T14:06:41.399327"
+    },
     "gorra-new-era-negra-new-york-license-plate-trucker-cap": {
       "handle": "gorra-new-era-negra-new-york-license-plate-trucker-cap",
       "title": "GORRA NEW ERA NEGRA NEW YORK LICENSE PLATE TRUCKER CAP",
@@ -16166,5 +16088,5 @@
       "found_at": "2026-10-13T09:25:49.523017"
     }
   },
-  "last_check": "2026-12-25T21:54:58.650537"
+  "last_check": "2026-12-26T14:06:41.401406"
 }
