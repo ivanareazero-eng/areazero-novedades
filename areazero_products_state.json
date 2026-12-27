@@ -448,22 +448,6 @@
       "created_at": "2026-12-10T21:00:00+01:00",
       "found_at": "2026-12-11T00:00:22.504981"
     },
-    "chaqueta-fred-perry-negra-contrast-tape-trackjacket": {
-      "handle": "chaqueta-fred-perry-negra-contrast-tape-trackjacket",
-      "title": "CHAQUETA FRED PERRY NEGRA CONTRAST TAPE TRACKJACKET",
-      "brand": "FRED PERRY",
-      "type": "CHAQUETAS",
-      "url": "https://areazero.biz/products/chaqueta-fred-perry-negra-contrast-tape-trackjacket",
-      "price": 154.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "Negro"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/chaqueta-fred-perry-negra-contrast-tape-trackjacket_d66c8cd1-eff6-4dba-a87f-02876ce3c89a.jpg?width=500",
-      "created_at": "2026-12-09T10:37:55+01:00",
-      "found_at": "2026-12-23T21:53:16.053948"
-    },
     "chaqueta-fred-perry-cruda-contrast-tape-track-jacket-2": {
       "handle": "chaqueta-fred-perry-cruda-contrast-tape-track-jacket-2",
       "title": "CHAQUETA FRED PERRY CRUDA CONTRAST TAPE TRACK JACKET",
@@ -828,7 +812,6 @@
       "sizes": [
         "S",
         "M",
-        "L",
         "XL",
         "XXL"
       ],
@@ -1148,6 +1131,20 @@
       "created_at": "2026-11-24T20:56:24+01:00",
       "found_at": "2026-11-27T00:59:37.181059"
     },
+    "pantalon-negro-nyc": {
+      "handle": "pantalon-negro-nyc",
+      "title": "PANTALON OVER STREET NEGRO NYC SUEDE TRACKPANT",
+      "brand": "OVER STREET",
+      "type": "PANTALONES",
+      "url": "https://areazero.biz/products/pantalon-negro-nyc",
+      "price": 19.99,
+      "compare": 0,
+      "available": false,
+      "sizes": [],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/pantalon-negro-nyc.jpg?width=500",
+      "created_at": "2026-11-24T20:56:09+01:00",
+      "found_at": "2026-12-27T14:28:24.043983"
+    },
     "chaqueta-negra-nyc-suede-trackjacket": {
       "handle": "chaqueta-negra-nyc-suede-trackjacket",
       "title": "CHAQUETA OVER STREET NEGRA NYC SUEDE TRACKJACKET",
@@ -1232,7 +1229,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "S",
         "L",
         "XL",
         "XXL"
@@ -3240,22 +3236,6 @@
       "created_at": "2026-11-04T14:36:20+01:00",
       "found_at": "2026-11-04T15:22:28.092835"
     },
-    "gorra-new-era-by-bj-betts-las-vegas-raiders-9fifty-a-frame-negra": {
-      "handle": "gorra-new-era-by-bj-betts-las-vegas-raiders-9fifty-a-frame-negra",
-      "title": "GORRA NEW ERA BY BJ BETTS LAS VEGAS RAIDERS 9FIFTY A FRAME NEGRA",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-by-bj-betts-las-vegas-raiders-9fifty-a-frame-negra",
-      "price": 49.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-by-bj-betts-las-vegas-raiders-9fifty-a-frame-negra.jpg?width=500",
-      "created_at": "2026-11-04T14:36:06+01:00",
-      "found_at": "2026-11-04T15:22:28.092840"
-    },
     "gorra-new-era-by-bj-betts-las-vegas-raiders-9forty-a-frame-negra": {
       "handle": "gorra-new-era-by-bj-betts-las-vegas-raiders-9forty-a-frame-negra",
       "title": "GORRA NEW ERA BY BJ BETTS LAS VEGAS RAIDERS 9FORTY A FRAME NEGRA",
@@ -3336,22 +3316,6 @@
       "created_at": "2026-11-04T14:34:51+01:00",
       "found_at": "2026-11-04T15:22:28.092869"
     },
-    "gorra-new-era-by-bj-betts-las-vegas-raiders-19twenty-negra": {
-      "handle": "gorra-new-era-by-bj-betts-las-vegas-raiders-19twenty-negra",
-      "title": "GORRA NEW ERA BY BJ BETTS LAS VEGAS RAIDERS 19TWENTY NEGRA",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-by-bj-betts-las-vegas-raiders-19twenty-negra",
-      "price": 37.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-by-bj-betts-las-vegas-raiders-19twenty-negra.jpg?width=500",
-      "created_at": "2026-11-04T14:34:38+01:00",
-      "found_at": "2026-11-04T15:22:28.092874"
-    },
     "botas-lacoste-negras-elite-active-winter-2260-sneakers": {
       "handle": "botas-lacoste-negras-elite-active-winter-2260-sneakers",
       "title": "BOTAS LACOSTE NEGRAS ELITE ACTIVE WINTER 2260 SNEAKERS",
@@ -3422,8 +3386,7 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "M",
-        "XL"
+        "M"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/camiseta-fanatics-new-england-patriots-60-core-foundation-nfl-jersey.jpg?width=500",
       "created_at": "2026-10-29T15:04:16+01:00",
@@ -5934,7 +5897,6 @@
         "S",
         "M",
         "L",
-        "XL",
         "XXL"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/sudadera-grimey-blanca-the-props-heavywheight-crewneck.jpg?width=500",
@@ -8645,7 +8607,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "M",
         "XL",
         "XXL"
       ],
@@ -9237,8 +9198,7 @@
         "XS",
         "S",
         "M",
-        "L",
-        "XL"
+        "L"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/tripack-boxers-lacoste-negros-classic-logo-waistband-trunk.jpg?width=500",
       "created_at": "2026-09-28T15:53:27+02:00",
@@ -10176,22 +10136,6 @@
       "created_at": "2026-09-22T12:52:42+02:00",
       "found_at": "2026-10-13T09:25:46.372127"
     },
-    "tripack-boxers-psd-morados-purple-rain-standard-lenght-trunk": {
-      "handle": "tripack-boxers-psd-morados-purple-rain-standard-lenght-trunk",
-      "title": "TRIPACK BOXERS PSD MORADOS PURPLE RAIN STANDARD LENGTH TRUNK",
-      "brand": "PSD UNDERWEAR",
-      "type": "ROPA INTERIOR",
-      "url": "https://areazero.biz/products/tripack-boxers-psd-morados-purple-rain-standard-lenght-trunk",
-      "price": 64.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "M"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/tripack-boxers-psd-morados-purple-rain-standard-lenght-trunk.jpg?width=500",
-      "created_at": "2026-09-22T12:52:23+02:00",
-      "found_at": "2026-10-13T09:25:46.372130"
-    },
     "boxer-psd-negro-rick-y-morty-space-keys-standard-lenght-trunk": {
       "handle": "boxer-psd-negro-rick-y-morty-space-keys-standard-lenght-trunk",
       "title": "BOXER PSD NEGRO RICK Y MORTY SPACE KEYS STANDARD LENGTH TRUNK",
@@ -11116,8 +11060,7 @@
       "compare": 49.99,
       "available": true,
       "sizes": [
-        "S",
-        "M"
+        "S"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/sudadera-new-era-negra-mlb-le-midi-yankees-crewneck-sweatshirt.jpg?width=500",
       "created_at": "2026-09-17T17:13:03+02:00",
@@ -11404,7 +11347,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "M",
         "L",
         "XL",
         "XXL",
@@ -11642,6 +11584,7 @@
       "available": true,
       "sizes": [
         "XS",
+        "S",
         "M",
         "L",
         "XL"
@@ -15603,7 +15546,6 @@
       "available": true,
       "sizes": [
         "S",
-        "L",
         "XL",
         "XXL"
       ],
@@ -16025,5 +15967,5 @@
       "found_at": "2026-10-13T09:25:49.523017"
     }
   },
-  "last_check": "2026-12-26T20:45:30.987652"
+  "last_check": "2026-12-27T14:28:28.032877"
 }
