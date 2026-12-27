@@ -831,7 +831,6 @@
       "sizes": [
         "S",
         "M",
-        "L",
         "XL",
         "XXL"
       ],
@@ -1066,7 +1065,6 @@
       "sizes": [
         "S",
         "M",
-        "L",
         "XL",
         "XXL"
       ],
@@ -1249,7 +1247,6 @@
       "sizes": [
         "S",
         "M",
-        "L",
         "XL",
         "XXL"
       ],
@@ -2421,7 +2418,6 @@
       "sizes": [
         "XS",
         "S",
-        "M",
         "L"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/sudadera-new-era-negra-essentials-oversized-crewneck-sweatshirt.jpg?width=500",
@@ -3561,22 +3557,6 @@
       "created_at": "2026-10-29T15:01:42+01:00",
       "found_at": "2026-10-29T21:44:10.369887"
     },
-    "gorra-mitchell-ness-marron-chicago-bulls-brown-cream-snapback": {
-      "handle": "gorra-mitchell-ness-marron-chicago-bulls-brown-cream-snapback",
-      "title": "GORRA MITCHELL & NESS MARRON CHICAGO BULLS BROWN & CREAM SNAPBACK",
-      "brand": "MITCHELL & NESS",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-mitchell-ness-marron-chicago-bulls-brown-cream-snapback",
-      "price": 30.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-mitchell-_-ness-marron-chicago-bulls-brown-_-cream-snapback.jpg?width=500",
-      "created_at": "2026-10-29T15:01:15+01:00",
-      "found_at": "2026-12-16T17:55:02.608931"
-    },
     "gorra-mitchell-ness-marron-boston-celtics-brown-cream-snapback": {
       "handle": "gorra-mitchell-ness-marron-boston-celtics-brown-cream-snapback",
       "title": "GORRA MITCHELL & NESS MARRON BOSTON CELTICS BROWN & CREAM SNAPBACK",
@@ -4588,10 +4568,8 @@
       "url": "https://areazero.biz/products/gorra-new-era-los-angeles-dodgers-team-outline-eframe-marron",
       "price": 30.99,
       "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
+      "available": false,
+      "sizes": [],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-los-angeles-dodgers-team-outline-eframe-marron.jpg?width=500",
       "created_at": "2026-10-22T15:24:55+02:00",
       "found_at": "2026-11-21T15:18:13.991880"
@@ -5452,7 +5430,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "M",
         "L",
         "XL",
         "XXL"
@@ -5640,7 +5617,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "M",
         "XL",
         "XXL"
       ],
@@ -5746,7 +5722,6 @@
         "XXS",
         "XS",
         "S",
-        "M",
         "L",
         "XL",
         "XXL"
@@ -7515,22 +7490,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-goorin-bros-blanca-cabra-suede-greatest-goat-trucker-cap.jpg?width=500",
       "created_at": "2026-10-09T12:41:54+02:00",
       "found_at": "2026-10-13T09:25:46.371616"
-    },
-    "gorra-goorin-bros-negra-pantera-nera-rossa-suede-trucker-cap": {
-      "handle": "gorra-goorin-bros-negra-pantera-nera-rossa-suede-trucker-cap",
-      "title": "GORRA GOORIN BROS NEGRA PANTERA NERA ROSSA SUEDE TRUCKER CAP",
-      "brand": "GOORIN BROS",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-goorin-bros-negra-pantera-nera-rossa-suede-trucker-cap",
-      "price": 44.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-goorin-bros-negra-pantera-nera-rossa-suede-trucker-cap.jpg?width=500",
-      "created_at": "2026-10-09T12:41:34+02:00",
-      "found_at": "2026-10-13T09:25:46.371619"
     },
     "gorra-goorin-bros-blanca-tigre-suede-tiger-trucker-cap": {
       "handle": "gorra-goorin-bros-blanca-tigre-suede-tiger-trucker-cap",
@@ -10401,7 +10360,6 @@
       "available": true,
       "sizes": [
         "S",
-        "L",
         "XL"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/boxer-psd-celeste-batman-acid-standard-lenght-trunk.jpg?width=500",
@@ -10847,7 +10805,6 @@
       "compare": 69.99,
       "available": true,
       "sizes": [
-        "S",
         "M",
         "L",
         "XL"
@@ -12522,7 +12479,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "S",
         "M",
         "L"
       ],
@@ -12681,24 +12637,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/boxer-psd-negro-playboy-snakes-standard-lenght-trunk.jpg?width=500",
       "created_at": "2026-08-29T12:24:29+02:00",
       "found_at": "2026-12-02T04:20:33.584171"
-    },
-    "tripack-boxers-psd-gold-rush-standard-length-trunk": {
-      "handle": "tripack-boxers-psd-gold-rush-standard-length-trunk",
-      "title": "TRIPACK BOXERS PSD GOLD RUSH STANDARD LENGTH TRUNK",
-      "brand": "PSD UNDERWEAR",
-      "type": "ROPA INTERIOR",
-      "url": "https://areazero.biz/products/tripack-boxers-psd-gold-rush-standard-length-trunk",
-      "price": 64.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "S",
-        "M",
-        "L"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/tripack-boxers-psd-gold-rush-standard-lenght-trunk.jpg?width=500",
-      "created_at": "2026-08-29T12:23:58+02:00",
-      "found_at": "2026-12-02T04:20:33.584176"
     },
     "boxer-psd-negro-oso-grizzlie-standard-length-trunk": {
       "handle": "boxer-psd-negro-oso-grizzlie-standard-length-trunk",
@@ -15563,7 +15501,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "S",
         "M",
         "L",
         "XL",
@@ -15967,5 +15904,5 @@
       "found_at": "2026-10-13T09:25:49.523017"
     }
   },
-  "last_check": "2026-12-27T14:28:28.032877"
+  "last_check": "2026-12-27T21:21:42.767648"
 }
