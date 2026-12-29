@@ -1141,6 +1141,7 @@
       "compare": 0,
       "available": true,
       "sizes": [
+        "S",
         "XXL"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/pantalon-negro-nyc.jpg?width=500",
@@ -3528,22 +3529,6 @@
       "created_at": "2026-10-29T15:02:05+01:00",
       "found_at": "2026-10-29T21:44:10.369877"
     },
-    "gorra-mitchell-ness-cruda-toronto-raptors-brown-cream-pro-snapback": {
-      "handle": "gorra-mitchell-ness-cruda-toronto-raptors-brown-cream-pro-snapback",
-      "title": "GORRA MITCHELL & NESS CRUDA TORONTO RAPTORS BROWN & CREAM PRO SNAPBACK",
-      "brand": "MITCHELL & NESS",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-mitchell-ness-cruda-toronto-raptors-brown-cream-pro-snapback",
-      "price": 29.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-mitchell-_-ness-cruda-toronto-raptors-brown-_-cream-pro-snapback.jpg?width=500",
-      "created_at": "2026-10-29T15:01:54+01:00",
-      "found_at": "2026-10-29T21:44:10.369882"
-    },
     "gorra-mitchell-ness-cruda-milwaukee-bucks-brown-cream-pro-snapback": {
       "handle": "gorra-mitchell-ness-cruda-milwaukee-bucks-brown-cream-pro-snapback",
       "title": "GORRA MITCHELL & NESS CRUDA MILWAUKEE BUCKS BROWN & CREAM PRO SNAPBACK",
@@ -4363,7 +4348,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "6 7/8",
         "7",
         "7 1/8",
         "7 1/4",
@@ -5704,6 +5688,7 @@
         "XXS",
         "XS",
         "S",
+        "M",
         "L",
         "XL",
         "XXL"
@@ -7472,22 +7457,6 @@
       "created_at": "2026-10-09T12:41:54+02:00",
       "found_at": "2026-10-13T09:25:46.371616"
     },
-    "gorra-goorin-bros-negra-pantera-nera-rossa-suede-trucker-cap": {
-      "handle": "gorra-goorin-bros-negra-pantera-nera-rossa-suede-trucker-cap",
-      "title": "GORRA GOORIN BROS NEGRA PANTERA NERA ROSSA SUEDE TRUCKER CAP",
-      "brand": "GOORIN BROS",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-goorin-bros-negra-pantera-nera-rossa-suede-trucker-cap",
-      "price": 44.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-goorin-bros-negra-pantera-nera-rossa-suede-trucker-cap.jpg?width=500",
-      "created_at": "2026-10-09T12:41:34+02:00",
-      "found_at": "2026-12-28T17:41:31.192707"
-    },
     "gorra-goorin-bros-blanca-tigre-suede-tiger-trucker-cap": {
       "handle": "gorra-goorin-bros-blanca-tigre-suede-tiger-trucker-cap",
       "title": "GORRA GOORIN BROS BLANCA TIGRE SUEDE TIGER TRUCKER CAP",
@@ -9067,7 +9036,6 @@
       "available": true,
       "sizes": [
         "XS",
-        "M",
         "L",
         "XL",
         "3XL"
@@ -10805,7 +10773,6 @@
       "sizes": [
         "XS",
         "S",
-        "M",
         "L"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/sudadera-new-era-gris-new-york-kniks-nba-regular-hoody.jpg?width=500",
@@ -12530,22 +12497,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/bolso-lacoste-lcst-slimline-messenger-bag-negro.jpg?width=500",
       "created_at": "2026-08-29T12:26:11+02:00",
       "found_at": "2026-12-09T22:21:10.869298"
-    },
-    "bolso-lacoste-monogram-the-blend-camera-bag-negro": {
-      "handle": "bolso-lacoste-monogram-the-blend-camera-bag-negro",
-      "title": "BOLSO LACOSTE MONOGRAM THE BLEND CAMERA BAG NEGRO",
-      "brand": "LACOSTE",
-      "type": "BOLSOS Y BANDOLERAS",
-      "url": "https://areazero.biz/products/bolso-lacoste-monogram-the-blend-camera-bag-negro",
-      "price": 144.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/bolso-lacoste-monogram-the-blend-camera-bag-negro.jpg?width=500",
-      "created_at": "2026-08-29T12:25:57+02:00",
-      "found_at": "2026-12-09T22:21:10.869303"
     },
     "gorra-new-era-9fifty-los-angeles-dodgers-2t-cord-31088-azul": {
       "handle": "gorra-new-era-9fifty-los-angeles-dodgers-2t-cord-31088-azul",
@@ -14323,12 +14274,8 @@
       "url": "https://areazero.biz/products/tracksuit-ovst-poly-gris",
       "price": 35.98,
       "compare": 0,
-      "available": true,
-      "sizes": [
-        "XS",
-        "S",
-        "XL"
-      ],
+      "available": false,
+      "sizes": [],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/103.jpg?width=500",
       "created_at": "2026-07-13T14:01:15+02:00",
       "found_at": "2026-10-13T09:25:49.522699"
@@ -14799,10 +14746,8 @@
       "url": "https://areazero.biz/products/gorra-new-era-marron-detroit-tigers-d-ring-patch-dettig",
       "price": 27.99,
       "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
+      "available": false,
+      "sizes": [],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-marron-detroit-tigers-d-ring-patch-dettig.jpg?width=500",
       "created_at": "2026-07-10T05:41:07+02:00",
       "found_at": "2026-10-13T09:25:49.522800"
@@ -15148,23 +15093,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/boxer-freegun-negro-life-is-a-race-standard-lenght-trunk.jpg?width=500",
       "created_at": "2026-07-10T01:00:29+02:00",
       "found_at": "2026-10-13T09:25:49.522856"
-    },
-    "gorra-new-era-beige-yankees-cooperstown-logo-59fifty-lp-neyyan": {
-      "handle": "gorra-new-era-beige-yankees-cooperstown-logo-59fifty-lp-neyyan",
-      "title": "GORRA NEW ERA 59FIFTY NEW YORK YANKEES MLB COOPERSTOWN LOGO BEIGE",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-beige-yankees-cooperstown-logo-59fifty-lp-neyyan",
-      "price": 48.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "7 5/8",
-        "7 3/4"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-beige-yankees-cooperstown-logo-59fifty-lp-neyyan.jpg?width=500",
-      "created_at": "2026-07-10T00:59:03+02:00",
-      "found_at": "2026-10-13T09:25:49.522865"
     },
     "gorra-new-era-beige-detroit-tigers-team-wings-59fifty-dettig": {
       "handle": "gorra-new-era-beige-detroit-tigers-team-wings-59fifty-dettig",
@@ -15915,5 +15843,5 @@
       "found_at": "2026-10-13T09:25:49.523017"
     }
   },
-  "last_check": "2026-12-29T00:57:02.039092"
+  "last_check": "2026-12-29T15:44:24.006752"
 }
