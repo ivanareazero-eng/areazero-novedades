@@ -1066,6 +1066,7 @@
       "sizes": [
         "S",
         "M",
+        "L",
         "XL",
         "XXL"
       ],
@@ -1129,6 +1130,22 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/chaqueta-beige-nyc-suede-trackjacket.jpg?width=500",
       "created_at": "2026-11-24T20:56:24+01:00",
       "found_at": "2026-11-27T00:59:37.181059"
+    },
+    "pantalon-negro-nyc": {
+      "handle": "pantalon-negro-nyc",
+      "title": "PANTALON OVER STREET NEGRO NYC SUEDE TRACKPANT",
+      "brand": "OVER STREET",
+      "type": "PANTALONES",
+      "url": "https://areazero.biz/products/pantalon-negro-nyc",
+      "price": 19.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "XXL"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/pantalon-negro-nyc.jpg?width=500",
+      "created_at": "2026-11-24T20:56:09+01:00",
+      "found_at": "2026-12-29T00:56:56.766797"
     },
     "chaqueta-negra-nyc-suede-trackjacket": {
       "handle": "chaqueta-negra-nyc-suede-trackjacket",
@@ -2404,8 +2421,7 @@
       "available": true,
       "sizes": [
         "XS",
-        "S",
-        "L"
+        "S"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/sudadera-new-era-negra-essentials-oversized-crewneck-sweatshirt.jpg?width=500",
       "created_at": "2026-11-06T18:51:39+01:00",
@@ -3794,8 +3810,7 @@
       "available": true,
       "sizes": [
         "7 1/8",
-        "7 1/4",
-        "7 3/8"
+        "7 1/4"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-los-angeles-dodgers-59fifty-location-graphics-blanca.jpg?width=500",
       "created_at": "2026-10-28T17:23:36+01:00",
@@ -5838,7 +5853,6 @@
         "S",
         "M",
         "L",
-        "XL",
         "XXL"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/sudadera-grimey-blanca-the-props-heavywheight-crewneck.jpg?width=500",
@@ -8441,7 +8455,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "L",
         "XL",
         "XXL"
       ],
@@ -9015,7 +9028,6 @@
       "available": true,
       "sizes": [
         "XS",
-        "L",
         "XXL",
         "3XL"
       ],
@@ -9541,6 +9553,22 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-ed-hardy-negra-soaring-eagle-script-5-panel-trucker-cap.jpg?width=500",
       "created_at": "2026-09-25T14:37:13+02:00",
       "found_at": "2026-10-13T09:25:46.372023"
+    },
+    "gorra-ed-hardy-negra-rose-logo-aviation-cap": {
+      "handle": "gorra-ed-hardy-negra-rose-logo-aviation-cap",
+      "title": "GORRA ED HARDY NEGRA ROSE LOGO AVIATION CAP",
+      "brand": "ED HARDY",
+      "type": "GORRAS",
+      "url": "https://areazero.biz/products/gorra-ed-hardy-negra-rose-logo-aviation-cap",
+      "price": 51.99,
+      "compare": 0,
+      "available": true,
+      "sizes": [
+        "TU"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-ed-hardy-negra-rose-logo-aviation-cap.jpg?width=500",
+      "created_at": "2026-09-25T14:37:05+02:00",
+      "found_at": "2026-12-29T00:57:00.165663"
     },
     "gorra-ed-hardy-blanca-live-fast-love-hard-5-panel-trucker-cap": {
       "handle": "gorra-ed-hardy-blanca-live-fast-love-hard-5-panel-trucker-cap",
@@ -10795,8 +10823,7 @@
       "available": true,
       "sizes": [
         "S",
-        "M",
-        "L"
+        "M"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/chaqueta-new-era-negra-essentials-full-zip-hoodie.jpg?width=500",
       "created_at": "2026-09-17T17:16:57+02:00",
@@ -11202,6 +11229,7 @@
       "compare": 0,
       "available": true,
       "sizes": [
+        "7 3/8",
         "7 7/8"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-cruda-yankees-league-essential-colour-block-59fifty-neyyan_40d1e6e3-18a1-44c6-be2f-304e76b0ef9e.jpg?width=500",
@@ -11834,22 +11862,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-capslab-verde-bob-marley-trucker-cap.jpg?width=500",
       "created_at": "2026-09-07T20:06:52+02:00",
       "found_at": "2026-12-16T17:55:05.788970"
-    },
-    "camiseta-von-dutch-negra-eyepat-relaxed-fit-tee": {
-      "handle": "camiseta-von-dutch-negra-eyepat-relaxed-fit-tee",
-      "title": "CAMISETA VON DUTCH NEGRA EYEPAT RELAXED FIT TEE",
-      "brand": "VON DUTCH",
-      "type": "CAMISETAS",
-      "url": "https://areazero.biz/products/camiseta-von-dutch-negra-eyepat-relaxed-fit-tee",
-      "price": 34.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "L"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/camiseta-von-dutch-negra-eyepat-relaxed-fit-tee.jpg?width=500",
-      "created_at": "2026-09-07T20:05:41+02:00",
-      "found_at": "2026-12-16T17:55:05.788984"
     },
     "camiseta-von-dutch-cruda-feel-the-tiger-relaxed-fit-tee": {
       "handle": "camiseta-von-dutch-cruda-feel-the-tiger-relaxed-fit-tee",
@@ -12670,38 +12682,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-von-dutch-marino-terry-patch-beige-blue-trucker-cap.jpg?width=500",
       "created_at": "2026-08-29T12:23:19+02:00",
       "found_at": "2026-10-13T09:25:47.895811"
-    },
-    "gorra-von-dutch-verde-acid-wash-distressed-trucker-cap": {
-      "handle": "gorra-von-dutch-verde-acid-wash-distressed-trucker-cap",
-      "title": "GORRA VON DUTCH VERDE ACID WASH DISTRESSED TRUCKER CAP",
-      "brand": "VON DUTCH",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-von-dutch-verde-acid-wash-distressed-trucker-cap",
-      "price": 34.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-von-dutch-verde-acid-wash-distressed-trucker-cap.jpg?width=500",
-      "created_at": "2026-08-29T12:23:03+02:00",
-      "found_at": "2026-12-09T22:21:10.869355"
-    },
-    "gorra-von-dutch-verde-embroidered-script-trucker-cap": {
-      "handle": "gorra-von-dutch-verde-embroidered-script-trucker-cap",
-      "title": "GORRA VON DUTCH VERDE EMBROIDERED SCRIPT TRUCKER CAP",
-      "brand": "VON DUTCH",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-von-dutch-verde-embroidered-script-trucker-cap",
-      "price": 34.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-von-dutch-verde-embroidered-script-trucker-cap.jpg?width=500",
-      "created_at": "2026-08-29T12:22:48+02:00",
-      "found_at": "2026-10-13T09:25:47.895817"
     },
     "gorra-von-dutch-beige-naming-cafe11-trucker-cap": {
       "handle": "gorra-von-dutch-beige-naming-cafe11-trucker-cap",
@@ -15935,5 +15915,5 @@
       "found_at": "2026-10-13T09:25:49.523017"
     }
   },
-  "last_check": "2026-12-28T17:41:34.986721"
+  "last_check": "2026-12-29T00:57:02.039092"
 }
