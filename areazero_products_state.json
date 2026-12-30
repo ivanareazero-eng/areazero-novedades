@@ -955,7 +955,6 @@
       "sizes": [
         "XS",
         "S",
-        "M",
         "L",
         "XL"
       ],
@@ -1162,7 +1161,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "S",
         "M",
         "L",
         "XL",
@@ -1182,7 +1180,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "S",
         "XXL"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/pantalon-negro-peak-of-freedom-jogger-pant.jpg?width=500",
@@ -3313,7 +3310,10 @@
       "compare": 0,
       "available": true,
       "sizes": [
+        "S",
         "M",
+        "L",
+        "XL",
         "XXL"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/chaqueta-fred-perry-marino-chandal-cremallera-franjas-hombros-logo-bordado-pech.jpg?width=500",
@@ -3464,22 +3464,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-nike-negra-chicago-white-sox-dri-fit-rise-structured-swooshflex-cap.jpg?width=500",
       "created_at": "2026-10-29T15:02:58+01:00",
       "found_at": "2026-10-29T21:44:10.369849"
-    },
-    "gorra-nike-marino-boston-red-sox-dri-fit-rise-structured-swooshflex-cap": {
-      "handle": "gorra-nike-marino-boston-red-sox-dri-fit-rise-structured-swooshflex-cap",
-      "title": "GORRA NIKE MARINO BOSTON RED SOX DRI FIT RISE STRUCTURED SWOOSHFLEX CAP",
-      "brand": "NIKE",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-nike-marino-boston-red-sox-dri-fit-rise-structured-swooshflex-cap",
-      "price": 34.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "M/L"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-nike-marino-boston-red-sox-dri-fit-rise-structured-swooshflex-cap.jpg?width=500",
-      "created_at": "2026-10-29T15:02:47+01:00",
-      "found_at": "2026-10-29T21:44:10.369855"
     },
     "gorra-mitchell-ness-cruda-anaheim-ducks-brown-cream-pro-snapback": {
       "handle": "gorra-mitchell-ness-cruda-anaheim-ducks-brown-cream-pro-snapback",
@@ -5265,22 +5249,6 @@
       "created_at": "2026-10-16T18:35:49+02:00",
       "found_at": "2026-10-16T19:52:59.128014"
     },
-    "gorra-new-era-philadelphia-pillies-950-a-frame-evergreen-roja": {
-      "handle": "gorra-new-era-philadelphia-pillies-950-a-frame-evergreen-roja",
-      "title": "GORRA NEW ERA PHILADELPHIA PHILLIES 950 A FRAME EVERGREEN ROJA",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-philadelphia-pillies-950-a-frame-evergreen-roja",
-      "price": 40.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-philadelphia-pillies-950-a-frame-evergreen-roja.jpg?width=500",
-      "created_at": "2026-10-16T18:33:55+02:00",
-      "found_at": "2026-12-23T21:53:17.916979"
-    },
     "gorra-new-era-los-angeles-dodgers-950-a-frame-evergreen-royal": {
       "handle": "gorra-new-era-los-angeles-dodgers-950-a-frame-evergreen-royal",
       "title": "GORRA NEW ERA LOS ANGELES DODGERS 950 A FRAME EVERGREEN ROYAL",
@@ -5461,6 +5429,7 @@
       "compare": 0,
       "available": true,
       "sizes": [
+        "M",
         "L",
         "XL",
         "XXL"
@@ -5514,6 +5483,7 @@
       "compare": 0,
       "available": true,
       "sizes": [
+        "L",
         "XL",
         "XXL"
       ],
@@ -8131,22 +8101,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/pantalon-negro-gastado-side-pockets-jogger-pant.jpg?width=500",
       "created_at": "2026-09-30T15:08:47+02:00",
       "found_at": "2026-10-13T09:25:46.371784"
-    },
-    "pantalon-mojado-gastado-slim-fit-broken-pants": {
-      "handle": "pantalon-mojado-gastado-slim-fit-broken-pants",
-      "title": "VAQUERO OVER STREET MOJADO GASTADO SLIM FIT BROKEN PANTS",
-      "brand": "OVER STREET",
-      "type": "SKINNY",
-      "url": "https://areazero.biz/products/pantalon-mojado-gastado-slim-fit-broken-pants",
-      "price": 35.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "28"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/pantalon-mojado-gastado-slim-fit-broken-pants.jpg?width=500",
-      "created_at": "2026-09-30T15:08:26+02:00",
-      "found_at": "2026-10-13T09:25:46.371787"
     },
     "pantalon-negro-gastado-cargo-skinny-side-pockets-pant": {
       "handle": "pantalon-negro-gastado-cargo-skinny-side-pockets-pant",
@@ -11077,7 +11031,6 @@
       "available": true,
       "sizes": [
         "7 1/2",
-        "7 5/8",
         "7 3/4"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-marino-yankees-mlb-icon-59fifty-neyyan.jpg?width=500",
@@ -15642,5 +15595,5 @@
       "found_at": "2026-10-13T09:25:49.523017"
     }
   },
-  "last_check": "2026-12-30T15:01:49.922237"
+  "last_check": "2026-12-30T22:44:12.339587"
 }
