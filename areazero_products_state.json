@@ -1143,6 +1143,7 @@
       "compare": 0,
       "available": true,
       "sizes": [
+        "S",
         "XL",
         "XXL"
       ],
@@ -10960,23 +10961,6 @@
       "created_at": "2026-09-11T19:48:39+02:00",
       "found_at": "2026-10-13T09:25:47.895481"
     },
-    "gorra-new-era-cruda-yankees-league-essential-colour-block-59fifty-neyyan-1": {
-      "handle": "gorra-new-era-cruda-yankees-league-essential-colour-block-59fifty-neyyan-1",
-      "title": "GORRA NEW ERA CRUDA YANKEES LEAGUE ESSENTIAL COLOUR BLOCK 59FIFTY NEYYAN",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-cruda-yankees-league-essential-colour-block-59fifty-neyyan-1",
-      "price": 38.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "7 3/8",
-        "7 7/8"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-cruda-yankees-league-essential-colour-block-59fifty-neyyan_40d1e6e3-18a1-44c6-be2f-304e76b0ef9e.jpg?width=500",
-      "created_at": "2026-09-11T19:48:08+02:00",
-      "found_at": "2026-12-28T17:41:33.157034"
-    },
     "gorra-new-era-cruda-yankees-league-essential-colour-block-59fifty-neyyan": {
       "handle": "gorra-new-era-cruda-yankees-league-essential-colour-block-59fifty-neyyan",
       "title": "GORRA NEW ERA CRUDA YANKEES LEAGUE ESSENTIAL COLOUR BLOCK 59FIFTY NEYYAN",
@@ -13938,6 +13922,10 @@
         "S",
         "S",
         "S",
+        "M",
+        "M",
+        "M",
+        "M",
         "XL",
         "XL",
         "XL",
@@ -15531,5 +15519,5 @@
       "found_at": "2026-10-13T09:25:49.523017"
     }
   },
-  "last_check": "2027-01-01T15:46:16.463455"
+  "last_check": "2027-01-01T22:39:12.223949"
 }
