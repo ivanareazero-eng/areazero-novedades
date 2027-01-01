@@ -1143,7 +1143,6 @@
       "compare": 0,
       "available": true,
       "sizes": [
-        "S",
         "XL",
         "XXL"
       ],
@@ -2088,22 +2087,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-chicago-bulls-9fifty-a-frame-toned-hardwood-classic-negra.jpg?width=500",
       "created_at": "2026-11-23T17:04:13+01:00",
       "found_at": "2026-11-27T00:59:37.181310"
-    },
-    "gorra-new-era-new-york-knicks-9fifty-a-frame-toned-hardwood-classic-negra": {
-      "handle": "gorra-new-era-new-york-knicks-9fifty-a-frame-toned-hardwood-classic-negra",
-      "title": "GORRA NEW ERA NEW YORK KNICKS 9FIFTY A FRAME TONED HARDWOOD CLASSIC NEGRA",
-      "brand": "NEW ERA",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-new-era-new-york-knicks-9fifty-a-frame-toned-hardwood-classic-negra",
-      "price": 46.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-new-era-new-york-knicks-9fifty-a-frame-toned-hardwood-classic-negra.jpg?width=500",
-      "created_at": "2026-11-23T17:04:01+01:00",
-      "found_at": "2026-12-16T17:55:02.608495"
     },
     "gorra-new-era-miami-heat-9fifty-a-frame-hardwood-classic-negra": {
       "handle": "gorra-new-era-miami-heat-9fifty-a-frame-hardwood-classic-negra",
@@ -3429,22 +3412,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-nike-negra-chicago-white-sox-dri-fit-rise-structured-swooshflex-cap.jpg?width=500",
       "created_at": "2026-10-29T15:02:58+01:00",
       "found_at": "2026-10-29T21:44:10.369849"
-    },
-    "gorra-nike-marron-new-york-yankees-rise-structured-a-frame-cap": {
-      "handle": "gorra-nike-marron-new-york-yankees-rise-structured-a-frame-cap",
-      "title": "GORRA NIKE MARRON NEW YORK YANKEES RISE STRUCTURED A FRAME CAP",
-      "brand": "NIKE",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-nike-marron-new-york-yankees-rise-structured-a-frame-cap",
-      "price": 34.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-nike-marron-new-york-yankees-rise-structured-a-frame-cap.jpg?width=500",
-      "created_at": "2026-10-29T15:02:35+01:00",
-      "found_at": "2026-12-31T15:14:22.185697"
     },
     "gorra-mitchell-ness-cruda-anaheim-ducks-brown-cream-pro-snapback": {
       "handle": "gorra-mitchell-ness-cruda-anaheim-ducks-brown-cream-pro-snapback",
@@ -12187,22 +12154,6 @@
       "created_at": "2026-08-31T11:52:08+02:00",
       "found_at": "2026-10-13T09:25:47.895748"
     },
-    "gorra-von-dutch-marron-carreaux-trucker-cap": {
-      "handle": "gorra-von-dutch-marron-carreaux-trucker-cap",
-      "title": "GORRA VON DUTCH MARRON CARREAUX TRUCKER CAP",
-      "brand": "VON DUTCH",
-      "type": "GORRAS",
-      "url": "https://areazero.biz/products/gorra-von-dutch-marron-carreaux-trucker-cap",
-      "price": 34.99,
-      "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/gorra-von-dutch-marron-carreaux-trucker-cap.jpg?width=500",
-      "created_at": "2026-08-31T11:51:43+02:00",
-      "found_at": "2026-10-13T09:25:47.895751"
-    },
     "camiseta-von-dutch-marino-united-on-the-road-relaxed-fit-tee": {
       "handle": "camiseta-von-dutch-marino-united-on-the-road-relaxed-fit-tee",
       "title": "CAMISETA VON DUTCH MARINO UNITED ON THE ROAD RELAXED FIT TEE",
@@ -12655,10 +12606,8 @@
       "url": "https://areazero.biz/products/bolsa-de-deporte-over-street-negra-damero-classic-barrel",
       "price": 69.99,
       "compare": 0,
-      "available": true,
-      "sizes": [
-        "TU"
-      ],
+      "available": false,
+      "sizes": [],
       "image_url": "https://cdn.shopify.com/s/files/1/0906/8311/3818/files/bolsa-de-deporte-negra-checkered-classic-barrel-bag.jpg?width=500",
       "created_at": "2026-08-11T18:24:46+02:00",
       "found_at": "2026-12-28T17:41:33.157512"
@@ -13989,10 +13938,6 @@
         "S",
         "S",
         "S",
-        "M",
-        "M",
-        "M",
-        "M",
         "XL",
         "XL",
         "XL",
@@ -15586,5 +15531,5 @@
       "found_at": "2026-10-13T09:25:49.523017"
     }
   },
-  "last_check": "2026-12-31T22:36:18.237800"
+  "last_check": "2027-01-01T15:46:16.463455"
 }
